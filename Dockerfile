@@ -11,7 +11,7 @@
 # Intentionally NOT in this image: the radar data set (60 GB, fetched by its
 # users from IEEE DataPort) and CUDA (GPU systems install their own PyTorch).
 # =============================================================================
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 # OCI metadata. `source` links the published GHCR package to this repository.
 LABEL org.opencontainers.image.title="arcade-isar" \
