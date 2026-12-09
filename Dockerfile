@@ -50,9 +50,12 @@ COPY docs/lessons/ docs/lessons/
 # --- 3. CPU PyTorch first, then the package with dev and ml extras --------------
 # The CPU wheel index keeps the image free of CUDA libraries (several GB) that a
 # CPU container never uses; installing it first stops pip from pulling the
-# default CUDA build to satisfy the torch requirement.
+# default CUDA build to satisfy the torch requirement. filelock is then upgraded
+# from PyPI: the CPU index serves an older copy with known vulnerabilities, which
+# the image scan would report.
 RUN python -m pip install --upgrade pip setuptools wheel \
  && python -m pip install torch --index-url https://download.pytorch.org/whl/cpu \
+ && python -m pip install --upgrade filelock \
  && python -m pip install -e ".[dev,ml]"
 
 # --- 4. Drop root ---------------------------------------------------------------

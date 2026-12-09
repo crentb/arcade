@@ -159,9 +159,13 @@ jobs:
         # setuptools is upgraded first: the runner's preinstalled copy satisfies
         # PyTorch's requirement on Python >= 3.12 and would otherwise stay at an
         # old, vulnerable version that pip-audit (rightly) reports.
+        # filelock is upgraded from PyPI after PyTorch: the CPU wheel index serves
+        # its own, older copy of PyTorch's dependencies, and its filelock carries
+        # known vulnerabilities fixed in later releases.
         run: |
           python -m pip install --upgrade pip setuptools
           python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --upgrade filelock
           python -m pip install -e ".[ml]"
           python -m pip install bandit pip-audit
 
