@@ -1,0 +1,49 @@
+noise_label_db,noise_floor_dbm,kind,method,input_signal_to_error_db_mean,input_signal_to_error_db_std,gain_db_mean,gain_db_std,gain_far_from_zero_doppler_db_mean,gain_far_from_zero_doppler_db_std,amplitude_signal_to_error_db_mean,amplitude_signal_to_error_db_std,detection_score_mean,detection_score_std,peak_gain_db_mean,peak_gain_db_std,n_scenes
+-5.0,-75.0,averages power,3 images in time,-15.943,9.817,,,,,-10.785,7.808,0.619,0.044,,,147
+-5.0,-75.0,averages power,4 looks,-16.023,9.748,,,,,-9.932,8.106,0.656,0.06,,,160
+-5.0,-75.0,averages power,"single image, noise subtracted",-16.023,9.748,,,,,-11.62,9.779,0.585,0.031,,,160
+-5.0,-75.0,keeps phase,best real gain per pixel (ceiling),-16.023,9.748,27.327,4.773,32.808,8.091,13.865,6.013,0.794,0.03,,,160
+-5.0,-75.0,keeps phase,hard threshold,-16.023,9.748,22.241,5.259,27.947,8.544,6.316,5.148,0.515,0.013,,,160
+-5.0,-75.0,keeps phase,ideal Wiener gain (true signal power),-16.023,9.748,25.875,4.762,31.334,8.063,12.539,5.811,0.999,0.0,,,160
+-5.0,-75.0,keeps phase,local Wiener,-16.023,9.748,21.001,3.882,23.669,4.134,6.181,6.585,0.843,0.075,,,160
+-5.0,-75.0,keeps phase,noisy input,-16.023,9.748,0.0,0.0,0.0,0.0,-15.949,9.789,0.59,0.031,,,160
+-5.0,-75.0,keeps phase,singular-value truncation,-16.023,9.748,18.69,6.353,24.667,11.118,3.148,4.734,0.69,0.196,,,160
+-5.0,-75.0,keeps phase,soft threshold,-16.023,9.748,21.64,5.464,27.017,7.658,5.675,4.784,0.528,0.018,,,160
+-5.0,-75.0,keeps phase,wavelet shrinkage,-16.023,9.748,14.604,3.263,15.397,3.436,-0.927,6.905,0.575,0.086,,,160
+-5.0,-75.0,weights pulses,matched pulse weighting,-16.023,9.748,,,,,,,0.626,0.039,1.606,0.533,160
+0.0,-80.0,averages power,3 images in time,-10.946,9.818,,,,,-6.916,6.611,0.698,0.054,,,147
+0.0,-80.0,averages power,4 looks,-11.026,9.749,,,,,-5.901,6.973,0.748,0.065,,,160
+0.0,-80.0,averages power,"single image, noise subtracted",-11.026,9.749,,,,,-6.596,9.793,0.652,0.04,,,160
+0.0,-80.0,keeps phase,best real gain per pixel (ceiling),-11.026,9.749,24.546,4.374,29.559,7.397,16.221,6.515,0.86,0.032,,,160
+0.0,-80.0,keeps phase,hard threshold,-11.026,9.749,19.212,4.818,24.395,7.978,8.302,5.682,0.533,0.021,,,160
+0.0,-80.0,keeps phase,ideal Wiener gain (true signal power),-11.026,9.749,23.1,4.359,28.095,7.365,14.879,6.248,0.999,0.001,,,160
+0.0,-80.0,keeps phase,local Wiener,-11.026,9.749,19.091,3.906,22.031,4.753,9.58,6.621,0.903,0.065,,,160
+0.0,-80.0,keeps phase,noisy input,-11.026,9.749,0.0,0.0,0.0,0.0,-10.915,9.805,0.659,0.04,,,160
+0.0,-80.0,keeps phase,singular-value truncation,-11.026,9.749,15.429,5.156,19.783,9.123,5.149,5.839,0.774,0.2,,,160
+0.0,-80.0,keeps phase,soft threshold,-11.026,9.749,18.521,5.088,23.872,7.901,7.562,5.271,0.56,0.028,,,160
+0.0,-80.0,keeps phase,wavelet shrinkage,-11.026,9.749,13.014,4.017,13.967,4.485,2.587,6.035,0.663,0.114,,,160
+0.0,-80.0,weights pulses,matched pulse weighting,-11.026,9.749,,,,,,,0.713,0.046,1.636,0.478,160
+5.0,-85.0,averages power,3 images in time,-5.949,9.817,,,,,-3.605,5.19,0.797,0.054,,,147
+5.0,-85.0,averages power,4 looks,-6.03,9.748,,,,,-2.426,5.503,0.85,0.057,,,160
+5.0,-85.0,averages power,"single image, noise subtracted",-6.03,9.748,,,,,-1.559,9.802,0.751,0.044,,,160
+5.0,-85.0,keeps phase,best real gain per pixel (ceiling),-6.03,9.748,21.892,3.951,26.633,6.789,18.621,7.047,0.924,0.034,,,160
+5.0,-85.0,keeps phase,hard threshold,-6.03,9.748,16.521,4.365,21.329,7.464,10.638,6.241,0.571,0.033,,,160
+5.0,-85.0,keeps phase,ideal Wiener gain (true signal power),-6.03,9.748,20.44,3.933,25.187,6.776,17.349,6.671,0.999,0.001,,,160
+5.0,-85.0,keeps phase,local Wiener,-6.03,9.748,17.168,3.799,20.293,5.12,12.91,6.817,0.946,0.05,,,160
+5.0,-85.0,keeps phase,noisy input,-6.03,9.748,0.0,0.0,0.0,0.0,-5.865,9.822,0.76,0.044,,,160
+5.0,-85.0,keeps phase,singular-value truncation,-6.03,9.748,12.778,4.041,15.546,6.328,7.79,6.798,0.871,0.16,,,160
+5.0,-85.0,keeps phase,soft threshold,-6.03,9.748,15.637,4.704,20.712,7.656,9.685,5.742,0.618,0.039,,,160
+5.0,-85.0,keeps phase,wavelet shrinkage,-6.03,9.748,11.047,4.505,12.079,5.265,5.709,5.395,0.778,0.126,,,160
+5.0,-85.0,weights pulses,matched pulse weighting,-6.03,9.748,,,,,,,0.82,0.046,1.647,0.487,160
+10.0,-90.0,averages power,3 images in time,-0.956,9.818,,,,,-0.943,3.765,0.893,0.048,,,147
+10.0,-90.0,averages power,4 looks,-1.036,9.749,,,,,0.384,3.825,0.929,0.045,,,160
+10.0,-90.0,averages power,"single image, noise subtracted",-1.036,9.749,,,,,3.48,9.816,0.867,0.044,,,160
+10.0,-90.0,keeps phase,best real gain per pixel (ceiling),-1.036,9.749,19.265,3.552,23.928,6.255,20.937,7.657,0.967,0.033,,,160
+10.0,-90.0,keeps phase,hard threshold,-1.036,9.749,14.082,3.971,18.464,6.689,13.222,6.753,0.64,0.042,,,160
+10.0,-90.0,keeps phase,ideal Wiener gain (true signal power),-1.036,9.749,17.812,3.522,22.493,6.252,19.851,7.129,0.999,0.001,,,160
+10.0,-90.0,keeps phase,local Wiener,-1.036,9.749,15.198,3.575,18.476,5.208,16.089,7.212,0.97,0.037,,,160
+10.0,-90.0,keeps phase,noisy input,-1.036,9.749,0.0,0.0,0.0,0.0,-0.792,9.845,0.874,0.044,,,160
+10.0,-90.0,keeps phase,singular-value truncation,-1.036,9.749,10.742,3.172,12.645,4.482,11.016,7.568,0.942,0.095,,,160
+10.0,-90.0,keeps phase,soft threshold,-1.036,9.749,12.944,4.323,17.674,7.141,11.996,6.21,0.715,0.045,,,160
+10.0,-90.0,keeps phase,wavelet shrinkage,-1.036,9.749,8.928,4.661,9.905,5.585,8.656,5.185,0.903,0.079,,,160
+10.0,-90.0,weights pulses,matched pulse weighting,-1.036,9.749,,,,,,,0.917,0.044,1.668,0.453,160

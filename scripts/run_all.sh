@@ -1,0 +1,145 @@
+#!/usr/bin/env bash
+# =============================================================================
+# run_all.sh - run every step of the study in order, resuming where a run stopped.
+# Author: Cameron Renteria
+#
+# Purpose
+#   Produce every table and figure behind the README from the two zip files of the
+#   data set: the data facts, the image cache, the classical methods, the three trained
+#   networks and their scores, the image table, vehicle and maneuver recognition, the
+#   self-organizing map, and the figures.
+#
+# Why this exists
+#   One command reproduces the published numbers. A step is skipped when its final output
+#   already exists, so a run that stopped (an error, a power cut) continues from the first
+#   step that did not finish, and a finished result is never overwritten. The final output
+#   checked is the last file each step writes (a training saves its best weights as it
+#   goes, so its marker is the record written at the end). A step stopped part-way leaves
+#   its folder behind, and the script refuses to overwrite it: move that folder aside
+#   before resuming.
+#
+# Inputs
+#   $1           which part to run: denoising, recognition, or all (default: all).
+#                The two parts share nothing but the zip files, so on a computer with
+#                cores to spare they can run at the same time, one per terminal. Each
+#                network training uses four threads, and so does the recognition
+#                network: on a four-core computer, one part after the other is faster.
+#   ARCADE_DATA  (environment, required) folder holding Truck.zip and Fullsize_car.zip
+#   WORK         (environment) folder for every output (default: ./arcade_work)
+#   PYTHON       (environment) Python with the dependencies installed (default: python3)
+#
+# Outputs (all under WORK)
+#   cache/    test, validation and training scenes cut from the zip files (about 4 GB)
+#   models/   the three trained networks, one folder each
+#   table/    measurements and a small picture of every image (about 1 GB)
+#   results/  the result tables (comma-separated files) and the records of each step
+#   figures/  the figures
+#   logs/     one log per step; <part>.done when a part ends, <part>.failed if it stops
+#
+# Side effects
+#   Runs at the lowest processor priority (nice), and the lowest disk priority where the
+#   system has ionice (Linux), so the computer stays usable while it works.
+# =============================================================================
+set -euo pipefail
+
+# --- 1. Settings ---------------------------------------------------------------------
+PART="${1:-all}"
+WORK="${WORK:-$PWD/arcade_work}"
+PYTHON="${PYTHON:-python3}"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # this scripts/ folder
+: "${ARCADE_DATA:?set ARCADE_DATA to the folder that holds Truck.zip and Fullsize_car.zip}"
+export ARCADE_DATA
+# The scripts import the package from the folder above this one, so a source checkout
+# runs without installing anything.
+export PYTHONPATH="$HERE/..${PYTHONPATH:+:$PYTHONPATH}"
+mkdir -p "$WORK/logs"
+rm -f "$WORK/logs/$PART.done" "$WORK/logs/$PART.failed"
+
+# Lowest priority: nice everywhere, and ionice where the system has it.
+LOW=(nice -n 19)
+if command -v ionice >/dev/null 2>&1; then LOW+=(ionice -c3); fi
+
+# If any step fails, leave a marker that names it (the step's log holds the error).
+CURRENT="start"
+trap 'echo "$(date "+%F %T")  FAILED at $CURRENT (see $WORK/logs/$CURRENT.log)" | tee "$WORK/logs/$PART.failed"' ERR
+
+# --- 2. One step: skip it if its final output exists, otherwise run it with a log ---------
+# Usage: step NAME FINAL_OUTPUT COMMAND...
+# Example, first pass on a fresh folder: "step 02_build_cache cache/split.json ..." finds
+# no cache/split.json, runs the command and writes logs/02_build_cache.log. On a second
+# run the file exists, so the step prints "skip" and the next step starts at once.
+step() {
+  local name=$1 final=$2
+  shift 2
+  CURRENT=$name
+  if [ -e "$final" ]; then
+    echo "$(date '+%F %T')  skip  $name (found $final)"
+    return 0
+  fi
+  echo "$(date '+%F %T')  run   $name"
+  "${LOW[@]}" "$@" > "$WORK/logs/$name.log" 2>&1
+  echo "$(date '+%F %T')  done  $name"
+}
+
+# --- 3. Part one: noise removal --------------------------------------------------------
+# The steps that use worker processes get one thread per worker (OMP_NUM_THREADS=1), so
+# the workers do not compete for the same cores.
+denoising() {
+  step 02_build_cache "$WORK/cache/split.json" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/02_build_cache.py" --out "$WORK/cache"
+  step 03_classical_methods "$WORK/results/classical/classical_summary.csv" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/03_classical_methods.py" \
+    --cache "$WORK/cache" --out "$WORK/results/classical"
+  # Three trainings of the same network, one per kind of training target.
+  for mode in supervised noise2noise pulse_split; do
+    step "04_train_$mode" "$WORK/models/$mode/record.json" \
+      "$PYTHON" "$HERE/04_train_denoiser.py" --cache "$WORK/cache" --mode "$mode" \
+      --out "$WORK/models/$mode"
+  done
+  step 05_score_denoisers "$WORK/results/learned/learned_summary.csv" \
+    "$PYTHON" "$HERE/05_score_denoisers.py" --cache "$WORK/cache" \
+    --models "$WORK/models/supervised" "$WORK/models/noise2noise" "$WORK/models/pulse_split" \
+    --out "$WORK/results/learned"
+  step 10_figure_noise_results "$WORK/figures/noise/noise_figures.json" \
+    "$PYTHON" "$HERE/10_figure_noise_results.py" --classical "$WORK/results/classical" \
+    --learned "$WORK/results/learned" --models "$WORK/models" --cache "$WORK/cache" \
+    --out "$WORK/figures/noise"
+}
+
+# --- 4. Part two: the data, recognition and the self-organizing map ----------------------
+recognition() {
+  step 00_data_facts "$WORK/results/data_facts/data_facts.txt" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/00_data_facts.py" --out "$WORK/results/data_facts"
+  step 01_first_look "$WORK/figures/first_look/reader_check.png" \
+    "$PYTHON" "$HERE/01_first_look.py" --out "$WORK/figures/first_look"
+  step 09_figure_pulse_domain "$WORK/figures/pulse_domain.png" \
+    "$PYTHON" "$HERE/09_figure_pulse_domain.py" --out "$WORK/figures/pulse_domain.png"
+  step 06_build_image_table "$WORK/table/record.json" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/06_build_image_table.py" --out "$WORK/table"
+  for task in vehicle maneuver; do
+    step "07_recognize_$task" "$WORK/results/recognize_$task/record.json" \
+      "$PYTHON" "$HERE/07_recognize.py" --table "$WORK/table" --task "$task" \
+      --out "$WORK/results/recognize_$task"
+  done
+  step 08_self_organizing_map "$WORK/results/self_organizing_map/record.json" \
+    env OMP_NUM_THREADS=3 "$PYTHON" "$HERE/08_self_organizing_map.py" --table "$WORK/table" \
+    --out "$WORK/results/self_organizing_map"
+  step 11_figure_recognition "$WORK/figures/recognition.png" \
+    "$PYTHON" "$HERE/11_figure_recognition.py" --vehicle "$WORK/results/recognize_vehicle" \
+    --maneuver "$WORK/results/recognize_maneuver" --out "$WORK/figures/recognition.png"
+  step 12_figure_self_organizing_map "$WORK/figures/self_organizing_map.png" \
+    "$PYTHON" "$HERE/12_figure_self_organizing_map.py" \
+    --map "$WORK/results/self_organizing_map" --out "$WORK/figures/self_organizing_map.png"
+  step 13_figure_overview "$WORK/figures/overview.png" \
+    "$PYTHON" "$HERE/13_figure_overview.py" --table "$WORK/table" --out "$WORK/figures/overview.png"
+}
+
+# --- 5. Run the part asked for ---------------------------------------------------------
+case "$PART" in
+  denoising) denoising ;;
+  recognition) recognition ;;
+  all) recognition; denoising ;;
+  *) echo "unknown part '$PART': use denoising, recognition or all" >&2; exit 2 ;;
+esac
+date '+%F %T' > "$WORK/logs/$PART.done"
+echo "$(date '+%F %T')  finished $PART"

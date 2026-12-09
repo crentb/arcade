@@ -1,0 +1,135 @@
+{
+ "index": {
+  "images": 11984,
+  "pictures": 11984,
+  "per_vehicle_and_condition": {
+   "fullsize_car": {
+    "clutter_10mps": 749,
+    "clutter_2.5mps": 749,
+    "clutter_5mps": 749,
+    "clutter_7.5mps": 749,
+    "noise_+0dB": 749,
+    "noise_+10dB": 749,
+    "noise_+5dB": 749,
+    "noise_-5dB": 749
+   },
+   "truck": {
+    "clutter_10mps": 749,
+    "clutter_2.5mps": 749,
+    "clutter_5mps": 749,
+    "clutter_7.5mps": 749,
+    "noise_+0dB": 749,
+    "noise_+10dB": 749,
+    "noise_+5dB": 749,
+    "noise_-5dB": 749
+   }
+  },
+  "per_trajectory_and_condition_min_max": [
+   44,
+   48
+  ],
+  "image_numbers_min_max": [
+   2,
+   49
+  ],
+  "trajectories": 32,
+  "scenes": 1498,
+  "scenes_with_all_8_conditions": 1498
+ },
+ "sample": {
+  "scenes_per_vehicle": 40,
+  "seed": 0,
+  "n_scenes": 80
+ },
+ "levels_dbm": {
+  "noise_floor": {
+   "noise_-5dB": -74.978,
+   "noise_+0dB": -79.963,
+   "noise_+5dB": -84.938,
+   "noise_+10dB": -89.898
+  },
+  "noise_floor_spread": {
+   "noise_-5dB": 0.027,
+   "noise_+0dB": 0.038,
+   "noise_+5dB": 0.057,
+   "noise_+10dB": 0.086
+  },
+  "peak": {
+   "noise_-5dB": -49.5,
+   "noise_+0dB": -49.86,
+   "noise_+5dB": -49.99,
+   "noise_+10dB": -50.0,
+   "clutter_2.5mps": -49.84,
+   "clutter_5mps": -49.93,
+   "clutter_7.5mps": -49.9,
+   "clutter_10mps": -49.91
+  },
+  "clutter_files_floor_far_from_zero_doppler": {
+   "clutter_2.5mps": -138.93,
+   "clutter_5mps": -132.04,
+   "clutter_7.5mps": -127.76,
+   "clutter_10mps": -124.61
+  }
+ },
+ "signal_and_noise": {
+  "noisy_minus_reference_power_dbm": {
+   "noise_-5dB": -75.0,
+   "noise_+0dB": -80.001,
+   "noise_+5dB": -85.0,
+   "noise_+10dB": -90.0
+  },
+  "difference_of_two_noisy_versions_vs_sum_of_their_noise_db": -0.024,
+  "target_match_cleanest_noisy_vs_reference": 0.99779,
+  "noise_match_between_levels": 0.0021,
+  "noise_match_neighbours_doppler": 0.0023,
+  "noise_match_neighbours_range": 0.002
+ },
+ "axes": {
+  "clutter_doppler_centroid_column": 601.1,
+  "clutter_db_per_row": -0.0174,
+  "target_energy_high_rows_over_low_rows_db": {
+   "truck": 8.17,
+   "fullsize_car": 3.37
+  },
+  "share_of_scenes_with_more_energy_at_high_rows": {
+   "truck": 1.0,
+   "fullsize_car": 0.824
+  },
+  "scenes_used_for_the_near_edge_test": {
+   "truck": 40,
+   "fullsize_car": 17
+  }
+ },
+ "tapers": {
+  "signal_envelope_across_pulses": {
+   "first": 0.076,
+   "middle": 0.981,
+   "last": 0.083
+  },
+  "noise_envelope_across_pulses_min_max": [
+   0.98,
+   1.0
+  ],
+  "misfit_to_window": {
+   "rectangular": 0.3005,
+   "hann": 0.0656,
+   "hamming": 0.0442,
+   "blackman": 0.1244,
+   "kaiser (beta 5)": 0.0452,
+   "taylor (4, -30 dB)": 0.0931
+  },
+  "best_matching_window": "hamming",
+  "edge_over_middle": 0.088,
+  "signal_envelope_across_fast_time": {
+   "first": 0.115,
+   "middle": 0.417,
+   "last": 1.0
+  },
+  "noise_envelope_across_fast_time_min_max": [
+   0.991,
+   1.0
+  ],
+  "matched_weighting_gain_db_from_measured_envelope": 1.319,
+  "matched_weighting_gain_db_hamming": 1.347
+ }
+}

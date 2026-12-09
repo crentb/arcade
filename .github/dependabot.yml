@@ -1,0 +1,36 @@
+# Dependabot: automated dependency-update proposals for the three ecosystems
+# this repository ships from. Every proposal still has to pass the full CI gate
+# (quality, gitleaks, bandit, pip-audit, trivy). Updates are applied in the
+# maintainer's own pull requests; Dependabot's are the notice, not the merge.
+version: 2
+updates:
+  # Python dependencies (pyproject.toml): what the packages import at run time
+  # and in development.
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      # One proposal for the pinned dev tools, so ruff/black/mypy move together
+      # with the pre-commit revisions.
+      dev-tools:
+        patterns: ["ruff", "black", "mypy", "pytest*", "pre-commit"]
+
+  # Base image in the Dockerfile: OS-level CVEs surface here first.
+  - package-ecosystem: docker
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+
+  # The Actions used by .github/workflows, pinned to full commit SHAs with the
+  # release tag in a trailing comment; Dependabot bumps both.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      actions:
+        patterns: ["*"]

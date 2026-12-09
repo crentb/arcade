@@ -1,0 +1,17 @@
+{
+ "scene": "truck/right_turn/west/image25",
+ "noise_floor_condition": "noise_-5dB",
+ "split_condition": "noise_+5dB",
+ "scenes_averaged_for_envelopes": 40,
+ "signal_edge_over_middle": 0.08298576209725143,
+ "noise_envelope_min_max": [
+  0.9854865144484078,
+  1.016779590484036
+ ],
+ "peak_above_floor_db_as_published": 24.358846747484016,
+ "peak_above_floor_db_matched": 26.611484932796216,
+ "matched_gain_db_this_scatterer": 2.2526381853122004,
+ "matched_gain_db_predicted_hamming": 1.3470092336566757,
+ "match_of_even_and_odd_images": 0.308201433301591,
+ "even_minus_odd_power_over_twice_half_floor_db": -0.11874008125983418
+}

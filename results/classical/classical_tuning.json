@@ -1,0 +1,144 @@
+{
+ "mean_gain_db_per_setting": [
+  {
+   "method": "hard threshold",
+   "setting": "2.5",
+   "gain_db": 14.26125831711688
+  },
+  {
+   "method": "hard threshold",
+   "setting": "3.0",
+   "gain_db": 16.722782619856297
+  },
+  {
+   "method": "hard threshold",
+   "setting": "3.5",
+   "gain_db": 16.867862715673983
+  },
+  {
+   "method": "hard threshold",
+   "setting": "4.0",
+   "gain_db": 16.555654564738507
+  },
+  {
+   "method": "hard threshold",
+   "setting": "4.5",
+   "gain_db": 16.247848672614783
+  },
+  {
+   "method": "hard threshold",
+   "setting": "5.0",
+   "gain_db": 15.96578361148131
+  },
+  {
+   "method": "hard threshold",
+   "setting": "6.0",
+   "gain_db": 15.46712043834268
+  },
+  {
+   "method": "local Wiener",
+   "setting": "[11, 31]",
+   "gain_db": 16.52258496842551
+  },
+  {
+   "method": "local Wiener",
+   "setting": "[15, 41]",
+   "gain_db": 16.417222855929868
+  },
+  {
+   "method": "local Wiener",
+   "setting": "[21, 61]",
+   "gain_db": 16.10180253950093
+  },
+  {
+   "method": "local Wiener",
+   "setting": "[3, 5]",
+   "gain_db": 13.349172312160954
+  },
+  {
+   "method": "local Wiener",
+   "setting": "[5, 9]",
+   "gain_db": 15.37292168480053
+  },
+  {
+   "method": "local Wiener",
+   "setting": "[7, 15]",
+   "gain_db": 16.23338093365019
+  },
+  {
+   "method": "local Wiener",
+   "setting": "[9, 21]",
+   "gain_db": 16.49736637034075
+  },
+  {
+   "method": "singular-value truncation",
+   "setting": "0.9",
+   "gain_db": 6.713896166475024
+  },
+  {
+   "method": "singular-value truncation",
+   "setting": "1.0",
+   "gain_db": 13.273585509688928
+  },
+  {
+   "method": "singular-value truncation",
+   "setting": "1.1",
+   "gain_db": 13.956354728457518
+  },
+  {
+   "method": "singular-value truncation",
+   "setting": "1.2",
+   "gain_db": 13.977390103443758
+  },
+  {
+   "method": "singular-value truncation",
+   "setting": "1.35",
+   "gain_db": 13.841038336700876
+  },
+  {
+   "method": "soft threshold",
+   "setting": "1.5",
+   "gain_db": 14.048026537881228
+  },
+  {
+   "method": "soft threshold",
+   "setting": "2.0",
+   "gain_db": 16.192132012932063
+  },
+  {
+   "method": "soft threshold",
+   "setting": "2.5",
+   "gain_db": 16.227737978008438
+  },
+  {
+   "method": "soft threshold",
+   "setting": "3.0",
+   "gain_db": 15.773863108198546
+  },
+  {
+   "method": "soft threshold",
+   "setting": "3.5",
+   "gain_db": 15.35668175586072
+  },
+  {
+   "method": "soft threshold",
+   "setting": "4.0",
+   "gain_db": 15.00215703861862
+  },
+  {
+   "method": "soft threshold",
+   "setting": "5.0",
+   "gain_db": 14.427655950693563
+  }
+ ],
+ "chosen": {
+  "hard threshold": 3.5,
+  "local Wiener": [
+   11,
+   31
+  ],
+  "singular-value truncation": 1.2,
+  "soft threshold": 2.5
+ },
+ "n_validation_scenes": 80
+}

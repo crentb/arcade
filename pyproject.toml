@@ -1,0 +1,134 @@
+# =============================================================================
+# Packaging + tooling configuration for ARCADE (PEP 621).
+# Author: Cameron Renteria
+#
+# Purpose:   make the project pip-installable ("pip install -e .") and declare
+#            its dependencies, entry point, test settings, and lint / format /
+#            type-check / security-scan settings in one place, so the same
+#            configuration drives local development, CI and the container.
+# Naming:    the project is ARCADE (Automotive Radar Classification And
+#            DEnoising). Its distribution is "arcade-isar" and its import
+#            package is "arcade_isar", because the plain name "arcade" belongs
+#            to an unrelated, widely installed Python library.
+# Extras:    the signal-processing core needs only the scientific stack. The
+#            neural networks need PyTorch, which is an extra ("ml") so that a
+#            CPU or a CUDA build can be chosen before installing.
+# =============================================================================
+
+[build-system]
+# setuptools >= 77 implements PEP 639 (SPDX `license` expression + `license-files`).
+requires      = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name            = "arcade-isar"
+version         = "0.1.0"
+description     = "Automotive Radar Classification And DEnoising: SNR improvement, self-supervised denoising and recognition for inverse synthetic aperture radar (ISAR) images of road vehicles."
+readme          = "README.md"
+requires-python = ">=3.10"
+license         = "Apache-2.0"
+license-files   = ["LICENSE", "NOTICE"]
+authors         = [{ name = "Cameron Renteria", email = "crentb23@gmail.com" }]
+maintainers     = [{ name = "Cameron Renteria", email = "crentb23@gmail.com" }]
+keywords = [
+    "radar", "ISAR", "inverse synthetic aperture radar", "automotive radar",
+    "range-Doppler", "signal-to-noise ratio", "denoising", "self-supervised learning",
+    "Noise2Noise", "target classification", "micro-Doppler", "self-organizing map",
+    "signal processing", "deep learning",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# Runtime dependencies of the signal-processing core and the classical learning.
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.6",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "scikit-image>=0.21",
+    "PyWavelets>=1.4",
+]
+
+[project.optional-dependencies]
+# Neural networks (denoiser, classifiers). Install a CPU or CUDA build of PyTorch
+# first if the default wheel is not the one wanted.
+ml = ["torch>=2.1"]
+# Dev tools are PINNED so CI and local agree exactly (unpinned black/ruff drift
+# their stable style across releases and break the format check).
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+    "ruff==0.17.3",
+    "black==26.10.1",
+    "mypy==2.4.1",
+    "pre-commit>=3.7",
+]
+
+[project.scripts]
+arcade-isar = "arcade_isar.command_line:main"
+
+[project.urls]
+Homepage      = "https://github.com/crentb/arcade"
+Documentation = "https://github.com/crentb/arcade/tree/main/docs"
+Issues        = "https://github.com/crentb/arcade/issues"
+Changelog     = "https://github.com/crentb/arcade/blob/main/CHANGELOG.md"
+
+# One import package; subpackages are discovered recursively. tests/, docs/,
+# results/, scripts/ and env/ are intentionally excluded from the wheel.
+[tool.setuptools.packages.find]
+where   = ["."]
+include = ["arcade_isar*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts   = "-ra"
+
+[tool.ruff]
+line-length    = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+# Real-bug rules (pyflakes) + pycodestyle errors + import hygiene.
+select = ["E", "F", "I"]
+#   E501 - long lines: handled by black; long scientific literals and messages
+#   E402 - import not at top: the plotting module selects its backend first
+#   E731 - lambda assignment: used for short local helper functions
+#   E741 - single-letter names: kept where they follow the equations (l, I)
+ignore = ["E501", "E402", "E731", "E741"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["arcade_isar"]
+
+[tool.ruff.lint.per-file-ignores]
+# Exercise files are the answer files with the function bodies removed: the imports a
+# learner will need are kept, and are unused until the functions are written.
+"docs/lessons/exercises/*" = ["F401"]
+
+[tool.black]
+line-length    = 110
+target-version = ["py310", "py311", "py312", "py313"]
+
+[tool.mypy]
+# No python_version pin: each CI job checks against its own interpreter.
+ignore_missing_imports = true # scipy, skimage, sklearn and matplotlib ship partial or no stubs
+
+[tool.coverage.run]
+source = ["arcade_isar"]
+
+[tool.bandit]
+# Read by `bandit -c pyproject.toml` in CI; the shipped package is scanned.
+exclude_dirs = ["tests"]

@@ -1,0 +1,102 @@
+# Citation metadata for ARCADE (Citation File Format 1.2.0).
+# Lets GitHub render a "Cite this repository" button and gives users a precise,
+# machine-readable citation. Update `version` / `date-released` on each tagged
+# release (the release workflow refuses a tag whose version disagrees).
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ARCADE: Automotive Radar Classification And DEnoising"
+abstract: >-
+  Signal processing and machine learning for inverse synthetic aperture radar
+  (ISAR) images of road vehicles. The package reads the complex range-Doppler
+  images of a public simulated 77 GHz data set straight from its archives,
+  measures their noise and signal-to-noise ratio, and raises the ratio with
+  classical methods (matched pulse weighting, thresholding, Wiener gain,
+  singular-value truncation, multi-look averaging) and with a small U-Net that
+  predicts a per-pixel gain. The network is trained with clean targets, with
+  noisy targets (Noise2Noise), or from single recordings by splitting their
+  pulses into interleaved halves with independent noise. Vehicles and maneuvers
+  are recognized with classical models and a compact convolutional network
+  under a protocol that holds out whole approach directions, and a
+  self-organizing map shows how the images organize without labels. A lesson
+  track walks through every module.
+type: software
+authors:
+  - family-names: "Renteria"
+    given-names: "Cameron B."
+    email: "crentb23@gmail.com"
+version: "0.1.0"
+date-released: "2026-12-09"
+license: "Apache-2.0"
+repository-code: "https://github.com/crentb/arcade"
+keywords:
+  - "radar"
+  - "inverse synthetic aperture radar"
+  - "ISAR"
+  - "automotive radar"
+  - "range-Doppler"
+  - "signal-to-noise ratio"
+  - "denoising"
+  - "self-supervised learning"
+  - "Noise2Noise"
+  - "target classification"
+  - "self-organizing map"
+references:
+  - type: article
+    title: "Classification of Automotive Targets Using Inverse Synthetic Aperture Radar Images"
+    authors:
+      - family-names: "Pandey"
+        given-names: "Neeraj"
+      - family-names: "Ram"
+        given-names: "Shobha Sundar"
+    journal: "IEEE Transactions on Intelligent Vehicles"
+    volume: 7
+    issue: 3
+    start: "675"
+    end: "689"
+    year: 2022
+    doi: "10.1109/TIV.2022.3146639"
+  - type: data
+    title: "Dataset of simulated inverse synthetic aperture radar (ISAR) images of automotive targets"
+    authors:
+      - family-names: "Pandey"
+        given-names: "Neeraj"
+      - family-names: "Ram"
+        given-names: "Shobha Sundar"
+    publisher:
+      name: "IEEE DataPort"
+    year: 2021
+    doi: "10.21227/hjw9-d428"
+  - type: conference-paper
+    title: "Noise2Noise: Learning Image Restoration without Clean Data"
+    authors:
+      - family-names: "Lehtinen"
+        given-names: "Jaakko"
+      - family-names: "Munkberg"
+        given-names: "Jacob"
+      - family-names: "Hasselgren"
+        given-names: "Jon"
+      - family-names: "Laine"
+        given-names: "Samuli"
+      - family-names: "Karras"
+        given-names: "Tero"
+      - family-names: "Aittala"
+        given-names: "Miika"
+      - family-names: "Aila"
+        given-names: "Timo"
+    collection-title: "Proceedings of the 35th International Conference on Machine Learning"
+    year: 2018
+  - type: article
+    title: "Noise2Inverse: Self-supervised deep convolutional denoising for tomography"
+    authors:
+      - family-names: "Hendriksen"
+        given-names: "Allard A."
+      - family-names: "Pelt"
+        given-names: "Daniël M."
+      - family-names: "Batenburg"
+        given-names: "K. Joost"
+    journal: "IEEE Transactions on Computational Imaging"
+    volume: 6
+    start: "1320"
+    end: "1335"
+    year: 2020
+    doi: "10.1109/TCI.2020.3019647"

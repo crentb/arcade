@@ -1,0 +1,94 @@
+# Methods
+
+How every result in this repository was produced: the data, the reference, each method, the protocols and the settings. Numbers quoted here are settings, not results; results are in [RESULTS.md](RESULTS.md) and the tables under [results/](../results).
+
+## 1. Data
+
+"Dataset of simulated inverse synthetic aperture radar (ISAR) images of automotive targets" (Pandey and Ram, IEEE DataPort, DOI 10.21227/hjw9-d428), archives `Truck.zip` and `Fullsize_car.zip`: 11,984 complex range-Doppler images of 266 x 1,200 pixels, in 32 trajectories (2 vehicles x 4 maneuvers x 4 directions), 1,498 scenes, each under 4 receiver-noise levels and 4 clutter levels. What the files contain was measured, not assumed; see [DATA.md](DATA.md).
+
+Images are read straight from the zip archives (`arcade_isar.dataset`). Amplitudes are scaled by 10^6 so that a power of 1 equals -90 dBm, the noise floor of the cleanest noisy files (`arcade_isar.cache`).
+
+## 2. Clean reference and split
+
+- **Reference.** For each scene, the `clutter_2.5mps` image: it holds the same target signal as the noisy images and no receiver noise (DATA.md). It is used only to train the supervised network and to score results.
+- **Split by direction label.** Training: east and north (every second image of each drive, 380 scenes). Validation: south (80 scenes sampled at random, seed 0). Test: west (160 scenes sampled at random, seed 0). No trajectory appears in more than one part. The scene lists are in [results/split.json](../results/split.json).
+
+## 3. Scores
+
+For an estimate x^ of a noisy image x with reference s (`arcade_isar.metrics`):
+
+- **Signal-to-error ratio** = 10 log10( sum |s|^2 / sum |x^ - s|^2 ) over the whole frame.
+- **SNR gain** = signal-to-error ratio of x^ minus that of x. Also computed on the columns more than 300 Hz from zero Doppler (`gain_far_db`), where the reference holds no clutter.
+- **Detection score** = area under the receiver operating characteristic of "pixel power detects target", with the target footprint defined as reference power above -90 dBm. Ties share their average rank.
+- **Amplitude score** = signal-to-error ratio of the amplitude image, for methods that output power.
+
+The noise power handed to every method is estimated from the noisy image itself as median(|x|^2) / ln 2. Results are means over the 160 test scenes at each of the four noise levels; standard deviations over scenes are in the tables.
+
+## 4. Classical methods
+
+Implemented in `arcade_isar.enhance`; evaluated by [scripts/03_classical_methods.py](../scripts/03_classical_methods.py).
+
+| Method | Operation | Setting tuned on validation |
+|:--|:--|:--|
+| Matched pulse weighting | pulses weighted by a Hamming window (unit root-mean-square), image re-formed | none |
+| Soft threshold | amplitude reduced by k sigma, floor at zero, phase kept | k |
+| Hard threshold | pixels with amplitude below k sigma set to zero | k |
+| Local Wiener gain | gain S/(S+N), S = local mean power minus N over a window | window (range x Doppler bins) |
+| Singular-value truncation | singular components kept above m sigma (sqrt(266) + sqrt(1200)) | m |
+| Wavelet shrinkage | BayesShrink, Daubechies-2, on real and imaginary parts | none |
+| 4 looks | mean power of 4 consecutive pulse blocks, noise power subtracted | none |
+| 3 images in time | mean power of the image and its two neighbours in the drive, noise power subtracted | none |
+
+Each tunable setting is the one with the highest mean SNR gain over the 80 validation scenes and all four noise levels; the grids and the choices are in `classical_tuning.json`. Two yardsticks need the clean image and are not methods: the **ideal Wiener gain** |s|^2 / (|s|^2 + N), and the **best real gain per pixel**, clip(Re(conj(x) s) / |x|^2, 0, 1), which no method that multiplies each pixel by a number between 0 and 1 can exceed on the same image.
+
+## 5. Gain network
+
+`arcade_isar.learning.denoiser`; trained by [scripts/04_train_denoiser.py](../scripts/04_train_denoiser.py), scored by [scripts/05_score_denoisers.py](../scripts/05_score_denoisers.py).
+
+- **Input:** 10 log10(|x|^2 / N + 10^-4), clipped to [-30, 50] dB and divided by 20; one channel.
+- **Network:** U-Net with three resolutions (16, 32, 64 channels), two 3 x 3 convolutions with ReLU per level, strided convolutions down, nearest-neighbour upsampling with skip connections up, a 1 x 1 convolution and a sigmoid: 164,161 weights. Output: a gain in (0, 1) per pixel; the estimate is gain x x.
+- **Loss:** mean of |gain x - target|^2 over the patch, divided by the input's noise power.
+- **Targets (three trainings, otherwise identical):**
+  1. *clean targets*: the reference patch;
+  2. *noisy targets (Noise2Noise)*: the same patch of the same scene at the neighbouring noise level, an independent noise draw;
+  3. *one recording (pulse split)*: the recording's pulses are split into even and odd (`imaging.split_interleaved`); the image of one half is the input and the image of the other the target. Each half covers the central 600 Doppler bins at half the signal amplitude and half the noise power.
+- **Training:** patches of 64 x 128 pixels, batch 16, 4,000 iterations, Adam, learning rate 2 x 10^-3 with cosine decay to 10^-4, seed 0. Four of five patches of the full-image modes are drawn from the middle half of the Doppler axis. All four noise levels are drawn with equal probability and normalized by their nominal noise power.
+- **Model selection:** the weights with the lowest validation loss, where the validation loss uses the same kind of target as the training. The two self-supervised networks are therefore selected without a clean image.
+- **Use:** every network is applied to full 266 x 1,200 images, including the pulse-split network, which was trained on half-aperture images.
+
+## 6. Recognition
+
+Table of all images built by [scripts/06_build_image_table.py](../scripts/06_build_image_table.py); models by [scripts/07_recognize.py](../scripts/07_recognize.py).
+
+- **Measurements** (`arcade_isar.features.describe`, 42 numbers): energy and peak, footprint area, extents holding 98 % of the range and Doppler profiles, centroids, spreads, tilt (range-Doppler correlation of the power), elongation, entropy, contrast, share of power within 100 Hz of zero Doppler, and 12-bin range and 16-bin Doppler profiles. All are taken on the excess power above one fixed cut, 8 times the noise floor of the noisiest files (-66 dBm), so that an image's description does not depend on its noise level.
+- **Compact pictures** (`features.pooled_db`): mean power over blocks of 2 x 4 pixels (133 x 300), in dB, clipped to -72 ... -40 dBm.
+- **Models:** logistic regression (C = 1), support vector machine (radial basis, C = 3), random forest (300 trees) on standardized measurements; a convolutional network on the pictures (four 3 x 3 convolutions with stride 2 and batch normalization, 16 to 64 channels, global average pooling, dropout 0.2, linear layer; about 61,000 weights; 6 epochs, batch 64, one-cycle learning rate up to 3 x 10^-3, random shifts of up to 4 x 8 pixels).
+- **Protocols:** (1) *held-out direction*: four folds, each direction label tested by models trained on the other three; (2) *random images*: 70 % of all images for training, 30 % for testing, seed 0, kept to measure the leak; (3) for maneuvers, *held-out vehicle*: trained on one vehicle and tested on the other.
+- **Tasks:** vehicle (truck or full-size car) and maneuver (left turn, right turn, U-turn, straight). For maneuvers the per-image answers of each drive and condition are also combined by majority vote.
+
+## 7. Self-organizing map
+
+`arcade_isar.self_organizing_map`; [scripts/08_self_organizing_map.py](../scripts/08_self_organizing_map.py). Batch training on a 14 x 20 rectangular grid, 40 epochs, Gaussian neighbourhood shrinking geometrically from a third of the map to 0.6 node, weights initialized on the plane of the first two principal components, inputs standardized. All 11,984 images, the 42 measurements above, no labels.
+
+## 8. Computing
+
+One desktop computer with a 4-core Intel i5-6500 and 31 GB of memory and no graphics processor; Python 3.12 with the package versions in [results/environment_pip_freeze.txt](../results/environment_pip_freeze.txt) (NumPy 2.5.5, SciPy 1.18.1, PyTorch 2.15.0 built for processors only, scikit-learn 1.9.1). All jobs ran at the lowest processor and disk priority.
+
+## 9. Reproducing
+
+With the two archives in a folder named by `ARCADE_DATA`, one command runs every step in order, at the lowest priority, with one log per step:
+
+```bash
+export ARCADE_DATA=/path/to/archives
+WORK=work bash scripts/run_all.sh recognition   # data facts, image table, recognition, map, figures
+WORK=work bash scripts/run_all.sh denoising     # cache, classical methods, three networks, scores, figures
+```
+
+The two parts are independent and can run side by side (`all` runs both, one after the other). A step whose final output already exists is skipped, so an interrupted run resumes where it stopped; `work/logs/<part>.done` or `work/logs/<part>.failed` records how a part ended. The steps:
+
+| Part | Scripts, in order |
+|:--|:--|
+| recognition | `00_data_facts`, `01_first_look`, `09_figure_pulse_domain`, `06_build_image_table`, `07_recognize` (vehicle, then maneuver), `08_self_organizing_map`, `11_figure_recognition`, `12_figure_self_organizing_map`, `13_figure_overview` |
+| denoising | `02_build_cache`, `03_classical_methods`, `04_train_denoiser` (clean targets, noisy targets, pulse split), `05_score_denoisers`, `10_figure_noise_results` |
+
+Each script also runs on its own; its settings are listed by `python scripts/<script>.py --help`. Every script refuses to overwrite existing results.

@@ -1,0 +1,49 @@
+# --- Python build and tool caches ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+
+# --- Radar data, caches, run outputs and model weights: never committed ---
+# The data set is 60 GB and has its own home (IEEE DataPort, DOI 10.21227/hjw9-d428);
+# caches and weights are regenerable. The evidence tables in results/ are the small
+# text summaries that are tracked.
+*.zip
+*.mat
+*.npy
+*.npz
+*.f16
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+runs/
+data/
+cache/
+
+# --- Working notes (not part of the repository) ---
+_work/
+
+# --- LaTeX build products of reports ---
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# --- Operating system and editors ---
+.DS_Store
+.idea/
+.vscode/
+*.swp

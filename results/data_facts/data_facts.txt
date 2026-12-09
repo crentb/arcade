@@ -1,0 +1,31 @@
+images: 11984 complex matrices and 11984 pictures in 32 trajectories
+condition     clutter_10mps  clutter_2.5mps  clutter_5mps  clutter_7.5mps  noise_+0dB  noise_+10dB  noise_+5dB  noise_-5dB
+vehicle                                                                                                                   
+fullsize_car            749             749           749             749         749          749         749         749
+truck                   749             749           749             749         749          749         749         749
+images per trajectory and condition: 44 to 48; scenes: 1498, all present under all 8 conditions: True
+noise floor and peak, taking the squared amplitude as watts:
+  noise_-5dB   floor  -74.98 dBm (-80 dBm minus the label = -75); peak -49.50 dBm
+  noise_+0dB   floor  -79.96 dBm (-80 dBm minus the label = -80); peak -49.86 dBm
+  noise_+5dB   floor  -84.94 dBm (-80 dBm minus the label = -85); peak -49.99 dBm
+  noise_+10dB  floor  -89.90 dBm (-80 dBm minus the label = -90); peak -50.00 dBm
+  clutter_2.5mps floor far from zero Doppler -138.93 dBm; peak -49.84 dBm
+  clutter_5mps   floor far from zero Doppler -132.04 dBm; peak -49.93 dBm
+  clutter_7.5mps floor far from zero Doppler -127.76 dBm; peak -49.90 dBm
+  clutter_10mps  floor far from zero Doppler -124.61 dBm; peak -49.91 dBm
+one target signal under every condition, with independent white noise:
+  noise_-5dB   noisy minus reference, clutter-free columns:  -75.00 dBm (its noise floor:  -74.98)
+  noise_+0dB   noisy minus reference, clutter-free columns:  -80.00 dBm (its noise floor:  -79.96)
+  noise_+5dB   noisy minus reference, clutter-free columns:  -85.00 dBm (its noise floor:  -84.94)
+  noise_+10dB  noisy minus reference, clutter-free columns:  -90.00 dBm (its noise floor:  -89.90)
+  (noisiest image) - (cleanest noisy image) against the sum of their noise powers: -0.024 dB (0 = the same target in both)
+  target pixels above -70 dBm, cleanest noisy image against the reference: match 0.99779
+  noise of two levels: match 0.0021; neighbouring pixels: 0.0023 along Doppler, 0.0020 along range (0 = independent, white)
+zero Doppler: clutter centroid at column 601.1 of 1200 (centre column: 600)
+near edge: truck footprint holds +8.17 dB more energy in its high-row half (100 % of 40 scenes), so high rows are nearer
+near edge: fullsize_car footprint holds +3.37 dB more energy in its high-row half (82 % of 17 scenes), so high rows are nearer
+clutter along range near zero Doppler: -4.6 dB from row 0 to row 265 (it grows toward row 0, the far edge by the test above)
+signal envelope across the 1200 pulses (peak 1): 0.076 first, 0.981 middle, 0.083 last; closest window: hamming (misfit 0.044); edge over middle 0.088 (Hamming: 0.080, Hann: 0)
+noise envelope across the pulses: 0.980 to 1.000 (flat: the noise carries no taper)
+signal envelope across the 266 fast-time samples: 0.115 first, 0.417 middle, 1.000 last (a one-sided ramp); noise: 0.991 to 1.000
+predicted gain of matched pulse weighting: 1.32 dB from the measured envelope (1.35 dB for an ideal Hamming taper)
