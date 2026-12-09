@@ -1,0 +1,73 @@
+protocol,model,condition,accuracy,n_test
+held-out direction,convolutional network,clutter_10mps,0.9933244325767691,1498
+held-out direction,convolutional network,clutter_2.5mps,0.992656875834446,1498
+held-out direction,convolutional network,clutter_5mps,0.9939919893190922,1498
+held-out direction,convolutional network,clutter_7.5mps,0.9913217623497997,1498
+held-out direction,convolutional network,noise_+0dB,0.9986648865153538,1498
+held-out direction,convolutional network,noise_+10dB,0.9973297730307076,1498
+held-out direction,convolutional network,noise_+5dB,0.9979973297730307,1498
+held-out direction,convolutional network,noise_-5dB,0.9993324432576769,1498
+held-out direction,logistic regression,clutter_10mps,0.985981308411215,1498
+held-out direction,logistic regression,clutter_2.5mps,0.986648865153538,1498
+held-out direction,logistic regression,clutter_5mps,0.986648865153538,1498
+held-out direction,logistic regression,clutter_7.5mps,0.985981308411215,1498
+held-out direction,logistic regression,noise_+0dB,0.9879839786381842,1498
+held-out direction,logistic regression,noise_+10dB,0.9879839786381842,1498
+held-out direction,logistic regression,noise_+5dB,0.9879839786381842,1498
+held-out direction,logistic regression,noise_-5dB,0.9879839786381842,1498
+held-out direction,random forest,clutter_10mps,0.992656875834446,1498
+held-out direction,random forest,clutter_2.5mps,0.9959946595460614,1498
+held-out direction,random forest,clutter_5mps,0.9939919893190922,1498
+held-out direction,random forest,clutter_7.5mps,0.992656875834446,1498
+held-out direction,random forest,noise_+0dB,1.0,1498
+held-out direction,random forest,noise_+10dB,1.0,1498
+held-out direction,random forest,noise_+5dB,1.0,1498
+held-out direction,random forest,noise_-5dB,0.9899866488651535,1498
+held-out direction,support vector machine,clutter_10mps,0.9753004005340454,1498
+held-out direction,support vector machine,clutter_2.5mps,0.9766355140186916,1498
+held-out direction,support vector machine,clutter_5mps,0.9759679572763685,1498
+held-out direction,support vector machine,clutter_7.5mps,0.9753004005340454,1498
+held-out direction,support vector machine,noise_+0dB,0.9773030707610146,1498
+held-out direction,support vector machine,noise_+10dB,0.9786381842456608,1498
+held-out direction,support vector machine,noise_+5dB,0.979305740987984,1498
+held-out direction,support vector machine,noise_-5dB,0.9779706275033377,1498
+random images,convolutional network,clutter_10mps,1.0,451
+random images,convolutional network,clutter_2.5mps,0.9957264957264957,468
+random images,convolutional network,clutter_5mps,1.0,455
+random images,convolutional network,clutter_7.5mps,0.9978118161925602,457
+random images,convolutional network,noise_+0dB,1.0,444
+random images,convolutional network,noise_+10dB,1.0,457
+random images,convolutional network,noise_+5dB,1.0,420
+random images,convolutional network,noise_-5dB,1.0,443
+random images,logistic regression,clutter_10mps,1.0,451
+random images,logistic regression,clutter_2.5mps,1.0,468
+random images,logistic regression,clutter_5mps,0.9956043956043956,455
+random images,logistic regression,clutter_7.5mps,1.0,457
+random images,logistic regression,noise_+0dB,0.9977477477477478,444
+random images,logistic regression,noise_+10dB,1.0,457
+random images,logistic regression,noise_+5dB,1.0,420
+random images,logistic regression,noise_-5dB,0.9954853273137697,443
+random images,random forest,clutter_10mps,1.0,451
+random images,random forest,clutter_2.5mps,1.0,468
+random images,random forest,clutter_5mps,1.0,455
+random images,random forest,clutter_7.5mps,1.0,457
+random images,random forest,noise_+0dB,1.0,444
+random images,random forest,noise_+10dB,1.0,457
+random images,random forest,noise_+5dB,1.0,420
+random images,random forest,noise_-5dB,1.0,443
+random images,support vector machine,clutter_10mps,1.0,451
+random images,support vector machine,clutter_2.5mps,1.0,468
+random images,support vector machine,clutter_5mps,1.0,455
+random images,support vector machine,clutter_7.5mps,1.0,457
+random images,support vector machine,noise_+0dB,1.0,444
+random images,support vector machine,noise_+10dB,1.0,457
+random images,support vector machine,noise_+5dB,1.0,420
+random images,support vector machine,noise_-5dB,0.9954853273137697,443
+held-out direction,convolutional network,all,0.9955774365821095,11984
+held-out direction,logistic regression,all,0.9871495327102804,11984
+held-out direction,random forest,all,0.9956608811748998,11984
+held-out direction,support vector machine,all,0.9770527369826435,11984
+random images,convolutional network,all,0.9991655076495132,3595
+random images,logistic regression,all,0.9986091794158554,3595
+random images,random forest,all,1.0,3595
+random images,support vector machine,all,0.9994436717663422,3595

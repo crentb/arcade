@@ -1,0 +1,310 @@
+{
+ "methods": {
+  "best real gain per pixel (ceiling)": {
+   "-90 dBm": {
+    "gain_db": 19.265,
+    "gain_spread_db": 3.552,
+    "detection_score": 0.967,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 21.892,
+    "gain_spread_db": 3.951,
+    "detection_score": 0.924,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 24.546,
+    "gain_spread_db": 4.374,
+    "detection_score": 0.86,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 27.327,
+    "gain_spread_db": 4.773,
+    "detection_score": 0.794,
+    "scenes": 160
+   }
+  },
+  "ideal Wiener gain (true signal power)": {
+   "-90 dBm": {
+    "gain_db": 17.812,
+    "gain_spread_db": 3.522,
+    "detection_score": 0.999,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 20.44,
+    "gain_spread_db": 3.933,
+    "detection_score": 0.999,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 23.1,
+    "gain_spread_db": 4.359,
+    "detection_score": 0.999,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 25.875,
+    "gain_spread_db": 4.762,
+    "detection_score": 0.999,
+    "scenes": 160
+   }
+  },
+  "network, clean targets": {
+   "-90 dBm": {
+    "gain_db": 17.387,
+    "gain_spread_db": 3.492,
+    "detection_score": 0.979,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 19.798,
+    "gain_spread_db": 3.855,
+    "detection_score": 0.965,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 22.243,
+    "gain_spread_db": 4.27,
+    "detection_score": 0.934,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 24.871,
+    "gain_spread_db": 4.672,
+    "detection_score": 0.886,
+    "scenes": 160
+   }
+  },
+  "network, noisy targets": {
+   "-90 dBm": {
+    "gain_db": 17.358,
+    "gain_spread_db": 3.503,
+    "detection_score": 0.979,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 19.771,
+    "gain_spread_db": 3.861,
+    "detection_score": 0.965,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 22.212,
+    "gain_spread_db": 4.266,
+    "detection_score": 0.935,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 24.834,
+    "gain_spread_db": 4.653,
+    "detection_score": 0.887,
+    "scenes": 160
+   }
+  },
+  "network, one recording": {
+   "-90 dBm": {
+    "gain_db": 17.225,
+    "gain_spread_db": 3.538,
+    "detection_score": 0.978,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 19.646,
+    "gain_spread_db": 3.902,
+    "detection_score": 0.962,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 22.102,
+    "gain_spread_db": 4.311,
+    "detection_score": 0.928,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 24.742,
+    "gain_spread_db": 4.709,
+    "detection_score": 0.878,
+    "scenes": 160
+   }
+  },
+  "hard threshold": {
+   "-90 dBm": {
+    "gain_db": 14.082,
+    "gain_spread_db": 3.971,
+    "detection_score": 0.64,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 16.521,
+    "gain_spread_db": 4.365,
+    "detection_score": 0.571,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 19.212,
+    "gain_spread_db": 4.818,
+    "detection_score": 0.533,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 22.241,
+    "gain_spread_db": 5.259,
+    "detection_score": 0.515,
+    "scenes": 160
+   }
+  },
+  "soft threshold": {
+   "-90 dBm": {
+    "gain_db": 12.944,
+    "gain_spread_db": 4.323,
+    "detection_score": 0.715,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 15.637,
+    "gain_spread_db": 4.704,
+    "detection_score": 0.618,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 18.521,
+    "gain_spread_db": 5.088,
+    "detection_score": 0.56,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 21.64,
+    "gain_spread_db": 5.464,
+    "detection_score": 0.528,
+    "scenes": 160
+   }
+  },
+  "local Wiener": {
+   "-90 dBm": {
+    "gain_db": 15.198,
+    "gain_spread_db": 3.575,
+    "detection_score": 0.97,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 17.168,
+    "gain_spread_db": 3.799,
+    "detection_score": 0.946,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 19.091,
+    "gain_spread_db": 3.906,
+    "detection_score": 0.903,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 21.001,
+    "gain_spread_db": 3.882,
+    "detection_score": 0.843,
+    "scenes": 160
+   }
+  },
+  "singular-value truncation": {
+   "-90 dBm": {
+    "gain_db": 10.742,
+    "gain_spread_db": 3.172,
+    "detection_score": 0.942,
+    "scenes": 160
+   },
+   "-85 dBm": {
+    "gain_db": 12.778,
+    "gain_spread_db": 4.041,
+    "detection_score": 0.871,
+    "scenes": 160
+   },
+   "-80 dBm": {
+    "gain_db": 15.429,
+    "gain_spread_db": 5.156,
+    "detection_score": 0.774,
+    "scenes": 160
+   },
+   "-75 dBm": {
+    "gain_db": 18.69,
+    "gain_spread_db": 6.353,
+    "detection_score": 0.69,
+    "scenes": 160
+   }
+  }
+ },
+ "noisy_input": {
+  "-90 dBm": {
+   "signal_to_error_db": -1.036,
+   "detection_score": 0.874
+  },
+  "-85 dBm": {
+   "signal_to_error_db": -6.03,
+   "detection_score": 0.76
+  },
+  "-80 dBm": {
+   "signal_to_error_db": -11.026,
+   "detection_score": 0.659
+  },
+  "-75 dBm": {
+   "signal_to_error_db": -16.023,
+   "detection_score": 0.59
+  }
+ },
+ "example": {
+  "scene": "fullsize_car/u_turn/west/image18",
+  "condition": "noise_-5dB",
+  "panels": {
+   "a": {
+    "content": "noisy input",
+    "signal_to_error_db": -23.19
+   },
+   "b": {
+    "content": "hard threshold",
+    "signal_to_error_db": 2.04
+   },
+   "c": {
+    "content": "local Wiener gain",
+    "signal_to_error_db": 0.01
+   },
+   "d": {
+    "content": "clean reference",
+    "signal_to_error_db": null
+   },
+   "e": {
+    "content": "network, clean targets",
+    "signal_to_error_db": 3.53
+   },
+   "f": {
+    "content": "network, noisy targets",
+    "signal_to_error_db": 3.48
+   },
+   "g": {
+    "content": "network, one recording",
+    "signal_to_error_db": 3.33
+   }
+  }
+ },
+ "training": {
+  "supervised": {
+   "best_validation_loss": 0.08113402881038685,
+   "best_iteration": 4000,
+   "seconds": 953,
+   "first_validation_loss": 0.08438
+  },
+  "noise2noise": {
+   "best_validation_loss": 1.8431370308001835,
+   "best_iteration": 4000,
+   "seconds": 962,
+   "first_validation_loss": 1.84776
+  },
+  "pulse_split": {
+   "best_validation_loss": 1.0227962285280228,
+   "best_iteration": 3500,
+   "seconds": 1079,
+   "first_validation_loss": 1.02549
+  }
+ }
+}

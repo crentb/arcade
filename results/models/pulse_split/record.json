@@ -1,0 +1,26 @@
+{
+ "mode": "pulse_split",
+ "iterations": 4000,
+ "batch": 16,
+ "patch": [
+  64,
+  128
+ ],
+ "learning_rate_start": 0.002,
+ "learning_rate_end": 0.0001,
+ "learning_rate_schedule": "half-cosine from start to end",
+ "optimizer": "Adam (default momentum terms 0.9 and 0.999, no weight decay)",
+ "width": 16,
+ "weights": 164161,
+ "seed": 0,
+ "validate_every": 250,
+ "validation_patches": 384,
+ "training_scenes": 380,
+ "validation_scenes": 80,
+ "threads": 4,
+ "best_iteration": 3500,
+ "best_validation_loss": 1.0227962285280228,
+ "seconds": 1079,
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.5"
+}

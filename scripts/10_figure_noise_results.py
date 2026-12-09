@@ -146,7 +146,9 @@ def main() -> None:
         ax.set_ylabel(ylabel)
         ax.set_xticks([-90, -85, -80, -75])
         plotting.letter(ax, panel)
-    b.set_ylim(0.45, 1.02)
+    # Headroom above 1: the ideal Wiener gain scores exactly 1, and its line must pass below
+    # the panel letter, not through it.
+    b.set_ylim(0.45, 1.08)
     # One legend for both panels, under the figure, so that no curve is covered.
     handles, labels = b.get_legend_handles_labels()
     fig.legend(handles, labels, loc="outside lower center", ncol=3, handlelength=2.2, columnspacing=1.4)
@@ -194,9 +196,12 @@ def main() -> None:
                 None if name == "clean reference" else round(metrics.signal_to_error_db(image, reference), 2)
             ),
         }
-    # Seven panels in a grid of eight: the last place holds the colour bar.
+    # Seven panels in a grid of eight: the last place holds the colour bar. The bar is a slim
+    # strip drawn inside that empty place (7 % of its width, full height, ticks to its right),
+    # so it takes no room from the grid and the gaps between the four columns stay equal.
     flat[7].axis("off")
-    plotting.colorbar(fig, drawn, flat[7], "Power (dBm)", fraction=0.5, pad=0.0, location="left")
+    strip = flat[7].inset_axes([0.0, 0.0, 0.07, 1.0])
+    plotting.colorbar(fig, drawn, flat[7], "Power (dBm)", cax=strip)
     plotting.save(fig, out / "noise_examples.png")
 
     # --- 4. Figure 3: validation loss during training ----------------------------------------------
@@ -227,6 +232,9 @@ def main() -> None:
     ax.set_xlabel("Training iteration")
     ax.set_ylabel("Validation loss / final value")
     ax.legend()
+    # Headroom at the top, so the panel letter clears the first point of the clean-target curve.
+    low, high = ax.get_ylim()
+    ax.set_ylim(low, high + 0.12 * (high - low))
     plotting.letter(ax, "a")
     plotting.save(fig, out / "noise_training.png")
 

@@ -34,6 +34,10 @@ Side effects / non-obvious behaviour
 * Refuses to overwrite an existing figure.
 * "Best model" in panel d is the one with the highest overall accuracy under the
   held-out-direction protocol; its name is written next to the numbers.
+* The bars of panels a and c are grouped by protocol and coloured by model, with the
+  colours of panel b, so one legend for the four models (above the panels) serves
+  panels a to c and no legend covers data. Protocol names are short enough to sit
+  side by side under the groups; the long model names would collide there.
 """
 
 from __future__ import annotations
@@ -55,11 +59,12 @@ MODELS = {
     "random forest": ("Random forest", plotting.GREEN, "s"),
     "convolutional network": ("Convolutional network", plotting.BLUE, "o"),
 }
-# name of the protocol in the tables -> (legend label, colour)
+# name of the protocol in the tables -> tick label under its group of bars, on two lines so
+# that three groups fit side by side. Honest protocols first; the leaky random split last.
 PROTOCOLS = {
-    "held-out direction": ("Held-out direction", plotting.BLUE),
-    "random images": ("Random images", plotting.ORANGE),
-    "held-out vehicle": ("Held-out vehicle", plotting.GREEN),
+    "held-out direction": "Held-out\ndirection",
+    "held-out vehicle": "Held-out\nvehicle",
+    "random images": "Random\nimages",
 }
 CONDITIONS = [
     "noise_-5dB",
@@ -75,33 +80,39 @@ CONDITION_TICKS = ["-5", "0", "+5", "+10", "2.5", "5", "7.5", "10"]
 MANEUVER_NAMES = {"left_turn": "Left", "right_turn": "Right", "straight": "Straight", "u_turn": "U-turn"}
 
 
-def grouped_bars(ax, accuracy: pd.DataFrame, protocols: list[str], models: list[str]) -> dict:
-    """Bars of overall accuracy: one group per model, one bar per protocol. Returns the values.
+def bar_offsets(n_models: int) -> np.ndarray:
+    """Shift of each model's bar from the centre of its group (four models: -0.3, -0.1, +0.1, +0.3)."""
+    width = 0.8 / n_models
+    return (np.arange(n_models) - (n_models - 1) / 2) * width
 
-    The loop draws one protocol per pass. With two protocols and four models:
-      pass 1 (j = 0): four bars, one per model, each shifted 0.2 to the left of its
-                      group's centre
-      pass 2 (j = 1): four bars shifted 0.2 to the right
-    so each model ends up with a pair of bars side by side.
+
+def grouped_bars(ax, accuracy: pd.DataFrame, protocols: list[str], models: list[str]) -> dict:
+    """Bars of overall accuracy: one group per protocol, one bar per model in the model's colour.
+
+    Returns {protocol: {model: accuracy}}. The loop draws one model per pass. With four
+    models and two protocols:
+      pass 1 (i = 0, logistic regression):    two bars, one per protocol, each 0.3 left
+                                              of its group's centre, in orange
+      pass 2 (i = 1, support vector machine): two bars 0.1 left of centre, in vermillion
+      passes 3 and 4:                         0.1 and 0.3 right of centre
+    so each protocol ends up with the four models side by side, in panel b's colours.
     """
     overall = accuracy[accuracy["condition"] == "all"].set_index(["protocol", "model"])["accuracy"]
-    width = 0.8 / len(protocols)
-    values: dict = {}
-    for j, protocol in enumerate(protocols):
-        heights = [float(overall.get((protocol, model), np.nan)) for model in models]
-        positions = np.arange(len(models)) + (j - (len(protocols) - 1) / 2) * width
+    width = 0.8 / len(models)
+    values: dict = {protocol: {} for protocol in protocols}
+    for i, (model, offset) in enumerate(zip(models, bar_offsets(len(models)))):
+        heights = [float(overall.get((protocol, model), np.nan)) for protocol in protocols]
         ax.bar(
-            positions,
+            np.arange(len(protocols)) + offset,
             heights,
             width=width * 0.92,
-            color=PROTOCOLS[protocol][1],
+            color=MODELS[model][1],
             edgecolor="black",
             linewidth=0.6,
-            label=PROTOCOLS[protocol][0],
         )
-        values[protocol] = dict(zip(models, heights))
-    # Model names on two lines, so that four of them fit under the bars.
-    ax.set_xticks(np.arange(len(models)), [MODELS[model][0].replace(" ", "\n", 1) for model in models])
+        for protocol, height in zip(protocols, heights):
+            values[protocol][model] = height
+    ax.set_xticks(np.arange(len(protocols)), [PROTOCOLS[protocol] for protocol in protocols])
     return values
 
 
@@ -134,7 +145,6 @@ def main() -> None:
     a.set_ylabel("Vehicle accuracy")
     lowest = min(min(values.values()) for values in record["vehicle_overall"].values())
     a.set_ylim(max(0.0, np.floor(lowest * 20) / 20 - 0.05), 1.0)  # start the axis just below the lowest bar
-    a.legend(loc="lower right")
 
     # --- 3. Panel b: vehicle accuracy at each condition (held-out direction) ---------------------
     held_out = vehicle_accuracy[vehicle_accuracy["protocol"] == "held-out direction"]
@@ -151,21 +161,23 @@ def main() -> None:
         record["vehicle_by_condition"][model] = dict(zip(CONDITIONS, values))
     b.axvline(3.5, color=plotting.BLACK, ls=plotting.DASH, lw=0.8)
     b.set_xticks(range(8), CONDITION_TICKS)
+    b.set_xlim(-0.7, 7.4)  # room at the left, so the panel letter clears the first points
     b.set_xlabel("Noise label (dB)            Wind speed (m/s)")
     b.set_ylabel("Vehicle accuracy")
-    b.legend(loc="lower right", fontsize=8)
 
     # --- 4. Panel c: maneuver accuracy per protocol; the vote over a drive as markers ------------
     protocols = [protocol for protocol in PROTOCOLS if protocol in set(maneuver_accuracy["protocol"])]
     record["maneuver_overall"] = grouped_bars(c, maneuver_accuracy, protocols, models)
     vote = drives.set_index(["protocol", "model"])["drive_accuracy"]
-    width = 0.8 / len(protocols)
-    record["maneuver_drive_vote"] = {}
-    for j, protocol in enumerate(protocols):
-        heights = [float(vote.get((protocol, model), np.nan)) for model in models]
-        positions = np.arange(len(models)) + (j - (len(protocols) - 1) / 2) * width  # the centre of each bar
+    record["maneuver_drive_vote"] = {protocol: {} for protocol in protocols}
+    # One pass per model, as for the bars: a white diamond over each of its bars marks the
+    # accuracy of the majority vote over all the images of a drive.
+    #   pass 1 (i = 0, logistic regression):    diamonds 0.3 left of each group's centre
+    #   pass 2 (i = 1, support vector machine): diamonds 0.1 left of centre, and so on
+    for i, (model, offset) in enumerate(zip(models, bar_offsets(len(models)))):
+        heights = [float(vote.get((protocol, model), np.nan)) for protocol in protocols]
         c.plot(
-            positions,
+            np.arange(len(protocols)) + offset,  # the centre of each of this model's bars
             heights,
             ls="none",
             marker="D",
@@ -173,13 +185,17 @@ def main() -> None:
             color="white",
             markeredgecolor="black",
             markeredgewidth=1.0,
-            label="Vote over the drive" if j == 0 else None,
+            label="Vote over the drive" if i == 0 else None,
         )
-        record["maneuver_drive_vote"][protocol] = dict(zip(models, heights))
-    c.axhline(0.25, color=plotting.BLACK, ls=plotting.DASH, lw=0.8)  # four classes: guessing gives 0.25
+        for protocol, height in zip(protocols, heights):
+            record["maneuver_drive_vote"][protocol][model] = height
+    # Four classes: guessing gives 0.25.
+    c.axhline(0.25, color=plotting.BLACK, ls=plotting.DASH, lw=0.8, label="Guessing (one in four)")
     c.set_ylabel("Maneuver accuracy")
     c.set_ylim(0.0, 1.05)
-    c.legend(loc="lower left", fontsize=8, ncol=2)
+    # Its own small legend in the empty upper left (the honest protocols stay near 0.25),
+    # just right of the panel letter.
+    c.legend(loc="upper left", bbox_to_anchor=(0.07, 1.0), fontsize=8)
 
     # --- 5. Panel d: which maneuvers the best model confuses (held-out direction) ----------------
     overall = maneuver_accuracy[
@@ -225,6 +241,10 @@ def main() -> None:
     for ax, panel in zip((a, b, c), "abc"):
         plotting.letter(ax, panel)
     plotting.letter(d, "d", image=True)
+    # One legend for the four models, above both columns: panels a, b and c give each model
+    # the same colour, so no legend has to sit on the data.
+    handles, labels = b.get_legend_handles_labels()
+    fig.legend(handles, labels, loc="outside upper center", ncol=len(handles), frameon=False)
     plotting.save(fig, out)
     out.with_suffix(".json").write_text(json.dumps(record, indent=1))
     print(json.dumps(record, indent=1)[:1500])

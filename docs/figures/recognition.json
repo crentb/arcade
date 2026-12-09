@@ -1,0 +1,133 @@
+{
+ "vehicle_overall": {
+  "held-out direction": {
+   "logistic regression": 0.9871495327102804,
+   "support vector machine": 0.9770527369826435,
+   "random forest": 0.9956608811748998,
+   "convolutional network": 0.9955774365821095
+  },
+  "random images": {
+   "logistic regression": 0.9986091794158554,
+   "support vector machine": 0.9994436717663422,
+   "random forest": 1.0,
+   "convolutional network": 0.9991655076495132
+  }
+ },
+ "vehicle_by_condition": {
+  "logistic regression": {
+   "noise_-5dB": 0.9879839786381842,
+   "noise_+0dB": 0.9879839786381842,
+   "noise_+5dB": 0.9879839786381842,
+   "noise_+10dB": 0.9879839786381842,
+   "clutter_2.5mps": 0.986648865153538,
+   "clutter_5mps": 0.986648865153538,
+   "clutter_7.5mps": 0.985981308411215,
+   "clutter_10mps": 0.985981308411215
+  },
+  "support vector machine": {
+   "noise_-5dB": 0.9779706275033377,
+   "noise_+0dB": 0.9773030707610146,
+   "noise_+5dB": 0.979305740987984,
+   "noise_+10dB": 0.9786381842456608,
+   "clutter_2.5mps": 0.9766355140186916,
+   "clutter_5mps": 0.9759679572763685,
+   "clutter_7.5mps": 0.9753004005340454,
+   "clutter_10mps": 0.9753004005340454
+  },
+  "random forest": {
+   "noise_-5dB": 0.9899866488651535,
+   "noise_+0dB": 1.0,
+   "noise_+5dB": 1.0,
+   "noise_+10dB": 1.0,
+   "clutter_2.5mps": 0.9959946595460614,
+   "clutter_5mps": 0.9939919893190922,
+   "clutter_7.5mps": 0.992656875834446,
+   "clutter_10mps": 0.992656875834446
+  },
+  "convolutional network": {
+   "noise_-5dB": 0.9993324432576769,
+   "noise_+0dB": 0.9986648865153538,
+   "noise_+5dB": 0.9979973297730307,
+   "noise_+10dB": 0.9973297730307076,
+   "clutter_2.5mps": 0.992656875834446,
+   "clutter_5mps": 0.9939919893190922,
+   "clutter_7.5mps": 0.9913217623497997,
+   "clutter_10mps": 0.9933244325767691
+  }
+ },
+ "maneuver_overall": {
+  "held-out direction": {
+   "logistic regression": 0.22313084112149534,
+   "support vector machine": 0.2338117489986649,
+   "random forest": 0.24566088117489987,
+   "convolutional network": 0.2446595460614152
+  },
+  "held-out vehicle": {
+   "logistic regression": 0.25617489986648867,
+   "support vector machine": 0.26785714285714285,
+   "random forest": 0.2766188251001335,
+   "convolutional network": 0.2617656875834446
+  },
+  "random images": {
+   "logistic regression": 0.4267037552155772,
+   "support vector machine": 0.6545201668984701,
+   "random forest": 0.9154381084840055,
+   "convolutional network": 0.3237830319888734
+  }
+ },
+ "maneuver_drive_vote": {
+  "held-out direction": {
+   "logistic regression": 0.20703125,
+   "support vector machine": 0.26171875,
+   "random forest": 0.328125,
+   "convolutional network": 0.26171875
+  },
+  "held-out vehicle": {
+   "logistic regression": 0.2734375,
+   "support vector machine": 0.26953125,
+   "random forest": 0.33203125,
+   "convolutional network": 0.3125
+  },
+  "random images": {
+   "logistic regression": 0.546875,
+   "support vector machine": 0.890625,
+   "random forest": 0.9765625,
+   "convolutional network": 0.421875
+  }
+ },
+ "maneuver_confusion": {
+  "model": "random forest",
+  "classes": [
+   "left_turn",
+   "right_turn",
+   "straight",
+   "u_turn"
+  ],
+  "share_percent": [
+   [
+    21.6,
+    17.4,
+    30.8,
+    30.1
+   ],
+   [
+    25.0,
+    28.2,
+    8.4,
+    38.4
+   ],
+   [
+    47.8,
+    12.4,
+    18.1,
+    21.7
+   ],
+   [
+    30.4,
+    25.3,
+    14.0,
+    30.3
+   ]
+  ]
+ }
+}

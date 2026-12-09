@@ -112,16 +112,23 @@ def main() -> None:
     names = [str(name) for name in data["measurement_names"]]
 
     # --- 2. Top row: distances between neighbours, and the three label maps ---------------------
-    fig, axes = plt.subplots(2, 4, figsize=(plotting.FULL_WIDTH, 4.6), constrained_layout=True)
+    # 3.8 in tall: the two rows of maps with their keys need about 3.75 in at this width;
+    # a taller figure only leaves an empty band between the rows.
+    fig, axes = plt.subplots(2, 4, figsize=(plotting.FULL_WIDTH, 3.8), constrained_layout=True)
     top, bottom = axes
     drawn = top[0].imshow(data["neighbour_distance"], cmap=plotting.IMAGE_COLOUR_MAP, interpolation="nearest")
-    plotting.colorbar(
-        fig, drawn, top[0], "Distance to neighbours", location="bottom", fraction=0.08, pad=0.04
-    )
+    # The colour bar is a strip just under the map (8 % of its height, 5 % below it), drawn as
+    # an inset so that it moves with the map, the way the legends sit under panels b to d.
+    strip = top[0].inset_axes([0.0, -0.13, 1.0, 0.08])
+    plotting.colorbar(fig, drawn, top[0], "Distance to neighbours", cax=strip, orientation="horizontal")
     # Three passes, one label map each: vehicle (legend in 1 column), maneuver (2 columns,
     # because it has four classes), impairment (1 column).
     for ax, label, columns in ((top[1], "vehicle", 1), (top[2], "maneuver", 2), (top[3], "impairment", 1)):
         label_map(ax, data[f"majority_{label}"], [str(name) for name in data[f"classes_{label}"]], columns)
+    # Pin the four maps of the top row to the top of their places, so that their upper edges
+    # (and panel letters) line up although only panel a has a colour bar under it.
+    for ax in top:
+        ax.set_anchor("N")
 
     # --- 3. Bottom row: component planes -----------------------------------------------------------
     weights = data["weights"]
@@ -134,7 +141,8 @@ def main() -> None:
             fig,
             drawn,
             ax,
-            f"{SHOWN_AS.get(name, name)} (standardized)",
+            # Two lines, so that the labels of neighbouring colour bars do not run together.
+            f"{SHOWN_AS.get(name, name)}\n(standardized)",
             location="bottom",
             fraction=0.08,
             pad=0.04,

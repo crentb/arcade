@@ -21,6 +21,19 @@ ARCADE works on the complex range-Doppler images of a public, simulated 77 GHz a
 
 The settings of every method are in [docs/METHODS.md](https://github.com/crentb/arcade/blob/main/docs/METHODS.md). What the data files contain, measured rather than assumed (axes, scale, noise floors, the taper across the pulses), is in [docs/DATA.md](https://github.com/crentb/arcade/blob/main/docs/DATA.md), and a survey of where ISAR research is heading is in [docs/LITERATURE.md](https://github.com/crentb/arcade/blob/main/docs/LITERATURE.md). The results, each traced to a table in [results/](https://github.com/crentb/arcade/tree/main/results), are in [docs/RESULTS.md](https://github.com/crentb/arcade/blob/main/docs/RESULTS.md).
 
+## Results
+
+![Gain in signal-to-error ratio and detection score of every classical method and of the three networks at the four noise levels](https://raw.githubusercontent.com/crentb/arcade/main/docs/figures/noise_methods.png)
+
+*Gain in signal-to-error ratio (a) and detection score (b) of every classical method and of the three networks at the four noise levels of the data set; means over 160 test scenes.*
+
+- **Raising the SNR.** A gain network of 164,161 weights beats every classical method by 2.2 to 3.9 dB and comes within 1 dB of the ideal Wiener gain, which needs the clean image. Trained without any clean image, on noisy targets or on the two halves of single recordings, it gives up only 0.03 to 0.16 dB.
+- **Vehicle.** With whole approach directions held out for testing, the best models tell the truck from the full-size car on 99.6 % of single images, and on at least 99 % at every noise and clutter level.
+- **Maneuver.** A single image does not tell the maneuver: with held-out directions every model scores 0.22 to 0.25, no better than always answering the most common maneuver (0.255). A random split of images, which puts the same drives into training and testing, inflates this to 0.92.
+- **Without labels.** A self-organizing map of the 42 measurements separates the two vehicles (purity 0.98).
+
+The final run (9 December 2026) took about two hours on one desktop computer with four processor cores and no graphics processor. Every number is traced to its table in [docs/RESULTS.md](https://github.com/crentb/arcade/blob/main/docs/RESULTS.md), and every figure is described in [docs/figures/](https://github.com/crentb/arcade/tree/main/docs/figures).
+
 ## Installation
 
 ARCADE is installed from source:
@@ -110,7 +123,7 @@ arcade_isar/
   command_line.py          the arcade-isar command
   learning/                the neural networks: gain denoiser and classifier      [ml]
 scripts/                   00 to 13: every analysis and figure; run_all.sh runs them in order
-results/                   the result tables (small text files) and the software versions of the run
+results/                   the result tables of the final run and its software versions
 docs/                      methods, data, results, literature survey, figures, lessons
 tests/                     fast test suite on simulated scenes; no radar data needed
 ```

@@ -1,0 +1,109 @@
+protocol,model,condition,accuracy,n_test
+held-out direction,convolutional network,clutter_10mps,0.24566088117489987,1498
+held-out direction,convolutional network,clutter_2.5mps,0.24566088117489987,1498
+held-out direction,convolutional network,clutter_5mps,0.24766355140186916,1498
+held-out direction,convolutional network,clutter_7.5mps,0.24632843791722298,1498
+held-out direction,convolutional network,noise_+0dB,0.24299065420560748,1498
+held-out direction,convolutional network,noise_+10dB,0.24699599465954605,1498
+held-out direction,convolutional network,noise_+5dB,0.24299065420560748,1498
+held-out direction,convolutional network,noise_-5dB,0.2389853137516689,1498
+held-out direction,logistic regression,clutter_10mps,0.22029372496662217,1498
+held-out direction,logistic regression,clutter_2.5mps,0.21962616822429906,1498
+held-out direction,logistic regression,clutter_5mps,0.22096128170894527,1498
+held-out direction,logistic regression,clutter_7.5mps,0.22229639519359146,1498
+held-out direction,logistic regression,noise_+0dB,0.23164218958611482,1498
+held-out direction,logistic regression,noise_+10dB,0.22696929238985314,1498
+held-out direction,logistic regression,noise_+5dB,0.22296395193591456,1498
+held-out direction,logistic regression,noise_-5dB,0.22029372496662217,1498
+held-out direction,random forest,clutter_10mps,0.23965287049399198,1498
+held-out direction,random forest,clutter_2.5mps,0.24632843791722298,1498
+held-out direction,random forest,clutter_5mps,0.24766355140186916,1498
+held-out direction,random forest,clutter_7.5mps,0.24899866488651534,1498
+held-out direction,random forest,noise_+0dB,0.25433911882510013,1498
+held-out direction,random forest,noise_+10dB,0.24699599465954605,1498
+held-out direction,random forest,noise_+5dB,0.23965287049399198,1498
+held-out direction,random forest,noise_-5dB,0.2416555407209613,1498
+held-out direction,support vector machine,clutter_10mps,0.2349799732977303,1498
+held-out direction,support vector machine,clutter_2.5mps,0.23164218958611482,1498
+held-out direction,support vector machine,clutter_5mps,0.23431241655540722,1498
+held-out direction,support vector machine,clutter_7.5mps,0.2349799732977303,1498
+held-out direction,support vector machine,noise_+0dB,0.232977303070761,1498
+held-out direction,support vector machine,noise_+10dB,0.2376502002670227,1498
+held-out direction,support vector machine,noise_+5dB,0.2349799732977303,1498
+held-out direction,support vector machine,noise_-5dB,0.22897196261682243,1498
+held-out vehicle,convolutional network,clutter_10mps,0.2616822429906542,1498
+held-out vehicle,convolutional network,clutter_2.5mps,0.2623497997329773,1498
+held-out vehicle,convolutional network,clutter_5mps,0.2616822429906542,1498
+held-out vehicle,convolutional network,clutter_7.5mps,0.2616822429906542,1498
+held-out vehicle,convolutional network,noise_+0dB,0.2650200267022697,1498
+held-out vehicle,convolutional network,noise_+10dB,0.260347129506008,1498
+held-out vehicle,convolutional network,noise_+5dB,0.2623497997329773,1498
+held-out vehicle,convolutional network,noise_-5dB,0.2590120160213618,1498
+held-out vehicle,logistic regression,clutter_10mps,0.2583444592790387,1498
+held-out vehicle,logistic regression,clutter_2.5mps,0.26101468624833113,1498
+held-out vehicle,logistic regression,clutter_5mps,0.260347129506008,1498
+held-out vehicle,logistic regression,clutter_7.5mps,0.2616822429906542,1498
+held-out vehicle,logistic regression,noise_+0dB,0.24899866488651534,1498
+held-out vehicle,logistic regression,noise_+10dB,0.2596795727636849,1498
+held-out vehicle,logistic regression,noise_+5dB,0.24566088117489987,1498
+held-out vehicle,logistic regression,noise_-5dB,0.253671562082777,1498
+held-out vehicle,random forest,clutter_10mps,0.2850467289719626,1498
+held-out vehicle,random forest,clutter_2.5mps,0.27837116154873165,1498
+held-out vehicle,random forest,clutter_5mps,0.27303070761014686,1498
+held-out vehicle,random forest,clutter_7.5mps,0.2750333778371162,1498
+held-out vehicle,random forest,noise_+0dB,0.2903871829105474,1498
+held-out vehicle,random forest,noise_+10dB,0.28371161548731644,1498
+held-out vehicle,random forest,noise_+5dB,0.27770360480640854,1498
+held-out vehicle,random forest,noise_-5dB,0.24966622162883845,1498
+held-out vehicle,support vector machine,clutter_10mps,0.27369826435246997,1498
+held-out vehicle,support vector machine,clutter_2.5mps,0.27236315086782376,1498
+held-out vehicle,support vector machine,clutter_5mps,0.2703604806408545,1498
+held-out vehicle,support vector machine,clutter_7.5mps,0.2703604806408545,1498
+held-out vehicle,support vector machine,noise_+0dB,0.26635514018691586,1498
+held-out vehicle,support vector machine,noise_+10dB,0.2696929238985314,1498
+held-out vehicle,support vector machine,noise_+5dB,0.2690253671562083,1498
+held-out vehicle,support vector machine,noise_-5dB,0.25100133511348466,1498
+random images,convolutional network,clutter_10mps,0.328159645232816,451
+random images,convolutional network,clutter_2.5mps,0.3141025641025641,468
+random images,convolutional network,clutter_5mps,0.3384615384615385,455
+random images,convolutional network,clutter_7.5mps,0.31947483588621445,457
+random images,convolutional network,noise_+0dB,0.2972972972972973,444
+random images,convolutional network,noise_+10dB,0.32166301969365424,457
+random images,convolutional network,noise_+5dB,0.2976190476190476,420
+random images,convolutional network,noise_-5dB,0.3724604966139955,443
+random images,logistic regression,clutter_10mps,0.4523281596452328,451
+random images,logistic regression,clutter_2.5mps,0.43803418803418803,468
+random images,logistic regression,clutter_5mps,0.45494505494505494,455
+random images,logistic regression,clutter_7.5mps,0.4223194748358862,457
+random images,logistic regression,noise_+0dB,0.4189189189189189,444
+random images,logistic regression,noise_+10dB,0.4179431072210066,457
+random images,logistic regression,noise_+5dB,0.4238095238095238,420
+random images,logistic regression,noise_-5dB,0.3837471783295711,443
+random images,random forest,clutter_10mps,0.9534368070953437,451
+random images,random forest,clutter_2.5mps,0.9615384615384616,468
+random images,random forest,clutter_5mps,0.9626373626373627,455
+random images,random forest,clutter_7.5mps,0.9715536105032823,457
+random images,random forest,noise_+0dB,0.918918918918919,444
+random images,random forest,noise_+10dB,0.949671772428884,457
+random images,random forest,noise_+5dB,0.9452380952380952,420
+random images,random forest,noise_-5dB,0.654627539503386,443
+random images,support vector machine,clutter_10mps,0.6807095343680709,451
+random images,support vector machine,clutter_2.5mps,0.6752136752136753,468
+random images,support vector machine,clutter_5mps,0.676923076923077,455
+random images,support vector machine,clutter_7.5mps,0.6630196936542669,457
+random images,support vector machine,noise_+0dB,0.6486486486486487,444
+random images,support vector machine,noise_+10dB,0.6892778993435449,457
+random images,support vector machine,noise_+5dB,0.65,420
+random images,support vector machine,noise_-5dB,0.5485327313769752,443
+held-out direction,convolutional network,all,0.2446595460614152,11984
+held-out direction,logistic regression,all,0.22313084112149534,11984
+held-out direction,random forest,all,0.24566088117489987,11984
+held-out direction,support vector machine,all,0.2338117489986649,11984
+held-out vehicle,convolutional network,all,0.2617656875834446,11984
+held-out vehicle,logistic regression,all,0.25617489986648867,11984
+held-out vehicle,random forest,all,0.2766188251001335,11984
+held-out vehicle,support vector machine,all,0.26785714285714285,11984
+random images,convolutional network,all,0.3237830319888734,3595
+random images,logistic regression,all,0.4267037552155772,3595
+random images,random forest,all,0.9154381084840055,3595
+random images,support vector machine,all,0.6545201668984701,3595

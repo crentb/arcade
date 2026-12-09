@@ -104,6 +104,9 @@ def main() -> None:
     a.set_xlabel("Noise label of the file (dB)")
     a.set_ylabel("Estimated noise floor (dBm)")
     a.legend(loc="upper right")
+    # Headroom at the top, so the panel letter clears the highest violin (-75 dBm).
+    low, high = a.get_ylim()
+    a.set_ylim(low, high + 0.12 * (high - low))
     record["noise_floor_dbm"] = {
         f"{level:+g}": {"mean": float(group.mean()), "std": float(group.std()), "n": int(len(group))}
         for level, group in zip(levels, groups)
@@ -131,6 +134,9 @@ def main() -> None:
     b.set_xlabel("Doppler spread (Hz)")
     b.set_ylabel("Range extent (m)")
     b.legend(loc="upper right", markerscale=2.5)
+    # Headroom at the top, so the panel letter clears the longest trucks.
+    low, high = b.get_ylim()
+    b.set_ylim(low, high + 0.12 * (high - low))
 
     # --- 4. Panels c and d: histories through a drive, by maneuver ---------------------------------
     record["by_maneuver"] = {}
@@ -152,7 +158,10 @@ def main() -> None:
     for ax, ylabel in ((c, "Doppler spread (Hz)"), (d, "Tilt (range-Doppler correlation)")):
         ax.set_xlabel("Time in the drive (s)")
         ax.set_ylabel(ylabel)
-    c.legend(loc="best", ncol=2)
+    # The legend goes in the upper right, in one column, with headroom above the highest
+    # peak: there every curve has fallen back below about 300 Hz, so no curve is covered.
+    c.set_ylim(0.0, 1.25 * c.get_ylim()[1])
+    c.legend(loc="upper right")
 
     for ax, panel in zip((a, b, c, d), "abcd"):
         plotting.letter(ax, panel)

@@ -1,0 +1,58 @@
+{
+ "noise_floor_dbm": {
+  "-5": {
+   "mean": -74.97806562082778,
+   "std": 0.029787947037350753,
+   "n": 1498
+  },
+  "+0": {
+   "mean": -79.96193251001336,
+   "std": 0.04487379369954756,
+   "n": 1498
+  },
+  "+5": {
+   "mean": -84.93557389853137,
+   "std": 0.06845315887209166,
+   "n": 1498
+  },
+  "+10": {
+   "mean": -89.89661522029374,
+   "std": 0.10393349230677423,
+   "n": 1498
+  }
+ },
+ "by_vehicle": {
+  "truck": {
+   "range_extent_m_median": 5.56390977443609,
+   "doppler_spread_hz_median": 197.94799999999998,
+   "n": 749
+  },
+  "fullsize_car": {
+   "range_extent_m_median": 1.9548872180451127,
+   "doppler_spread_hz_median": 29.9266,
+   "n": 749
+  }
+ },
+ "by_maneuver": {
+  "straight": {
+   "doppler_spread_hz_mean": 123.33037418421053,
+   "tilt_mean": 0.04946541036842105,
+   "n": 380
+  },
+  "left_turn": {
+   "doppler_spread_hz_mean": 170.72703758241758,
+   "tilt_mean": 0.01163071302197802,
+   "n": 364
+  },
+  "right_turn": {
+   "doppler_spread_hz_mean": 152.83271787958114,
+   "tilt_mean": 0.08220074751570682,
+   "n": 382
+  },
+  "u_turn": {
+   "doppler_spread_hz_mean": 275.8268102150538,
+   "tilt_mean": 0.06660255368548387,
+   "n": 372
+  }
+ }
+}
