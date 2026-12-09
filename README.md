@@ -6,8 +6,6 @@ Automotive Radar Classification And DEnoising: raising the signal-to-noise ratio
 [![Python](https://img.shields.io/badge/python-3.10--3.14-blue)](https://github.com/crentb/arcade/blob/main/pyproject.toml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/crentb/arcade/blob/main/LICENSE)
 
-<!-- hero -->
-
 ARCADE works on the complex range-Doppler images of a public, simulated 77 GHz automotive radar data set (Pandey and Ram, IEEE DataPort). It is organized around two questions. How far can the signal-to-noise ratio (SNR) of a single radar image be raised, and how close do methods that never see a clean image come to one trained on clean images? And what can a single image say about the vehicle and its maneuver, once the test is built so that no drive appears in both training and testing? Every number in this repository is produced by the scripts in [scripts/](https://github.com/crentb/arcade/tree/main/scripts), which read the published archives directly, and every figure is drawn by those scripts.
 
 ## Methods
@@ -22,8 +20,6 @@ ARCADE works on the complex range-Doppler images of a public, simulated 77 GHz a
 | Test with known truth | A point-scatterer simulator | none | `arcade_isar.simulate` |
 
 The settings of every method are in [docs/METHODS.md](https://github.com/crentb/arcade/blob/main/docs/METHODS.md). What the data files contain, measured rather than assumed (axes, scale, noise floors, the taper across the pulses), is in [docs/DATA.md](https://github.com/crentb/arcade/blob/main/docs/DATA.md), and a survey of where ISAR research is heading is in [docs/LITERATURE.md](https://github.com/crentb/arcade/blob/main/docs/LITERATURE.md). The results, each traced to a table in [results/](https://github.com/crentb/arcade/tree/main/results), are in [docs/RESULTS.md](https://github.com/crentb/arcade/blob/main/docs/RESULTS.md).
-
-<!-- results -->
 
 ## Installation
 
