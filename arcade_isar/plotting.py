@@ -88,7 +88,9 @@ STYLE = {
     "savefig.pad_inches": 0.04,
     "savefig.facecolor": "white",
 }
-plt.rcParams.update(STYLE)
+# Newer matplotlib type hints accept only its own setting names as keys, which a plain
+# dictionary cannot promise; every key above is one of them, so this call is exempt.
+plt.rcParams.update(STYLE)  # type: ignore[arg-type]
 
 # --- 2. Colours: the Okabe-Ito set (distinguishable with every common colour blindness) -------
 BLUE, ORANGE, GREEN, VERMILLION = "#0072b2", "#e69f00", "#009e73", "#d55e00"
