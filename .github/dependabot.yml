@@ -8,6 +8,11 @@ updates:
   # and in development.
   - package-ecosystem: pip
     directory: "/"
+    # results/environment_pip_freeze.txt records the exact versions the published
+    # results were computed with. It reads like a requirements file but is a record:
+    # "updating" it would make the record false, so it is never scanned.
+    exclude-paths:
+      - "results/**"
     schedule:
       interval: weekly
       day: monday
