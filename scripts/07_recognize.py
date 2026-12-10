@@ -46,7 +46,7 @@ Inputs
 --out     results folder (created; refused if it already holds results)
 --epochs  passes through the training pictures for the network (default 6)
 --seed    seed of the random split, the forest and the network (default 0)
---skip-network  classical models only (fast)
+--skip-network  classical models only (fast; the table then needs no pictures)
 
 Outputs
 -------
@@ -119,7 +119,9 @@ def main() -> None:
 
     # --- 2. Load the table ------------------------------------------------------------------
     table = pd.read_csv(Path(args.table) / "images.csv")
-    pictures = np.load(Path(args.table) / "pictures.npy", mmap_mode="r")
+    # The pictures feed only the network; a table without them (the drive table of step
+    # 14) can still be used with --skip-network.
+    pictures = None if args.skip_network else np.load(Path(args.table) / "pictures.npy", mmap_mode="r")
     classes = sorted(table[args.task].unique())
     labels = (
         table[args.task].map({name: k for k, name in enumerate(classes)}).to_numpy()

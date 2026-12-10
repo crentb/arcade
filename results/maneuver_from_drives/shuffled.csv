@@ -1,0 +1,2401 @@
+protocol,descriptor,model,shuffle,accuracy
+held-out direction,shape,logistic regression,0,0.2578
+held-out direction,shape,logistic regression,1,0.3750
+held-out direction,shape,logistic regression,2,0.1602
+held-out direction,shape,logistic regression,3,0.3945
+held-out direction,shape,logistic regression,4,0.3086
+held-out direction,shape,logistic regression,5,0.2578
+held-out direction,shape,logistic regression,6,0.3164
+held-out direction,shape,logistic regression,7,0.2461
+held-out direction,shape,logistic regression,8,0.2344
+held-out direction,shape,logistic regression,9,0.2539
+held-out direction,shape,logistic regression,10,0.1914
+held-out direction,shape,logistic regression,11,0.2812
+held-out direction,shape,logistic regression,12,0.2305
+held-out direction,shape,logistic regression,13,0.3047
+held-out direction,shape,logistic regression,14,0.2148
+held-out direction,shape,logistic regression,15,0.2422
+held-out direction,shape,logistic regression,16,0.3281
+held-out direction,shape,logistic regression,17,0.2344
+held-out direction,shape,logistic regression,18,0.1641
+held-out direction,shape,logistic regression,19,0.1914
+held-out direction,shape,logistic regression,20,0.2656
+held-out direction,shape,logistic regression,21,0.3516
+held-out direction,shape,logistic regression,22,0.1992
+held-out direction,shape,logistic regression,23,0.1836
+held-out direction,shape,logistic regression,24,0.1641
+held-out direction,shape,logistic regression,25,0.3477
+held-out direction,shape,logistic regression,26,0.2461
+held-out direction,shape,logistic regression,27,0.2500
+held-out direction,shape,logistic regression,28,0.3086
+held-out direction,shape,logistic regression,29,0.2188
+held-out direction,shape,logistic regression,30,0.1328
+held-out direction,shape,logistic regression,31,0.2734
+held-out direction,shape,logistic regression,32,0.1328
+held-out direction,shape,logistic regression,33,0.2969
+held-out direction,shape,logistic regression,34,0.2266
+held-out direction,shape,logistic regression,35,0.3086
+held-out direction,shape,logistic regression,36,0.3398
+held-out direction,shape,logistic regression,37,0.2930
+held-out direction,shape,logistic regression,38,0.2422
+held-out direction,shape,logistic regression,39,0.3477
+held-out direction,shape,logistic regression,40,0.2148
+held-out direction,shape,logistic regression,41,0.1836
+held-out direction,shape,logistic regression,42,0.2969
+held-out direction,shape,logistic regression,43,0.1992
+held-out direction,shape,logistic regression,44,0.1484
+held-out direction,shape,logistic regression,45,0.2188
+held-out direction,shape,logistic regression,46,0.3320
+held-out direction,shape,logistic regression,47,0.1719
+held-out direction,shape,logistic regression,48,0.2695
+held-out direction,shape,logistic regression,49,0.2109
+held-out direction,shape,logistic regression,50,0.2461
+held-out direction,shape,logistic regression,51,0.2070
+held-out direction,shape,logistic regression,52,0.3125
+held-out direction,shape,logistic regression,53,0.1875
+held-out direction,shape,logistic regression,54,0.1445
+held-out direction,shape,logistic regression,55,0.4492
+held-out direction,shape,logistic regression,56,0.2500
+held-out direction,shape,logistic regression,57,0.2422
+held-out direction,shape,logistic regression,58,0.3086
+held-out direction,shape,logistic regression,59,0.1367
+held-out direction,shape,logistic regression,60,0.2227
+held-out direction,shape,logistic regression,61,0.3945
+held-out direction,shape,logistic regression,62,0.3320
+held-out direction,shape,logistic regression,63,0.3008
+held-out direction,shape,logistic regression,64,0.2266
+held-out direction,shape,logistic regression,65,0.2227
+held-out direction,shape,logistic regression,66,0.2734
+held-out direction,shape,logistic regression,67,0.1523
+held-out direction,shape,logistic regression,68,0.1562
+held-out direction,shape,logistic regression,69,0.2734
+held-out direction,shape,logistic regression,70,0.1797
+held-out direction,shape,logistic regression,71,0.3633
+held-out direction,shape,logistic regression,72,0.2539
+held-out direction,shape,logistic regression,73,0.2383
+held-out direction,shape,logistic regression,74,0.2695
+held-out direction,shape,logistic regression,75,0.1680
+held-out direction,shape,logistic regression,76,0.2070
+held-out direction,shape,logistic regression,77,0.2305
+held-out direction,shape,logistic regression,78,0.1914
+held-out direction,shape,logistic regression,79,0.3711
+held-out direction,shape,logistic regression,80,0.1445
+held-out direction,shape,logistic regression,81,0.3672
+held-out direction,shape,logistic regression,82,0.2891
+held-out direction,shape,logistic regression,83,0.3047
+held-out direction,shape,logistic regression,84,0.1172
+held-out direction,shape,logistic regression,85,0.2109
+held-out direction,shape,logistic regression,86,0.3203
+held-out direction,shape,logistic regression,87,0.2852
+held-out direction,shape,logistic regression,88,0.1758
+held-out direction,shape,logistic regression,89,0.2500
+held-out direction,shape,logistic regression,90,0.1211
+held-out direction,shape,logistic regression,91,0.2930
+held-out direction,shape,logistic regression,92,0.2500
+held-out direction,shape,logistic regression,93,0.2031
+held-out direction,shape,logistic regression,94,0.2539
+held-out direction,shape,logistic regression,95,0.1797
+held-out direction,shape,logistic regression,96,0.2539
+held-out direction,shape,logistic regression,97,0.1562
+held-out direction,shape,logistic regression,98,0.2383
+held-out direction,shape,logistic regression,99,0.2305
+held-out direction,shape,logistic regression,100,0.1641
+held-out direction,shape,logistic regression,101,0.1055
+held-out direction,shape,logistic regression,102,0.2031
+held-out direction,shape,logistic regression,103,0.3281
+held-out direction,shape,logistic regression,104,0.1641
+held-out direction,shape,logistic regression,105,0.1562
+held-out direction,shape,logistic regression,106,0.1758
+held-out direction,shape,logistic regression,107,0.4336
+held-out direction,shape,logistic regression,108,0.2188
+held-out direction,shape,logistic regression,109,0.3047
+held-out direction,shape,logistic regression,110,0.2227
+held-out direction,shape,logistic regression,111,0.1758
+held-out direction,shape,logistic regression,112,0.1992
+held-out direction,shape,logistic regression,113,0.2578
+held-out direction,shape,logistic regression,114,0.1680
+held-out direction,shape,logistic regression,115,0.1914
+held-out direction,shape,logistic regression,116,0.2305
+held-out direction,shape,logistic regression,117,0.1758
+held-out direction,shape,logistic regression,118,0.1406
+held-out direction,shape,logistic regression,119,0.2734
+held-out direction,shape,logistic regression,120,0.2773
+held-out direction,shape,logistic regression,121,0.2461
+held-out direction,shape,logistic regression,122,0.1250
+held-out direction,shape,logistic regression,123,0.1016
+held-out direction,shape,logistic regression,124,0.2070
+held-out direction,shape,logistic regression,125,0.1992
+held-out direction,shape,logistic regression,126,0.3008
+held-out direction,shape,logistic regression,127,0.2344
+held-out direction,shape,logistic regression,128,0.2695
+held-out direction,shape,logistic regression,129,0.3125
+held-out direction,shape,logistic regression,130,0.3633
+held-out direction,shape,logistic regression,131,0.2891
+held-out direction,shape,logistic regression,132,0.2539
+held-out direction,shape,logistic regression,133,0.2305
+held-out direction,shape,logistic regression,134,0.2539
+held-out direction,shape,logistic regression,135,0.1680
+held-out direction,shape,logistic regression,136,0.2695
+held-out direction,shape,logistic regression,137,0.2383
+held-out direction,shape,logistic regression,138,0.1562
+held-out direction,shape,logistic regression,139,0.2188
+held-out direction,shape,logistic regression,140,0.2891
+held-out direction,shape,logistic regression,141,0.3047
+held-out direction,shape,logistic regression,142,0.2070
+held-out direction,shape,logistic regression,143,0.2969
+held-out direction,shape,logistic regression,144,0.1836
+held-out direction,shape,logistic regression,145,0.1797
+held-out direction,shape,logistic regression,146,0.3086
+held-out direction,shape,logistic regression,147,0.2344
+held-out direction,shape,logistic regression,148,0.2891
+held-out direction,shape,logistic regression,149,0.1797
+held-out direction,shape,logistic regression,150,0.2383
+held-out direction,shape,logistic regression,151,0.1797
+held-out direction,shape,logistic regression,152,0.2383
+held-out direction,shape,logistic regression,153,0.2266
+held-out direction,shape,logistic regression,154,0.4023
+held-out direction,shape,logistic regression,155,0.1445
+held-out direction,shape,logistic regression,156,0.3008
+held-out direction,shape,logistic regression,157,0.2031
+held-out direction,shape,logistic regression,158,0.1562
+held-out direction,shape,logistic regression,159,0.2891
+held-out direction,shape,logistic regression,160,0.2852
+held-out direction,shape,logistic regression,161,0.3242
+held-out direction,shape,logistic regression,162,0.1797
+held-out direction,shape,logistic regression,163,0.1680
+held-out direction,shape,logistic regression,164,0.2148
+held-out direction,shape,logistic regression,165,0.2305
+held-out direction,shape,logistic regression,166,0.3242
+held-out direction,shape,logistic regression,167,0.2422
+held-out direction,shape,logistic regression,168,0.2305
+held-out direction,shape,logistic regression,169,0.2188
+held-out direction,shape,logistic regression,170,0.1055
+held-out direction,shape,logistic regression,171,0.1562
+held-out direction,shape,logistic regression,172,0.3633
+held-out direction,shape,logistic regression,173,0.3477
+held-out direction,shape,logistic regression,174,0.1484
+held-out direction,shape,logistic regression,175,0.2422
+held-out direction,shape,logistic regression,176,0.2578
+held-out direction,shape,logistic regression,177,0.1953
+held-out direction,shape,logistic regression,178,0.2617
+held-out direction,shape,logistic regression,179,0.2734
+held-out direction,shape,logistic regression,180,0.2539
+held-out direction,shape,logistic regression,181,0.1953
+held-out direction,shape,logistic regression,182,0.1953
+held-out direction,shape,logistic regression,183,0.3125
+held-out direction,shape,logistic regression,184,0.2148
+held-out direction,shape,logistic regression,185,0.2656
+held-out direction,shape,logistic regression,186,0.2539
+held-out direction,shape,logistic regression,187,0.2227
+held-out direction,shape,logistic regression,188,0.1680
+held-out direction,shape,logistic regression,189,0.0625
+held-out direction,shape,logistic regression,190,0.2109
+held-out direction,shape,logistic regression,191,0.0938
+held-out direction,shape,logistic regression,192,0.1875
+held-out direction,shape,logistic regression,193,0.2656
+held-out direction,shape,logistic regression,194,0.2305
+held-out direction,shape,logistic regression,195,0.3555
+held-out direction,shape,logistic regression,196,0.2148
+held-out direction,shape,logistic regression,197,0.2812
+held-out direction,shape,logistic regression,198,0.2383
+held-out direction,shape,logistic regression,199,0.1328
+held-out direction,shape,random forest,0,0.1406
+held-out direction,shape,random forest,1,0.2227
+held-out direction,shape,random forest,2,0.2031
+held-out direction,shape,random forest,3,0.4336
+held-out direction,shape,random forest,4,0.2461
+held-out direction,shape,random forest,5,0.1797
+held-out direction,shape,random forest,6,0.2500
+held-out direction,shape,random forest,7,0.1758
+held-out direction,shape,random forest,8,0.2578
+held-out direction,shape,random forest,9,0.2773
+held-out direction,shape,random forest,10,0.3945
+held-out direction,shape,random forest,11,0.3125
+held-out direction,shape,random forest,12,0.1328
+held-out direction,shape,random forest,13,0.3164
+held-out direction,shape,random forest,14,0.3086
+held-out direction,shape,random forest,15,0.2812
+held-out direction,shape,random forest,16,0.3438
+held-out direction,shape,random forest,17,0.1836
+held-out direction,shape,random forest,18,0.2383
+held-out direction,shape,random forest,19,0.1094
+held-out direction,shape,random forest,20,0.2500
+held-out direction,shape,random forest,21,0.3945
+held-out direction,shape,random forest,22,0.1562
+held-out direction,shape,random forest,23,0.2422
+held-out direction,shape,random forest,24,0.3086
+held-out direction,shape,random forest,25,0.1641
+held-out direction,shape,random forest,26,0.3203
+held-out direction,shape,random forest,27,0.2031
+held-out direction,shape,random forest,28,0.2734
+held-out direction,shape,random forest,29,0.3711
+held-out direction,shape,random forest,30,0.1953
+held-out direction,shape,random forest,31,0.2734
+held-out direction,shape,random forest,32,0.1445
+held-out direction,shape,random forest,33,0.3555
+held-out direction,shape,random forest,34,0.1992
+held-out direction,shape,random forest,35,0.3555
+held-out direction,shape,random forest,36,0.2422
+held-out direction,shape,random forest,37,0.2305
+held-out direction,shape,random forest,38,0.3164
+held-out direction,shape,random forest,39,0.2852
+held-out direction,shape,random forest,40,0.3555
+held-out direction,shape,random forest,41,0.1992
+held-out direction,shape,random forest,42,0.3711
+held-out direction,shape,random forest,43,0.1328
+held-out direction,shape,random forest,44,0.1719
+held-out direction,shape,random forest,45,0.2500
+held-out direction,shape,random forest,46,0.1836
+held-out direction,shape,random forest,47,0.1797
+held-out direction,shape,random forest,48,0.2383
+held-out direction,shape,random forest,49,0.1836
+held-out direction,shape,random forest,50,0.2109
+held-out direction,shape,random forest,51,0.2461
+held-out direction,shape,random forest,52,0.2539
+held-out direction,shape,random forest,53,0.2852
+held-out direction,shape,random forest,54,0.1641
+held-out direction,shape,random forest,55,0.3711
+held-out direction,shape,random forest,56,0.1641
+held-out direction,shape,random forest,57,0.2578
+held-out direction,shape,random forest,58,0.2266
+held-out direction,shape,random forest,59,0.1406
+held-out direction,shape,random forest,60,0.1562
+held-out direction,shape,random forest,61,0.3281
+held-out direction,shape,random forest,62,0.2422
+held-out direction,shape,random forest,63,0.2656
+held-out direction,shape,random forest,64,0.2695
+held-out direction,shape,random forest,65,0.1523
+held-out direction,shape,random forest,66,0.2812
+held-out direction,shape,random forest,67,0.2227
+held-out direction,shape,random forest,68,0.1211
+held-out direction,shape,random forest,69,0.3906
+held-out direction,shape,random forest,70,0.2734
+held-out direction,shape,random forest,71,0.4258
+held-out direction,shape,random forest,72,0.2188
+held-out direction,shape,random forest,73,0.2969
+held-out direction,shape,random forest,74,0.1797
+held-out direction,shape,random forest,75,0.1719
+held-out direction,shape,random forest,76,0.2852
+held-out direction,shape,random forest,77,0.1836
+held-out direction,shape,random forest,78,0.1758
+held-out direction,shape,random forest,79,0.3477
+held-out direction,shape,random forest,80,0.1562
+held-out direction,shape,random forest,81,0.4180
+held-out direction,shape,random forest,82,0.2422
+held-out direction,shape,random forest,83,0.2930
+held-out direction,shape,random forest,84,0.1523
+held-out direction,shape,random forest,85,0.3438
+held-out direction,shape,random forest,86,0.2344
+held-out direction,shape,random forest,87,0.2773
+held-out direction,shape,random forest,88,0.3047
+held-out direction,shape,random forest,89,0.1719
+held-out direction,shape,random forest,90,0.1328
+held-out direction,shape,random forest,91,0.2109
+held-out direction,shape,random forest,92,0.2188
+held-out direction,shape,random forest,93,0.2422
+held-out direction,shape,random forest,94,0.2656
+held-out direction,shape,random forest,95,0.3008
+held-out direction,shape,random forest,96,0.2383
+held-out direction,shape,random forest,97,0.2695
+held-out direction,shape,random forest,98,0.3164
+held-out direction,shape,random forest,99,0.2852
+held-out direction,shape,random forest,100,0.2227
+held-out direction,shape,random forest,101,0.2539
+held-out direction,shape,random forest,102,0.2852
+held-out direction,shape,random forest,103,0.2344
+held-out direction,shape,random forest,104,0.1836
+held-out direction,shape,random forest,105,0.2188
+held-out direction,shape,random forest,106,0.2383
+held-out direction,shape,random forest,107,0.3398
+held-out direction,shape,random forest,108,0.2070
+held-out direction,shape,random forest,109,0.2930
+held-out direction,shape,random forest,110,0.3242
+held-out direction,shape,random forest,111,0.0391
+held-out direction,shape,random forest,112,0.1758
+held-out direction,shape,random forest,113,0.2852
+held-out direction,shape,random forest,114,0.1719
+held-out direction,shape,random forest,115,0.2422
+held-out direction,shape,random forest,116,0.4141
+held-out direction,shape,random forest,117,0.1641
+held-out direction,shape,random forest,118,0.1836
+held-out direction,shape,random forest,119,0.2266
+held-out direction,shape,random forest,120,0.2930
+held-out direction,shape,random forest,121,0.2539
+held-out direction,shape,random forest,122,0.1680
+held-out direction,shape,random forest,123,0.1953
+held-out direction,shape,random forest,124,0.1172
+held-out direction,shape,random forest,125,0.2148
+held-out direction,shape,random forest,126,0.1680
+held-out direction,shape,random forest,127,0.2070
+held-out direction,shape,random forest,128,0.2812
+held-out direction,shape,random forest,129,0.1914
+held-out direction,shape,random forest,130,0.2852
+held-out direction,shape,random forest,131,0.2617
+held-out direction,shape,random forest,132,0.2852
+held-out direction,shape,random forest,133,0.1680
+held-out direction,shape,random forest,134,0.1406
+held-out direction,shape,random forest,135,0.1992
+held-out direction,shape,random forest,136,0.2383
+held-out direction,shape,random forest,137,0.1172
+held-out direction,shape,random forest,138,0.2383
+held-out direction,shape,random forest,139,0.0625
+held-out direction,shape,random forest,140,0.1172
+held-out direction,shape,random forest,141,0.2852
+held-out direction,shape,random forest,142,0.1875
+held-out direction,shape,random forest,143,0.3047
+held-out direction,shape,random forest,144,0.2070
+held-out direction,shape,random forest,145,0.2852
+held-out direction,shape,random forest,146,0.2266
+held-out direction,shape,random forest,147,0.1055
+held-out direction,shape,random forest,148,0.4023
+held-out direction,shape,random forest,149,0.1367
+held-out direction,shape,random forest,150,0.3555
+held-out direction,shape,random forest,151,0.1680
+held-out direction,shape,random forest,152,0.2539
+held-out direction,shape,random forest,153,0.2891
+held-out direction,shape,random forest,154,0.2930
+held-out direction,shape,random forest,155,0.2305
+held-out direction,shape,random forest,156,0.2266
+held-out direction,shape,random forest,157,0.3086
+held-out direction,shape,random forest,158,0.0664
+held-out direction,shape,random forest,159,0.3750
+held-out direction,shape,random forest,160,0.1836
+held-out direction,shape,random forest,161,0.2852
+held-out direction,shape,random forest,162,0.0664
+held-out direction,shape,random forest,163,0.1250
+held-out direction,shape,random forest,164,0.2930
+held-out direction,shape,random forest,165,0.1484
+held-out direction,shape,random forest,166,0.3516
+held-out direction,shape,random forest,167,0.2852
+held-out direction,shape,random forest,168,0.2578
+held-out direction,shape,random forest,169,0.3086
+held-out direction,shape,random forest,170,0.2070
+held-out direction,shape,random forest,171,0.1719
+held-out direction,shape,random forest,172,0.2891
+held-out direction,shape,random forest,173,0.3398
+held-out direction,shape,random forest,174,0.0820
+held-out direction,shape,random forest,175,0.3008
+held-out direction,shape,random forest,176,0.2031
+held-out direction,shape,random forest,177,0.1016
+held-out direction,shape,random forest,178,0.1836
+held-out direction,shape,random forest,179,0.1719
+held-out direction,shape,random forest,180,0.3164
+held-out direction,shape,random forest,181,0.1914
+held-out direction,shape,random forest,182,0.2188
+held-out direction,shape,random forest,183,0.3320
+held-out direction,shape,random forest,184,0.2109
+held-out direction,shape,random forest,185,0.1445
+held-out direction,shape,random forest,186,0.2617
+held-out direction,shape,random forest,187,0.2422
+held-out direction,shape,random forest,188,0.1797
+held-out direction,shape,random forest,189,0.1367
+held-out direction,shape,random forest,190,0.1875
+held-out direction,shape,random forest,191,0.0859
+held-out direction,shape,random forest,192,0.2227
+held-out direction,shape,random forest,193,0.2734
+held-out direction,shape,random forest,194,0.2852
+held-out direction,shape,random forest,195,0.1875
+held-out direction,shape,random forest,196,0.2383
+held-out direction,shape,random forest,197,0.1016
+held-out direction,shape,random forest,198,0.2891
+held-out direction,shape,random forest,199,0.1289
+held-out direction,shape and level,logistic regression,0,0.2422
+held-out direction,shape and level,logistic regression,1,0.3477
+held-out direction,shape and level,logistic regression,2,0.1680
+held-out direction,shape and level,logistic regression,3,0.3516
+held-out direction,shape and level,logistic regression,4,0.2578
+held-out direction,shape and level,logistic regression,5,0.2031
+held-out direction,shape and level,logistic regression,6,0.2734
+held-out direction,shape and level,logistic regression,7,0.2227
+held-out direction,shape and level,logistic regression,8,0.1797
+held-out direction,shape and level,logistic regression,9,0.3242
+held-out direction,shape and level,logistic regression,10,0.2031
+held-out direction,shape and level,logistic regression,11,0.2617
+held-out direction,shape and level,logistic regression,12,0.2148
+held-out direction,shape and level,logistic regression,13,0.2969
+held-out direction,shape and level,logistic regression,14,0.2422
+held-out direction,shape and level,logistic regression,15,0.3320
+held-out direction,shape and level,logistic regression,16,0.3047
+held-out direction,shape and level,logistic regression,17,0.2188
+held-out direction,shape and level,logistic regression,18,0.1992
+held-out direction,shape and level,logistic regression,19,0.1758
+held-out direction,shape and level,logistic regression,20,0.2578
+held-out direction,shape and level,logistic regression,21,0.3594
+held-out direction,shape and level,logistic regression,22,0.1797
+held-out direction,shape and level,logistic regression,23,0.2188
+held-out direction,shape and level,logistic regression,24,0.1406
+held-out direction,shape and level,logistic regression,25,0.3359
+held-out direction,shape and level,logistic regression,26,0.2188
+held-out direction,shape and level,logistic regression,27,0.2539
+held-out direction,shape and level,logistic regression,28,0.3125
+held-out direction,shape and level,logistic regression,29,0.2344
+held-out direction,shape and level,logistic regression,30,0.1445
+held-out direction,shape and level,logistic regression,31,0.3047
+held-out direction,shape and level,logistic regression,32,0.1562
+held-out direction,shape and level,logistic regression,33,0.2539
+held-out direction,shape and level,logistic regression,34,0.2578
+held-out direction,shape and level,logistic regression,35,0.2305
+held-out direction,shape and level,logistic regression,36,0.3203
+held-out direction,shape and level,logistic regression,37,0.2148
+held-out direction,shape and level,logistic regression,38,0.2344
+held-out direction,shape and level,logistic regression,39,0.3750
+held-out direction,shape and level,logistic regression,40,0.2188
+held-out direction,shape and level,logistic regression,41,0.2188
+held-out direction,shape and level,logistic regression,42,0.2734
+held-out direction,shape and level,logistic regression,43,0.2383
+held-out direction,shape and level,logistic regression,44,0.1328
+held-out direction,shape and level,logistic regression,45,0.1719
+held-out direction,shape and level,logistic regression,46,0.3164
+held-out direction,shape and level,logistic regression,47,0.1562
+held-out direction,shape and level,logistic regression,48,0.2344
+held-out direction,shape and level,logistic regression,49,0.2266
+held-out direction,shape and level,logistic regression,50,0.2383
+held-out direction,shape and level,logistic regression,51,0.1367
+held-out direction,shape and level,logistic regression,52,0.3164
+held-out direction,shape and level,logistic regression,53,0.2617
+held-out direction,shape and level,logistic regression,54,0.1367
+held-out direction,shape and level,logistic regression,55,0.5156
+held-out direction,shape and level,logistic regression,56,0.2695
+held-out direction,shape and level,logistic regression,57,0.1914
+held-out direction,shape and level,logistic regression,58,0.3438
+held-out direction,shape and level,logistic regression,59,0.1367
+held-out direction,shape and level,logistic regression,60,0.2188
+held-out direction,shape and level,logistic regression,61,0.3828
+held-out direction,shape and level,logistic regression,62,0.3555
+held-out direction,shape and level,logistic regression,63,0.2539
+held-out direction,shape and level,logistic regression,64,0.1836
+held-out direction,shape and level,logistic regression,65,0.1992
+held-out direction,shape and level,logistic regression,66,0.2656
+held-out direction,shape and level,logistic regression,67,0.1445
+held-out direction,shape and level,logistic regression,68,0.1562
+held-out direction,shape and level,logistic regression,69,0.3008
+held-out direction,shape and level,logistic regression,70,0.2070
+held-out direction,shape and level,logistic regression,71,0.3750
+held-out direction,shape and level,logistic regression,72,0.2578
+held-out direction,shape and level,logistic regression,73,0.2266
+held-out direction,shape and level,logistic regression,74,0.2461
+held-out direction,shape and level,logistic regression,75,0.2070
+held-out direction,shape and level,logistic regression,76,0.2148
+held-out direction,shape and level,logistic regression,77,0.2266
+held-out direction,shape and level,logistic regression,78,0.2500
+held-out direction,shape and level,logistic regression,79,0.4180
+held-out direction,shape and level,logistic regression,80,0.1250
+held-out direction,shape and level,logistic regression,81,0.3633
+held-out direction,shape and level,logistic regression,82,0.2422
+held-out direction,shape and level,logistic regression,83,0.2891
+held-out direction,shape and level,logistic regression,84,0.1836
+held-out direction,shape and level,logistic regression,85,0.2031
+held-out direction,shape and level,logistic regression,86,0.2812
+held-out direction,shape and level,logistic regression,87,0.2266
+held-out direction,shape and level,logistic regression,88,0.2031
+held-out direction,shape and level,logistic regression,89,0.1875
+held-out direction,shape and level,logistic regression,90,0.1367
+held-out direction,shape and level,logistic regression,91,0.2969
+held-out direction,shape and level,logistic regression,92,0.2734
+held-out direction,shape and level,logistic regression,93,0.2930
+held-out direction,shape and level,logistic regression,94,0.2539
+held-out direction,shape and level,logistic regression,95,0.1797
+held-out direction,shape and level,logistic regression,96,0.2539
+held-out direction,shape and level,logistic regression,97,0.2070
+held-out direction,shape and level,logistic regression,98,0.2852
+held-out direction,shape and level,logistic regression,99,0.2188
+held-out direction,shape and level,logistic regression,100,0.1836
+held-out direction,shape and level,logistic regression,101,0.1836
+held-out direction,shape and level,logistic regression,102,0.2305
+held-out direction,shape and level,logistic regression,103,0.2656
+held-out direction,shape and level,logistic regression,104,0.1719
+held-out direction,shape and level,logistic regression,105,0.2422
+held-out direction,shape and level,logistic regression,106,0.2031
+held-out direction,shape and level,logistic regression,107,0.3789
+held-out direction,shape and level,logistic regression,108,0.2383
+held-out direction,shape and level,logistic regression,109,0.3047
+held-out direction,shape and level,logistic regression,110,0.2266
+held-out direction,shape and level,logistic regression,111,0.1484
+held-out direction,shape and level,logistic regression,112,0.1719
+held-out direction,shape and level,logistic regression,113,0.1992
+held-out direction,shape and level,logistic regression,114,0.1328
+held-out direction,shape and level,logistic regression,115,0.1875
+held-out direction,shape and level,logistic regression,116,0.2383
+held-out direction,shape and level,logistic regression,117,0.1953
+held-out direction,shape and level,logistic regression,118,0.1680
+held-out direction,shape and level,logistic regression,119,0.2539
+held-out direction,shape and level,logistic regression,120,0.3203
+held-out direction,shape and level,logistic regression,121,0.2695
+held-out direction,shape and level,logistic regression,122,0.1406
+held-out direction,shape and level,logistic regression,123,0.1133
+held-out direction,shape and level,logistic regression,124,0.2695
+held-out direction,shape and level,logistic regression,125,0.1250
+held-out direction,shape and level,logistic regression,126,0.3359
+held-out direction,shape and level,logistic regression,127,0.2109
+held-out direction,shape and level,logistic regression,128,0.2852
+held-out direction,shape and level,logistic regression,129,0.2578
+held-out direction,shape and level,logistic regression,130,0.3516
+held-out direction,shape and level,logistic regression,131,0.3125
+held-out direction,shape and level,logistic regression,132,0.2227
+held-out direction,shape and level,logistic regression,133,0.1406
+held-out direction,shape and level,logistic regression,134,0.1758
+held-out direction,shape and level,logistic regression,135,0.1875
+held-out direction,shape and level,logistic regression,136,0.2461
+held-out direction,shape and level,logistic regression,137,0.2500
+held-out direction,shape and level,logistic regression,138,0.2148
+held-out direction,shape and level,logistic regression,139,0.2461
+held-out direction,shape and level,logistic regression,140,0.2461
+held-out direction,shape and level,logistic regression,141,0.2695
+held-out direction,shape and level,logistic regression,142,0.1680
+held-out direction,shape and level,logistic regression,143,0.3008
+held-out direction,shape and level,logistic regression,144,0.1758
+held-out direction,shape and level,logistic regression,145,0.1367
+held-out direction,shape and level,logistic regression,146,0.2812
+held-out direction,shape and level,logistic regression,147,0.2148
+held-out direction,shape and level,logistic regression,148,0.3164
+held-out direction,shape and level,logistic regression,149,0.1406
+held-out direction,shape and level,logistic regression,150,0.2695
+held-out direction,shape and level,logistic regression,151,0.1562
+held-out direction,shape and level,logistic regression,152,0.1953
+held-out direction,shape and level,logistic regression,153,0.2617
+held-out direction,shape and level,logistic regression,154,0.3945
+held-out direction,shape and level,logistic regression,155,0.1484
+held-out direction,shape and level,logistic regression,156,0.3008
+held-out direction,shape and level,logistic regression,157,0.1875
+held-out direction,shape and level,logistic regression,158,0.1875
+held-out direction,shape and level,logistic regression,159,0.4023
+held-out direction,shape and level,logistic regression,160,0.2773
+held-out direction,shape and level,logistic regression,161,0.3320
+held-out direction,shape and level,logistic regression,162,0.1836
+held-out direction,shape and level,logistic regression,163,0.1914
+held-out direction,shape and level,logistic regression,164,0.1992
+held-out direction,shape and level,logistic regression,165,0.2109
+held-out direction,shape and level,logistic regression,166,0.2891
+held-out direction,shape and level,logistic regression,167,0.1953
+held-out direction,shape and level,logistic regression,168,0.2344
+held-out direction,shape and level,logistic regression,169,0.1758
+held-out direction,shape and level,logistic regression,170,0.1250
+held-out direction,shape and level,logistic regression,171,0.1328
+held-out direction,shape and level,logistic regression,172,0.3828
+held-out direction,shape and level,logistic regression,173,0.3164
+held-out direction,shape and level,logistic regression,174,0.1211
+held-out direction,shape and level,logistic regression,175,0.3008
+held-out direction,shape and level,logistic regression,176,0.3086
+held-out direction,shape and level,logistic regression,177,0.1836
+held-out direction,shape and level,logistic regression,178,0.1758
+held-out direction,shape and level,logistic regression,179,0.2500
+held-out direction,shape and level,logistic regression,180,0.2422
+held-out direction,shape and level,logistic regression,181,0.2031
+held-out direction,shape and level,logistic regression,182,0.1914
+held-out direction,shape and level,logistic regression,183,0.2773
+held-out direction,shape and level,logistic regression,184,0.2578
+held-out direction,shape and level,logistic regression,185,0.2773
+held-out direction,shape and level,logistic regression,186,0.2383
+held-out direction,shape and level,logistic regression,187,0.2266
+held-out direction,shape and level,logistic regression,188,0.2148
+held-out direction,shape and level,logistic regression,189,0.0977
+held-out direction,shape and level,logistic regression,190,0.1836
+held-out direction,shape and level,logistic regression,191,0.0742
+held-out direction,shape and level,logistic regression,192,0.1719
+held-out direction,shape and level,logistic regression,193,0.2148
+held-out direction,shape and level,logistic regression,194,0.2695
+held-out direction,shape and level,logistic regression,195,0.3477
+held-out direction,shape and level,logistic regression,196,0.2031
+held-out direction,shape and level,logistic regression,197,0.1914
+held-out direction,shape and level,logistic regression,198,0.1992
+held-out direction,shape and level,logistic regression,199,0.1250
+held-out direction,shape and level,random forest,0,0.1914
+held-out direction,shape and level,random forest,1,0.2734
+held-out direction,shape and level,random forest,2,0.2695
+held-out direction,shape and level,random forest,3,0.3984
+held-out direction,shape and level,random forest,4,0.2148
+held-out direction,shape and level,random forest,5,0.2148
+held-out direction,shape and level,random forest,6,0.2812
+held-out direction,shape and level,random forest,7,0.1484
+held-out direction,shape and level,random forest,8,0.2500
+held-out direction,shape and level,random forest,9,0.2266
+held-out direction,shape and level,random forest,10,0.3008
+held-out direction,shape and level,random forest,11,0.3008
+held-out direction,shape and level,random forest,12,0.2070
+held-out direction,shape and level,random forest,13,0.2266
+held-out direction,shape and level,random forest,14,0.3438
+held-out direction,shape and level,random forest,15,0.2734
+held-out direction,shape and level,random forest,16,0.3477
+held-out direction,shape and level,random forest,17,0.2227
+held-out direction,shape and level,random forest,18,0.2656
+held-out direction,shape and level,random forest,19,0.1562
+held-out direction,shape and level,random forest,20,0.2266
+held-out direction,shape and level,random forest,21,0.3594
+held-out direction,shape and level,random forest,22,0.1484
+held-out direction,shape and level,random forest,23,0.2695
+held-out direction,shape and level,random forest,24,0.2812
+held-out direction,shape and level,random forest,25,0.1758
+held-out direction,shape and level,random forest,26,0.2734
+held-out direction,shape and level,random forest,27,0.2383
+held-out direction,shape and level,random forest,28,0.2148
+held-out direction,shape and level,random forest,29,0.3477
+held-out direction,shape and level,random forest,30,0.2031
+held-out direction,shape and level,random forest,31,0.2266
+held-out direction,shape and level,random forest,32,0.1602
+held-out direction,shape and level,random forest,33,0.3203
+held-out direction,shape and level,random forest,34,0.2070
+held-out direction,shape and level,random forest,35,0.3086
+held-out direction,shape and level,random forest,36,0.2266
+held-out direction,shape and level,random forest,37,0.1875
+held-out direction,shape and level,random forest,38,0.3164
+held-out direction,shape and level,random forest,39,0.2812
+held-out direction,shape and level,random forest,40,0.3320
+held-out direction,shape and level,random forest,41,0.2031
+held-out direction,shape and level,random forest,42,0.3477
+held-out direction,shape and level,random forest,43,0.1094
+held-out direction,shape and level,random forest,44,0.1641
+held-out direction,shape and level,random forest,45,0.1992
+held-out direction,shape and level,random forest,46,0.1992
+held-out direction,shape and level,random forest,47,0.2109
+held-out direction,shape and level,random forest,48,0.2773
+held-out direction,shape and level,random forest,49,0.1094
+held-out direction,shape and level,random forest,50,0.1875
+held-out direction,shape and level,random forest,51,0.2383
+held-out direction,shape and level,random forest,52,0.2070
+held-out direction,shape and level,random forest,53,0.2891
+held-out direction,shape and level,random forest,54,0.1289
+held-out direction,shape and level,random forest,55,0.4141
+held-out direction,shape and level,random forest,56,0.1719
+held-out direction,shape and level,random forest,57,0.2070
+held-out direction,shape and level,random forest,58,0.2734
+held-out direction,shape and level,random forest,59,0.1133
+held-out direction,shape and level,random forest,60,0.0938
+held-out direction,shape and level,random forest,61,0.2812
+held-out direction,shape and level,random forest,62,0.2930
+held-out direction,shape and level,random forest,63,0.2617
+held-out direction,shape and level,random forest,64,0.2695
+held-out direction,shape and level,random forest,65,0.1914
+held-out direction,shape and level,random forest,66,0.3359
+held-out direction,shape and level,random forest,67,0.2695
+held-out direction,shape and level,random forest,68,0.1797
+held-out direction,shape and level,random forest,69,0.3594
+held-out direction,shape and level,random forest,70,0.3086
+held-out direction,shape and level,random forest,71,0.3828
+held-out direction,shape and level,random forest,72,0.1914
+held-out direction,shape and level,random forest,73,0.3047
+held-out direction,shape and level,random forest,74,0.1836
+held-out direction,shape and level,random forest,75,0.1328
+held-out direction,shape and level,random forest,76,0.2461
+held-out direction,shape and level,random forest,77,0.2031
+held-out direction,shape and level,random forest,78,0.2188
+held-out direction,shape and level,random forest,79,0.3398
+held-out direction,shape and level,random forest,80,0.1758
+held-out direction,shape and level,random forest,81,0.4062
+held-out direction,shape and level,random forest,82,0.2656
+held-out direction,shape and level,random forest,83,0.2969
+held-out direction,shape and level,random forest,84,0.1055
+held-out direction,shape and level,random forest,85,0.3086
+held-out direction,shape and level,random forest,86,0.3242
+held-out direction,shape and level,random forest,87,0.2578
+held-out direction,shape and level,random forest,88,0.2500
+held-out direction,shape and level,random forest,89,0.2188
+held-out direction,shape and level,random forest,90,0.1523
+held-out direction,shape and level,random forest,91,0.2383
+held-out direction,shape and level,random forest,92,0.2070
+held-out direction,shape and level,random forest,93,0.2344
+held-out direction,shape and level,random forest,94,0.2539
+held-out direction,shape and level,random forest,95,0.2812
+held-out direction,shape and level,random forest,96,0.3203
+held-out direction,shape and level,random forest,97,0.1914
+held-out direction,shape and level,random forest,98,0.2539
+held-out direction,shape and level,random forest,99,0.2578
+held-out direction,shape and level,random forest,100,0.2539
+held-out direction,shape and level,random forest,101,0.2461
+held-out direction,shape and level,random forest,102,0.2656
+held-out direction,shape and level,random forest,103,0.2617
+held-out direction,shape and level,random forest,104,0.2305
+held-out direction,shape and level,random forest,105,0.2266
+held-out direction,shape and level,random forest,106,0.2031
+held-out direction,shape and level,random forest,107,0.3789
+held-out direction,shape and level,random forest,108,0.1797
+held-out direction,shape and level,random forest,109,0.3047
+held-out direction,shape and level,random forest,110,0.3477
+held-out direction,shape and level,random forest,111,0.0352
+held-out direction,shape and level,random forest,112,0.1602
+held-out direction,shape and level,random forest,113,0.2734
+held-out direction,shape and level,random forest,114,0.1992
+held-out direction,shape and level,random forest,115,0.2695
+held-out direction,shape and level,random forest,116,0.3672
+held-out direction,shape and level,random forest,117,0.1875
+held-out direction,shape and level,random forest,118,0.1914
+held-out direction,shape and level,random forest,119,0.1836
+held-out direction,shape and level,random forest,120,0.2695
+held-out direction,shape and level,random forest,121,0.2109
+held-out direction,shape and level,random forest,122,0.1484
+held-out direction,shape and level,random forest,123,0.2188
+held-out direction,shape and level,random forest,124,0.1133
+held-out direction,shape and level,random forest,125,0.2656
+held-out direction,shape and level,random forest,126,0.1562
+held-out direction,shape and level,random forest,127,0.2070
+held-out direction,shape and level,random forest,128,0.2305
+held-out direction,shape and level,random forest,129,0.2578
+held-out direction,shape and level,random forest,130,0.3242
+held-out direction,shape and level,random forest,131,0.2266
+held-out direction,shape and level,random forest,132,0.3359
+held-out direction,shape and level,random forest,133,0.1914
+held-out direction,shape and level,random forest,134,0.1758
+held-out direction,shape and level,random forest,135,0.2656
+held-out direction,shape and level,random forest,136,0.2930
+held-out direction,shape and level,random forest,137,0.1367
+held-out direction,shape and level,random forest,138,0.2031
+held-out direction,shape and level,random forest,139,0.0859
+held-out direction,shape and level,random forest,140,0.2422
+held-out direction,shape and level,random forest,141,0.2734
+held-out direction,shape and level,random forest,142,0.2266
+held-out direction,shape and level,random forest,143,0.2891
+held-out direction,shape and level,random forest,144,0.2148
+held-out direction,shape and level,random forest,145,0.2500
+held-out direction,shape and level,random forest,146,0.2969
+held-out direction,shape and level,random forest,147,0.0664
+held-out direction,shape and level,random forest,148,0.3828
+held-out direction,shape and level,random forest,149,0.1016
+held-out direction,shape and level,random forest,150,0.3008
+held-out direction,shape and level,random forest,151,0.1797
+held-out direction,shape and level,random forest,152,0.2578
+held-out direction,shape and level,random forest,153,0.2383
+held-out direction,shape and level,random forest,154,0.2500
+held-out direction,shape and level,random forest,155,0.2617
+held-out direction,shape and level,random forest,156,0.2891
+held-out direction,shape and level,random forest,157,0.2773
+held-out direction,shape and level,random forest,158,0.0781
+held-out direction,shape and level,random forest,159,0.3555
+held-out direction,shape and level,random forest,160,0.2148
+held-out direction,shape and level,random forest,161,0.3086
+held-out direction,shape and level,random forest,162,0.0938
+held-out direction,shape and level,random forest,163,0.1406
+held-out direction,shape and level,random forest,164,0.2969
+held-out direction,shape and level,random forest,165,0.1719
+held-out direction,shape and level,random forest,166,0.3828
+held-out direction,shape and level,random forest,167,0.2461
+held-out direction,shape and level,random forest,168,0.2305
+held-out direction,shape and level,random forest,169,0.2305
+held-out direction,shape and level,random forest,170,0.2070
+held-out direction,shape and level,random forest,171,0.1484
+held-out direction,shape and level,random forest,172,0.2695
+held-out direction,shape and level,random forest,173,0.4180
+held-out direction,shape and level,random forest,174,0.0859
+held-out direction,shape and level,random forest,175,0.2461
+held-out direction,shape and level,random forest,176,0.2266
+held-out direction,shape and level,random forest,177,0.0898
+held-out direction,shape and level,random forest,178,0.1445
+held-out direction,shape and level,random forest,179,0.1797
+held-out direction,shape and level,random forest,180,0.3086
+held-out direction,shape and level,random forest,181,0.2109
+held-out direction,shape and level,random forest,182,0.2539
+held-out direction,shape and level,random forest,183,0.3203
+held-out direction,shape and level,random forest,184,0.3008
+held-out direction,shape and level,random forest,185,0.1875
+held-out direction,shape and level,random forest,186,0.2617
+held-out direction,shape and level,random forest,187,0.3203
+held-out direction,shape and level,random forest,188,0.1914
+held-out direction,shape and level,random forest,189,0.1211
+held-out direction,shape and level,random forest,190,0.1641
+held-out direction,shape and level,random forest,191,0.1406
+held-out direction,shape and level,random forest,192,0.1992
+held-out direction,shape and level,random forest,193,0.2617
+held-out direction,shape and level,random forest,194,0.2617
+held-out direction,shape and level,random forest,195,0.1680
+held-out direction,shape and level,random forest,196,0.1836
+held-out direction,shape and level,random forest,197,0.1016
+held-out direction,shape and level,random forest,198,0.2695
+held-out direction,shape and level,random forest,199,0.1055
+held-out vehicle,shape,logistic regression,0,0.3203
+held-out vehicle,shape,logistic regression,1,0.0859
+held-out vehicle,shape,logistic regression,2,0.2852
+held-out vehicle,shape,logistic regression,3,0.3203
+held-out vehicle,shape,logistic regression,4,0.3281
+held-out vehicle,shape,logistic regression,5,0.4961
+held-out vehicle,shape,logistic regression,6,0.1680
+held-out vehicle,shape,logistic regression,7,0.2188
+held-out vehicle,shape,logistic regression,8,0.2773
+held-out vehicle,shape,logistic regression,9,0.3125
+held-out vehicle,shape,logistic regression,10,0.2812
+held-out vehicle,shape,logistic regression,11,0.2539
+held-out vehicle,shape,logistic regression,12,0.2617
+held-out vehicle,shape,logistic regression,13,0.3164
+held-out vehicle,shape,logistic regression,14,0.1406
+held-out vehicle,shape,logistic regression,15,0.3594
+held-out vehicle,shape,logistic regression,16,0.2578
+held-out vehicle,shape,logistic regression,17,0.1758
+held-out vehicle,shape,logistic regression,18,0.3086
+held-out vehicle,shape,logistic regression,19,0.1758
+held-out vehicle,shape,logistic regression,20,0.2812
+held-out vehicle,shape,logistic regression,21,0.3359
+held-out vehicle,shape,logistic regression,22,0.4102
+held-out vehicle,shape,logistic regression,23,0.1680
+held-out vehicle,shape,logistic regression,24,0.2578
+held-out vehicle,shape,logistic regression,25,0.3984
+held-out vehicle,shape,logistic regression,26,0.2461
+held-out vehicle,shape,logistic regression,27,0.1875
+held-out vehicle,shape,logistic regression,28,0.0820
+held-out vehicle,shape,logistic regression,29,0.2734
+held-out vehicle,shape,logistic regression,30,0.2578
+held-out vehicle,shape,logistic regression,31,0.2148
+held-out vehicle,shape,logistic regression,32,0.2500
+held-out vehicle,shape,logistic regression,33,0.1680
+held-out vehicle,shape,logistic regression,34,0.2148
+held-out vehicle,shape,logistic regression,35,0.2812
+held-out vehicle,shape,logistic regression,36,0.1328
+held-out vehicle,shape,logistic regression,37,0.2734
+held-out vehicle,shape,logistic regression,38,0.2148
+held-out vehicle,shape,logistic regression,39,0.2305
+held-out vehicle,shape,logistic regression,40,0.1641
+held-out vehicle,shape,logistic regression,41,0.2344
+held-out vehicle,shape,logistic regression,42,0.1992
+held-out vehicle,shape,logistic regression,43,0.2266
+held-out vehicle,shape,logistic regression,44,0.2969
+held-out vehicle,shape,logistic regression,45,0.2695
+held-out vehicle,shape,logistic regression,46,0.4102
+held-out vehicle,shape,logistic regression,47,0.1328
+held-out vehicle,shape,logistic regression,48,0.1992
+held-out vehicle,shape,logistic regression,49,0.2461
+held-out vehicle,shape,logistic regression,50,0.2344
+held-out vehicle,shape,logistic regression,51,0.2148
+held-out vehicle,shape,logistic regression,52,0.2461
+held-out vehicle,shape,logistic regression,53,0.1055
+held-out vehicle,shape,logistic regression,54,0.2578
+held-out vehicle,shape,logistic regression,55,0.2266
+held-out vehicle,shape,logistic regression,56,0.1602
+held-out vehicle,shape,logistic regression,57,0.3242
+held-out vehicle,shape,logistic regression,58,0.1602
+held-out vehicle,shape,logistic regression,59,0.3008
+held-out vehicle,shape,logistic regression,60,0.2969
+held-out vehicle,shape,logistic regression,61,0.2578
+held-out vehicle,shape,logistic regression,62,0.2812
+held-out vehicle,shape,logistic regression,63,0.1172
+held-out vehicle,shape,logistic regression,64,0.2734
+held-out vehicle,shape,logistic regression,65,0.1992
+held-out vehicle,shape,logistic regression,66,0.2969
+held-out vehicle,shape,logistic regression,67,0.2891
+held-out vehicle,shape,logistic regression,68,0.1797
+held-out vehicle,shape,logistic regression,69,0.4062
+held-out vehicle,shape,logistic regression,70,0.1836
+held-out vehicle,shape,logistic regression,71,0.1953
+held-out vehicle,shape,logistic regression,72,0.1914
+held-out vehicle,shape,logistic regression,73,0.2422
+held-out vehicle,shape,logistic regression,74,0.2305
+held-out vehicle,shape,logistic regression,75,0.1484
+held-out vehicle,shape,logistic regression,76,0.2539
+held-out vehicle,shape,logistic regression,77,0.1953
+held-out vehicle,shape,logistic regression,78,0.1914
+held-out vehicle,shape,logistic regression,79,0.2773
+held-out vehicle,shape,logistic regression,80,0.1094
+held-out vehicle,shape,logistic regression,81,0.3281
+held-out vehicle,shape,logistic regression,82,0.2227
+held-out vehicle,shape,logistic regression,83,0.2188
+held-out vehicle,shape,logistic regression,84,0.1523
+held-out vehicle,shape,logistic regression,85,0.2578
+held-out vehicle,shape,logistic regression,86,0.3008
+held-out vehicle,shape,logistic regression,87,0.2656
+held-out vehicle,shape,logistic regression,88,0.1875
+held-out vehicle,shape,logistic regression,89,0.2070
+held-out vehicle,shape,logistic regression,90,0.1445
+held-out vehicle,shape,logistic regression,91,0.1641
+held-out vehicle,shape,logistic regression,92,0.2383
+held-out vehicle,shape,logistic regression,93,0.2461
+held-out vehicle,shape,logistic regression,94,0.1250
+held-out vehicle,shape,logistic regression,95,0.2461
+held-out vehicle,shape,logistic regression,96,0.3359
+held-out vehicle,shape,logistic regression,97,0.3242
+held-out vehicle,shape,logistic regression,98,0.1016
+held-out vehicle,shape,logistic regression,99,0.2461
+held-out vehicle,shape,logistic regression,100,0.3359
+held-out vehicle,shape,logistic regression,101,0.1953
+held-out vehicle,shape,logistic regression,102,0.1484
+held-out vehicle,shape,logistic regression,103,0.1094
+held-out vehicle,shape,logistic regression,104,0.3164
+held-out vehicle,shape,logistic regression,105,0.1992
+held-out vehicle,shape,logistic regression,106,0.3242
+held-out vehicle,shape,logistic regression,107,0.4297
+held-out vehicle,shape,logistic regression,108,0.2734
+held-out vehicle,shape,logistic regression,109,0.2148
+held-out vehicle,shape,logistic regression,110,0.2227
+held-out vehicle,shape,logistic regression,111,0.3086
+held-out vehicle,shape,logistic regression,112,0.3047
+held-out vehicle,shape,logistic regression,113,0.2617
+held-out vehicle,shape,logistic regression,114,0.1406
+held-out vehicle,shape,logistic regression,115,0.1367
+held-out vehicle,shape,logistic regression,116,0.2109
+held-out vehicle,shape,logistic regression,117,0.3320
+held-out vehicle,shape,logistic regression,118,0.2422
+held-out vehicle,shape,logistic regression,119,0.2109
+held-out vehicle,shape,logistic regression,120,0.1758
+held-out vehicle,shape,logistic regression,121,0.3594
+held-out vehicle,shape,logistic regression,122,0.1484
+held-out vehicle,shape,logistic regression,123,0.2031
+held-out vehicle,shape,logistic regression,124,0.3789
+held-out vehicle,shape,logistic regression,125,0.0977
+held-out vehicle,shape,logistic regression,126,0.1914
+held-out vehicle,shape,logistic regression,127,0.2812
+held-out vehicle,shape,logistic regression,128,0.1133
+held-out vehicle,shape,logistic regression,129,0.2461
+held-out vehicle,shape,logistic regression,130,0.3203
+held-out vehicle,shape,logistic regression,131,0.2305
+held-out vehicle,shape,logistic regression,132,0.2070
+held-out vehicle,shape,logistic regression,133,0.1523
+held-out vehicle,shape,logistic regression,134,0.2539
+held-out vehicle,shape,logistic regression,135,0.1289
+held-out vehicle,shape,logistic regression,136,0.2500
+held-out vehicle,shape,logistic regression,137,0.2109
+held-out vehicle,shape,logistic regression,138,0.2305
+held-out vehicle,shape,logistic regression,139,0.3047
+held-out vehicle,shape,logistic regression,140,0.2383
+held-out vehicle,shape,logistic regression,141,0.3281
+held-out vehicle,shape,logistic regression,142,0.2070
+held-out vehicle,shape,logistic regression,143,0.2578
+held-out vehicle,shape,logistic regression,144,0.1133
+held-out vehicle,shape,logistic regression,145,0.1797
+held-out vehicle,shape,logistic regression,146,0.3867
+held-out vehicle,shape,logistic regression,147,0.0586
+held-out vehicle,shape,logistic regression,148,0.2773
+held-out vehicle,shape,logistic regression,149,0.2148
+held-out vehicle,shape,logistic regression,150,0.3438
+held-out vehicle,shape,logistic regression,151,0.1680
+held-out vehicle,shape,logistic regression,152,0.2734
+held-out vehicle,shape,logistic regression,153,0.2500
+held-out vehicle,shape,logistic regression,154,0.2891
+held-out vehicle,shape,logistic regression,155,0.1836
+held-out vehicle,shape,logistic regression,156,0.2656
+held-out vehicle,shape,logistic regression,157,0.3633
+held-out vehicle,shape,logistic regression,158,0.1523
+held-out vehicle,shape,logistic regression,159,0.2539
+held-out vehicle,shape,logistic regression,160,0.2930
+held-out vehicle,shape,logistic regression,161,0.0508
+held-out vehicle,shape,logistic regression,162,0.2578
+held-out vehicle,shape,logistic regression,163,0.2031
+held-out vehicle,shape,logistic regression,164,0.1484
+held-out vehicle,shape,logistic regression,165,0.1211
+held-out vehicle,shape,logistic regression,166,0.3750
+held-out vehicle,shape,logistic regression,167,0.3203
+held-out vehicle,shape,logistic regression,168,0.2852
+held-out vehicle,shape,logistic regression,169,0.3516
+held-out vehicle,shape,logistic regression,170,0.1875
+held-out vehicle,shape,logistic regression,171,0.1797
+held-out vehicle,shape,logistic regression,172,0.3672
+held-out vehicle,shape,logistic regression,173,0.3438
+held-out vehicle,shape,logistic regression,174,0.2109
+held-out vehicle,shape,logistic regression,175,0.1328
+held-out vehicle,shape,logistic regression,176,0.3945
+held-out vehicle,shape,logistic regression,177,0.1328
+held-out vehicle,shape,logistic regression,178,0.3047
+held-out vehicle,shape,logistic regression,179,0.3438
+held-out vehicle,shape,logistic regression,180,0.1680
+held-out vehicle,shape,logistic regression,181,0.1602
+held-out vehicle,shape,logistic regression,182,0.3867
+held-out vehicle,shape,logistic regression,183,0.2734
+held-out vehicle,shape,logistic regression,184,0.1484
+held-out vehicle,shape,logistic regression,185,0.2969
+held-out vehicle,shape,logistic regression,186,0.2852
+held-out vehicle,shape,logistic regression,187,0.1992
+held-out vehicle,shape,logistic regression,188,0.1602
+held-out vehicle,shape,logistic regression,189,0.0977
+held-out vehicle,shape,logistic regression,190,0.1953
+held-out vehicle,shape,logistic regression,191,0.1836
+held-out vehicle,shape,logistic regression,192,0.1055
+held-out vehicle,shape,logistic regression,193,0.1328
+held-out vehicle,shape,logistic regression,194,0.2578
+held-out vehicle,shape,logistic regression,195,0.1875
+held-out vehicle,shape,logistic regression,196,0.2461
+held-out vehicle,shape,logistic regression,197,0.3711
+held-out vehicle,shape,logistic regression,198,0.2031
+held-out vehicle,shape,logistic regression,199,0.2148
+held-out vehicle,shape,random forest,0,0.2891
+held-out vehicle,shape,random forest,1,0.0898
+held-out vehicle,shape,random forest,2,0.2969
+held-out vehicle,shape,random forest,3,0.1914
+held-out vehicle,shape,random forest,4,0.3008
+held-out vehicle,shape,random forest,5,0.3203
+held-out vehicle,shape,random forest,6,0.2109
+held-out vehicle,shape,random forest,7,0.1875
+held-out vehicle,shape,random forest,8,0.2266
+held-out vehicle,shape,random forest,9,0.2188
+held-out vehicle,shape,random forest,10,0.2188
+held-out vehicle,shape,random forest,11,0.2773
+held-out vehicle,shape,random forest,12,0.1992
+held-out vehicle,shape,random forest,13,0.3047
+held-out vehicle,shape,random forest,14,0.1719
+held-out vehicle,shape,random forest,15,0.3281
+held-out vehicle,shape,random forest,16,0.2539
+held-out vehicle,shape,random forest,17,0.1875
+held-out vehicle,shape,random forest,18,0.3047
+held-out vehicle,shape,random forest,19,0.1484
+held-out vehicle,shape,random forest,20,0.2148
+held-out vehicle,shape,random forest,21,0.3203
+held-out vehicle,shape,random forest,22,0.3438
+held-out vehicle,shape,random forest,23,0.1719
+held-out vehicle,shape,random forest,24,0.2461
+held-out vehicle,shape,random forest,25,0.2930
+held-out vehicle,shape,random forest,26,0.1836
+held-out vehicle,shape,random forest,27,0.2031
+held-out vehicle,shape,random forest,28,0.1211
+held-out vehicle,shape,random forest,29,0.3008
+held-out vehicle,shape,random forest,30,0.2305
+held-out vehicle,shape,random forest,31,0.1484
+held-out vehicle,shape,random forest,32,0.2227
+held-out vehicle,shape,random forest,33,0.1484
+held-out vehicle,shape,random forest,34,0.3203
+held-out vehicle,shape,random forest,35,0.3203
+held-out vehicle,shape,random forest,36,0.1523
+held-out vehicle,shape,random forest,37,0.1602
+held-out vehicle,shape,random forest,38,0.1875
+held-out vehicle,shape,random forest,39,0.1758
+held-out vehicle,shape,random forest,40,0.1914
+held-out vehicle,shape,random forest,41,0.2812
+held-out vehicle,shape,random forest,42,0.2344
+held-out vehicle,shape,random forest,43,0.2305
+held-out vehicle,shape,random forest,44,0.3281
+held-out vehicle,shape,random forest,45,0.3359
+held-out vehicle,shape,random forest,46,0.3359
+held-out vehicle,shape,random forest,47,0.1719
+held-out vehicle,shape,random forest,48,0.2227
+held-out vehicle,shape,random forest,49,0.3438
+held-out vehicle,shape,random forest,50,0.2617
+held-out vehicle,shape,random forest,51,0.2578
+held-out vehicle,shape,random forest,52,0.3477
+held-out vehicle,shape,random forest,53,0.1445
+held-out vehicle,shape,random forest,54,0.2070
+held-out vehicle,shape,random forest,55,0.1758
+held-out vehicle,shape,random forest,56,0.1328
+held-out vehicle,shape,random forest,57,0.2891
+held-out vehicle,shape,random forest,58,0.1289
+held-out vehicle,shape,random forest,59,0.2539
+held-out vehicle,shape,random forest,60,0.2969
+held-out vehicle,shape,random forest,61,0.2109
+held-out vehicle,shape,random forest,62,0.2969
+held-out vehicle,shape,random forest,63,0.1836
+held-out vehicle,shape,random forest,64,0.1641
+held-out vehicle,shape,random forest,65,0.3008
+held-out vehicle,shape,random forest,66,0.3594
+held-out vehicle,shape,random forest,67,0.3281
+held-out vehicle,shape,random forest,68,0.1992
+held-out vehicle,shape,random forest,69,0.3477
+held-out vehicle,shape,random forest,70,0.2383
+held-out vehicle,shape,random forest,71,0.2070
+held-out vehicle,shape,random forest,72,0.2031
+held-out vehicle,shape,random forest,73,0.3047
+held-out vehicle,shape,random forest,74,0.2344
+held-out vehicle,shape,random forest,75,0.2266
+held-out vehicle,shape,random forest,76,0.1836
+held-out vehicle,shape,random forest,77,0.1094
+held-out vehicle,shape,random forest,78,0.1836
+held-out vehicle,shape,random forest,79,0.2188
+held-out vehicle,shape,random forest,80,0.0703
+held-out vehicle,shape,random forest,81,0.2734
+held-out vehicle,shape,random forest,82,0.2773
+held-out vehicle,shape,random forest,83,0.3047
+held-out vehicle,shape,random forest,84,0.0859
+held-out vehicle,shape,random forest,85,0.3398
+held-out vehicle,shape,random forest,86,0.2578
+held-out vehicle,shape,random forest,87,0.3516
+held-out vehicle,shape,random forest,88,0.1836
+held-out vehicle,shape,random forest,89,0.1953
+held-out vehicle,shape,random forest,90,0.1445
+held-out vehicle,shape,random forest,91,0.0703
+held-out vehicle,shape,random forest,92,0.2852
+held-out vehicle,shape,random forest,93,0.1914
+held-out vehicle,shape,random forest,94,0.1250
+held-out vehicle,shape,random forest,95,0.1758
+held-out vehicle,shape,random forest,96,0.2656
+held-out vehicle,shape,random forest,97,0.4492
+held-out vehicle,shape,random forest,98,0.1641
+held-out vehicle,shape,random forest,99,0.2344
+held-out vehicle,shape,random forest,100,0.1719
+held-out vehicle,shape,random forest,101,0.2695
+held-out vehicle,shape,random forest,102,0.3203
+held-out vehicle,shape,random forest,103,0.0859
+held-out vehicle,shape,random forest,104,0.3203
+held-out vehicle,shape,random forest,105,0.1602
+held-out vehicle,shape,random forest,106,0.2461
+held-out vehicle,shape,random forest,107,0.2734
+held-out vehicle,shape,random forest,108,0.1875
+held-out vehicle,shape,random forest,109,0.2148
+held-out vehicle,shape,random forest,110,0.3125
+held-out vehicle,shape,random forest,111,0.2578
+held-out vehicle,shape,random forest,112,0.3867
+held-out vehicle,shape,random forest,113,0.2109
+held-out vehicle,shape,random forest,114,0.1797
+held-out vehicle,shape,random forest,115,0.1719
+held-out vehicle,shape,random forest,116,0.3086
+held-out vehicle,shape,random forest,117,0.2617
+held-out vehicle,shape,random forest,118,0.2969
+held-out vehicle,shape,random forest,119,0.2031
+held-out vehicle,shape,random forest,120,0.1289
+held-out vehicle,shape,random forest,121,0.3828
+held-out vehicle,shape,random forest,122,0.2539
+held-out vehicle,shape,random forest,123,0.2461
+held-out vehicle,shape,random forest,124,0.2812
+held-out vehicle,shape,random forest,125,0.1094
+held-out vehicle,shape,random forest,126,0.1602
+held-out vehicle,shape,random forest,127,0.2344
+held-out vehicle,shape,random forest,128,0.2109
+held-out vehicle,shape,random forest,129,0.1758
+held-out vehicle,shape,random forest,130,0.3594
+held-out vehicle,shape,random forest,131,0.3047
+held-out vehicle,shape,random forest,132,0.2930
+held-out vehicle,shape,random forest,133,0.1523
+held-out vehicle,shape,random forest,134,0.2266
+held-out vehicle,shape,random forest,135,0.2188
+held-out vehicle,shape,random forest,136,0.2344
+held-out vehicle,shape,random forest,137,0.2148
+held-out vehicle,shape,random forest,138,0.1445
+held-out vehicle,shape,random forest,139,0.1914
+held-out vehicle,shape,random forest,140,0.2812
+held-out vehicle,shape,random forest,141,0.2500
+held-out vehicle,shape,random forest,142,0.2461
+held-out vehicle,shape,random forest,143,0.2539
+held-out vehicle,shape,random forest,144,0.1602
+held-out vehicle,shape,random forest,145,0.1641
+held-out vehicle,shape,random forest,146,0.2969
+held-out vehicle,shape,random forest,147,0.1133
+held-out vehicle,shape,random forest,148,0.1562
+held-out vehicle,shape,random forest,149,0.1914
+held-out vehicle,shape,random forest,150,0.3711
+held-out vehicle,shape,random forest,151,0.2344
+held-out vehicle,shape,random forest,152,0.2852
+held-out vehicle,shape,random forest,153,0.2383
+held-out vehicle,shape,random forest,154,0.2773
+held-out vehicle,shape,random forest,155,0.2148
+held-out vehicle,shape,random forest,156,0.3047
+held-out vehicle,shape,random forest,157,0.2539
+held-out vehicle,shape,random forest,158,0.1445
+held-out vehicle,shape,random forest,159,0.3047
+held-out vehicle,shape,random forest,160,0.1562
+held-out vehicle,shape,random forest,161,0.1367
+held-out vehicle,shape,random forest,162,0.1914
+held-out vehicle,shape,random forest,163,0.2148
+held-out vehicle,shape,random forest,164,0.2148
+held-out vehicle,shape,random forest,165,0.2734
+held-out vehicle,shape,random forest,166,0.2891
+held-out vehicle,shape,random forest,167,0.3320
+held-out vehicle,shape,random forest,168,0.3398
+held-out vehicle,shape,random forest,169,0.3477
+held-out vehicle,shape,random forest,170,0.2695
+held-out vehicle,shape,random forest,171,0.1914
+held-out vehicle,shape,random forest,172,0.4336
+held-out vehicle,shape,random forest,173,0.4258
+held-out vehicle,shape,random forest,174,0.1797
+held-out vehicle,shape,random forest,175,0.1875
+held-out vehicle,shape,random forest,176,0.3516
+held-out vehicle,shape,random forest,177,0.1602
+held-out vehicle,shape,random forest,178,0.2734
+held-out vehicle,shape,random forest,179,0.3633
+held-out vehicle,shape,random forest,180,0.1406
+held-out vehicle,shape,random forest,181,0.1289
+held-out vehicle,shape,random forest,182,0.3203
+held-out vehicle,shape,random forest,183,0.2812
+held-out vehicle,shape,random forest,184,0.1367
+held-out vehicle,shape,random forest,185,0.2617
+held-out vehicle,shape,random forest,186,0.2031
+held-out vehicle,shape,random forest,187,0.1719
+held-out vehicle,shape,random forest,188,0.1875
+held-out vehicle,shape,random forest,189,0.0898
+held-out vehicle,shape,random forest,190,0.2344
+held-out vehicle,shape,random forest,191,0.1641
+held-out vehicle,shape,random forest,192,0.1953
+held-out vehicle,shape,random forest,193,0.1562
+held-out vehicle,shape,random forest,194,0.3398
+held-out vehicle,shape,random forest,195,0.2344
+held-out vehicle,shape,random forest,196,0.2539
+held-out vehicle,shape,random forest,197,0.3203
+held-out vehicle,shape,random forest,198,0.1289
+held-out vehicle,shape,random forest,199,0.2812
+held-out vehicle,shape and level,logistic regression,0,0.2656
+held-out vehicle,shape and level,logistic regression,1,0.2031
+held-out vehicle,shape and level,logistic regression,2,0.2734
+held-out vehicle,shape and level,logistic regression,3,0.2422
+held-out vehicle,shape and level,logistic regression,4,0.2930
+held-out vehicle,shape and level,logistic regression,5,0.3008
+held-out vehicle,shape and level,logistic regression,6,0.2148
+held-out vehicle,shape and level,logistic regression,7,0.1797
+held-out vehicle,shape and level,logistic regression,8,0.2539
+held-out vehicle,shape and level,logistic regression,9,0.1797
+held-out vehicle,shape and level,logistic regression,10,0.2461
+held-out vehicle,shape and level,logistic regression,11,0.2578
+held-out vehicle,shape and level,logistic regression,12,0.1797
+held-out vehicle,shape and level,logistic regression,13,0.3164
+held-out vehicle,shape and level,logistic regression,14,0.1836
+held-out vehicle,shape and level,logistic regression,15,0.3008
+held-out vehicle,shape and level,logistic regression,16,0.1797
+held-out vehicle,shape and level,logistic regression,17,0.2109
+held-out vehicle,shape and level,logistic regression,18,0.3047
+held-out vehicle,shape and level,logistic regression,19,0.1641
+held-out vehicle,shape and level,logistic regression,20,0.3047
+held-out vehicle,shape and level,logistic regression,21,0.3398
+held-out vehicle,shape and level,logistic regression,22,0.2695
+held-out vehicle,shape and level,logistic regression,23,0.1445
+held-out vehicle,shape and level,logistic regression,24,0.2656
+held-out vehicle,shape and level,logistic regression,25,0.4336
+held-out vehicle,shape and level,logistic regression,26,0.2383
+held-out vehicle,shape and level,logistic regression,27,0.2305
+held-out vehicle,shape and level,logistic regression,28,0.2266
+held-out vehicle,shape and level,logistic regression,29,0.2852
+held-out vehicle,shape and level,logistic regression,30,0.2266
+held-out vehicle,shape and level,logistic regression,31,0.2812
+held-out vehicle,shape and level,logistic regression,32,0.2383
+held-out vehicle,shape and level,logistic regression,33,0.1172
+held-out vehicle,shape and level,logistic regression,34,0.1953
+held-out vehicle,shape and level,logistic regression,35,0.3164
+held-out vehicle,shape and level,logistic regression,36,0.1562
+held-out vehicle,shape and level,logistic regression,37,0.2383
+held-out vehicle,shape and level,logistic regression,38,0.2070
+held-out vehicle,shape and level,logistic regression,39,0.2148
+held-out vehicle,shape and level,logistic regression,40,0.1250
+held-out vehicle,shape and level,logistic regression,41,0.3008
+held-out vehicle,shape and level,logistic regression,42,0.2109
+held-out vehicle,shape and level,logistic regression,43,0.2109
+held-out vehicle,shape and level,logistic regression,44,0.2656
+held-out vehicle,shape and level,logistic regression,45,0.2266
+held-out vehicle,shape and level,logistic regression,46,0.3672
+held-out vehicle,shape and level,logistic regression,47,0.2734
+held-out vehicle,shape and level,logistic regression,48,0.2305
+held-out vehicle,shape and level,logistic regression,49,0.2266
+held-out vehicle,shape and level,logistic regression,50,0.2812
+held-out vehicle,shape and level,logistic regression,51,0.2734
+held-out vehicle,shape and level,logistic regression,52,0.3359
+held-out vehicle,shape and level,logistic regression,53,0.1562
+held-out vehicle,shape and level,logistic regression,54,0.2812
+held-out vehicle,shape and level,logistic regression,55,0.3086
+held-out vehicle,shape and level,logistic regression,56,0.2148
+held-out vehicle,shape and level,logistic regression,57,0.2500
+held-out vehicle,shape and level,logistic regression,58,0.1602
+held-out vehicle,shape and level,logistic regression,59,0.3477
+held-out vehicle,shape and level,logistic regression,60,0.3008
+held-out vehicle,shape and level,logistic regression,61,0.2383
+held-out vehicle,shape and level,logistic regression,62,0.2812
+held-out vehicle,shape and level,logistic regression,63,0.1406
+held-out vehicle,shape and level,logistic regression,64,0.1758
+held-out vehicle,shape and level,logistic regression,65,0.2461
+held-out vehicle,shape and level,logistic regression,66,0.2539
+held-out vehicle,shape and level,logistic regression,67,0.1445
+held-out vehicle,shape and level,logistic regression,68,0.1758
+held-out vehicle,shape and level,logistic regression,69,0.4141
+held-out vehicle,shape and level,logistic regression,70,0.2383
+held-out vehicle,shape and level,logistic regression,71,0.2344
+held-out vehicle,shape and level,logistic regression,72,0.1719
+held-out vehicle,shape and level,logistic regression,73,0.3320
+held-out vehicle,shape and level,logistic regression,74,0.2383
+held-out vehicle,shape and level,logistic regression,75,0.1406
+held-out vehicle,shape and level,logistic regression,76,0.3047
+held-out vehicle,shape and level,logistic regression,77,0.2266
+held-out vehicle,shape and level,logistic regression,78,0.1445
+held-out vehicle,shape and level,logistic regression,79,0.2852
+held-out vehicle,shape and level,logistic regression,80,0.1484
+held-out vehicle,shape and level,logistic regression,81,0.2734
+held-out vehicle,shape and level,logistic regression,82,0.2656
+held-out vehicle,shape and level,logistic regression,83,0.2578
+held-out vehicle,shape and level,logistic regression,84,0.2891
+held-out vehicle,shape and level,logistic regression,85,0.2578
+held-out vehicle,shape and level,logistic regression,86,0.3086
+held-out vehicle,shape and level,logistic regression,87,0.3203
+held-out vehicle,shape and level,logistic regression,88,0.2852
+held-out vehicle,shape and level,logistic regression,89,0.1562
+held-out vehicle,shape and level,logistic regression,90,0.1719
+held-out vehicle,shape and level,logistic regression,91,0.2305
+held-out vehicle,shape and level,logistic regression,92,0.2461
+held-out vehicle,shape and level,logistic regression,93,0.2148
+held-out vehicle,shape and level,logistic regression,94,0.1953
+held-out vehicle,shape and level,logistic regression,95,0.2539
+held-out vehicle,shape and level,logistic regression,96,0.2188
+held-out vehicle,shape and level,logistic regression,97,0.2773
+held-out vehicle,shape and level,logistic regression,98,0.1680
+held-out vehicle,shape and level,logistic regression,99,0.2227
+held-out vehicle,shape and level,logistic regression,100,0.2070
+held-out vehicle,shape and level,logistic regression,101,0.2148
+held-out vehicle,shape and level,logistic regression,102,0.1914
+held-out vehicle,shape and level,logistic regression,103,0.2070
+held-out vehicle,shape and level,logistic regression,104,0.2500
+held-out vehicle,shape and level,logistic regression,105,0.2891
+held-out vehicle,shape and level,logistic regression,106,0.2500
+held-out vehicle,shape and level,logistic regression,107,0.3438
+held-out vehicle,shape and level,logistic regression,108,0.2617
+held-out vehicle,shape and level,logistic regression,109,0.2031
+held-out vehicle,shape and level,logistic regression,110,0.2188
+held-out vehicle,shape and level,logistic regression,111,0.2031
+held-out vehicle,shape and level,logistic regression,112,0.3008
+held-out vehicle,shape and level,logistic regression,113,0.2148
+held-out vehicle,shape and level,logistic regression,114,0.1484
+held-out vehicle,shape and level,logistic regression,115,0.0898
+held-out vehicle,shape and level,logistic regression,116,0.3047
+held-out vehicle,shape and level,logistic regression,117,0.3438
+held-out vehicle,shape and level,logistic regression,118,0.3086
+held-out vehicle,shape and level,logistic regression,119,0.2109
+held-out vehicle,shape and level,logistic regression,120,0.2578
+held-out vehicle,shape and level,logistic regression,121,0.2734
+held-out vehicle,shape and level,logistic regression,122,0.1797
+held-out vehicle,shape and level,logistic regression,123,0.2617
+held-out vehicle,shape and level,logistic regression,124,0.3320
+held-out vehicle,shape and level,logistic regression,125,0.1523
+held-out vehicle,shape and level,logistic regression,126,0.1641
+held-out vehicle,shape and level,logistic regression,127,0.2500
+held-out vehicle,shape and level,logistic regression,128,0.2188
+held-out vehicle,shape and level,logistic regression,129,0.1797
+held-out vehicle,shape and level,logistic regression,130,0.2891
+held-out vehicle,shape and level,logistic regression,131,0.3008
+held-out vehicle,shape and level,logistic regression,132,0.1992
+held-out vehicle,shape and level,logistic regression,133,0.2422
+held-out vehicle,shape and level,logistic regression,134,0.1992
+held-out vehicle,shape and level,logistic regression,135,0.1914
+held-out vehicle,shape and level,logistic regression,136,0.2383
+held-out vehicle,shape and level,logistic regression,137,0.2305
+held-out vehicle,shape and level,logistic regression,138,0.2461
+held-out vehicle,shape and level,logistic regression,139,0.2695
+held-out vehicle,shape and level,logistic regression,140,0.2383
+held-out vehicle,shape and level,logistic regression,141,0.4297
+held-out vehicle,shape and level,logistic regression,142,0.2578
+held-out vehicle,shape and level,logistic regression,143,0.2383
+held-out vehicle,shape and level,logistic regression,144,0.1953
+held-out vehicle,shape and level,logistic regression,145,0.2500
+held-out vehicle,shape and level,logistic regression,146,0.3125
+held-out vehicle,shape and level,logistic regression,147,0.1484
+held-out vehicle,shape and level,logistic regression,148,0.2969
+held-out vehicle,shape and level,logistic regression,149,0.1836
+held-out vehicle,shape and level,logistic regression,150,0.3789
+held-out vehicle,shape and level,logistic regression,151,0.1719
+held-out vehicle,shape and level,logistic regression,152,0.2812
+held-out vehicle,shape and level,logistic regression,153,0.2930
+held-out vehicle,shape and level,logistic regression,154,0.2695
+held-out vehicle,shape and level,logistic regression,155,0.2109
+held-out vehicle,shape and level,logistic regression,156,0.2539
+held-out vehicle,shape and level,logistic regression,157,0.2109
+held-out vehicle,shape and level,logistic regression,158,0.2500
+held-out vehicle,shape and level,logistic regression,159,0.2539
+held-out vehicle,shape and level,logistic regression,160,0.1992
+held-out vehicle,shape and level,logistic regression,161,0.1406
+held-out vehicle,shape and level,logistic regression,162,0.2656
+held-out vehicle,shape and level,logistic regression,163,0.1914
+held-out vehicle,shape and level,logistic regression,164,0.1719
+held-out vehicle,shape and level,logistic regression,165,0.2578
+held-out vehicle,shape and level,logistic regression,166,0.2305
+held-out vehicle,shape and level,logistic regression,167,0.2578
+held-out vehicle,shape and level,logistic regression,168,0.2969
+held-out vehicle,shape and level,logistic regression,169,0.4258
+held-out vehicle,shape and level,logistic regression,170,0.2461
+held-out vehicle,shape and level,logistic regression,171,0.2383
+held-out vehicle,shape and level,logistic regression,172,0.3516
+held-out vehicle,shape and level,logistic regression,173,0.2305
+held-out vehicle,shape and level,logistic regression,174,0.2109
+held-out vehicle,shape and level,logistic regression,175,0.1406
+held-out vehicle,shape and level,logistic regression,176,0.1836
+held-out vehicle,shape and level,logistic regression,177,0.1562
+held-out vehicle,shape and level,logistic regression,178,0.2852
+held-out vehicle,shape and level,logistic regression,179,0.2852
+held-out vehicle,shape and level,logistic regression,180,0.2148
+held-out vehicle,shape and level,logistic regression,181,0.1875
+held-out vehicle,shape and level,logistic regression,182,0.3672
+held-out vehicle,shape and level,logistic regression,183,0.2461
+held-out vehicle,shape and level,logistic regression,184,0.1484
+held-out vehicle,shape and level,logistic regression,185,0.2656
+held-out vehicle,shape and level,logistic regression,186,0.2383
+held-out vehicle,shape and level,logistic regression,187,0.1836
+held-out vehicle,shape and level,logistic regression,188,0.1602
+held-out vehicle,shape and level,logistic regression,189,0.1406
+held-out vehicle,shape and level,logistic regression,190,0.2656
+held-out vehicle,shape and level,logistic regression,191,0.2305
+held-out vehicle,shape and level,logistic regression,192,0.2031
+held-out vehicle,shape and level,logistic regression,193,0.2461
+held-out vehicle,shape and level,logistic regression,194,0.2852
+held-out vehicle,shape and level,logistic regression,195,0.2188
+held-out vehicle,shape and level,logistic regression,196,0.2969
+held-out vehicle,shape and level,logistic regression,197,0.2695
+held-out vehicle,shape and level,logistic regression,198,0.2227
+held-out vehicle,shape and level,logistic regression,199,0.1680
+held-out vehicle,shape and level,random forest,0,0.3359
+held-out vehicle,shape and level,random forest,1,0.0703
+held-out vehicle,shape and level,random forest,2,0.2969
+held-out vehicle,shape and level,random forest,3,0.2227
+held-out vehicle,shape and level,random forest,4,0.3516
+held-out vehicle,shape and level,random forest,5,0.3281
+held-out vehicle,shape and level,random forest,6,0.2148
+held-out vehicle,shape and level,random forest,7,0.2148
+held-out vehicle,shape and level,random forest,8,0.2227
+held-out vehicle,shape and level,random forest,9,0.1953
+held-out vehicle,shape and level,random forest,10,0.2344
+held-out vehicle,shape and level,random forest,11,0.2578
+held-out vehicle,shape and level,random forest,12,0.2031
+held-out vehicle,shape and level,random forest,13,0.3359
+held-out vehicle,shape and level,random forest,14,0.1914
+held-out vehicle,shape and level,random forest,15,0.3086
+held-out vehicle,shape and level,random forest,16,0.2188
+held-out vehicle,shape and level,random forest,17,0.1328
+held-out vehicle,shape and level,random forest,18,0.3516
+held-out vehicle,shape and level,random forest,19,0.1367
+held-out vehicle,shape and level,random forest,20,0.1992
+held-out vehicle,shape and level,random forest,21,0.3438
+held-out vehicle,shape and level,random forest,22,0.2930
+held-out vehicle,shape and level,random forest,23,0.1523
+held-out vehicle,shape and level,random forest,24,0.2812
+held-out vehicle,shape and level,random forest,25,0.3281
+held-out vehicle,shape and level,random forest,26,0.1562
+held-out vehicle,shape and level,random forest,27,0.2109
+held-out vehicle,shape and level,random forest,28,0.1406
+held-out vehicle,shape and level,random forest,29,0.2852
+held-out vehicle,shape and level,random forest,30,0.2344
+held-out vehicle,shape and level,random forest,31,0.1367
+held-out vehicle,shape and level,random forest,32,0.3047
+held-out vehicle,shape and level,random forest,33,0.1797
+held-out vehicle,shape and level,random forest,34,0.3828
+held-out vehicle,shape and level,random forest,35,0.2852
+held-out vehicle,shape and level,random forest,36,0.1719
+held-out vehicle,shape and level,random forest,37,0.1523
+held-out vehicle,shape and level,random forest,38,0.1914
+held-out vehicle,shape and level,random forest,39,0.1875
+held-out vehicle,shape and level,random forest,40,0.2031
+held-out vehicle,shape and level,random forest,41,0.2383
+held-out vehicle,shape and level,random forest,42,0.1953
+held-out vehicle,shape and level,random forest,43,0.2383
+held-out vehicle,shape and level,random forest,44,0.2852
+held-out vehicle,shape and level,random forest,45,0.3477
+held-out vehicle,shape and level,random forest,46,0.3906
+held-out vehicle,shape and level,random forest,47,0.1797
+held-out vehicle,shape and level,random forest,48,0.2227
+held-out vehicle,shape and level,random forest,49,0.3242
+held-out vehicle,shape and level,random forest,50,0.2266
+held-out vehicle,shape and level,random forest,51,0.1992
+held-out vehicle,shape and level,random forest,52,0.2852
+held-out vehicle,shape and level,random forest,53,0.1016
+held-out vehicle,shape and level,random forest,54,0.2266
+held-out vehicle,shape and level,random forest,55,0.2188
+held-out vehicle,shape and level,random forest,56,0.1758
+held-out vehicle,shape and level,random forest,57,0.2734
+held-out vehicle,shape and level,random forest,58,0.1445
+held-out vehicle,shape and level,random forest,59,0.2891
+held-out vehicle,shape and level,random forest,60,0.2617
+held-out vehicle,shape and level,random forest,61,0.2031
+held-out vehicle,shape and level,random forest,62,0.3203
+held-out vehicle,shape and level,random forest,63,0.1797
+held-out vehicle,shape and level,random forest,64,0.1602
+held-out vehicle,shape and level,random forest,65,0.2930
+held-out vehicle,shape and level,random forest,66,0.3398
+held-out vehicle,shape and level,random forest,67,0.3438
+held-out vehicle,shape and level,random forest,68,0.2812
+held-out vehicle,shape and level,random forest,69,0.3867
+held-out vehicle,shape and level,random forest,70,0.2031
+held-out vehicle,shape and level,random forest,71,0.2383
+held-out vehicle,shape and level,random forest,72,0.2188
+held-out vehicle,shape and level,random forest,73,0.3008
+held-out vehicle,shape and level,random forest,74,0.2461
+held-out vehicle,shape and level,random forest,75,0.2148
+held-out vehicle,shape and level,random forest,76,0.2266
+held-out vehicle,shape and level,random forest,77,0.1562
+held-out vehicle,shape and level,random forest,78,0.1797
+held-out vehicle,shape and level,random forest,79,0.2773
+held-out vehicle,shape and level,random forest,80,0.0781
+held-out vehicle,shape and level,random forest,81,0.2422
+held-out vehicle,shape and level,random forest,82,0.2344
+held-out vehicle,shape and level,random forest,83,0.3281
+held-out vehicle,shape and level,random forest,84,0.1016
+held-out vehicle,shape and level,random forest,85,0.2969
+held-out vehicle,shape and level,random forest,86,0.1992
+held-out vehicle,shape and level,random forest,87,0.3125
+held-out vehicle,shape and level,random forest,88,0.1484
+held-out vehicle,shape and level,random forest,89,0.1680
+held-out vehicle,shape and level,random forest,90,0.1836
+held-out vehicle,shape and level,random forest,91,0.0586
+held-out vehicle,shape and level,random forest,92,0.2227
+held-out vehicle,shape and level,random forest,93,0.1562
+held-out vehicle,shape and level,random forest,94,0.1445
+held-out vehicle,shape and level,random forest,95,0.1445
+held-out vehicle,shape and level,random forest,96,0.2148
+held-out vehicle,shape and level,random forest,97,0.4414
+held-out vehicle,shape and level,random forest,98,0.1523
+held-out vehicle,shape and level,random forest,99,0.2773
+held-out vehicle,shape and level,random forest,100,0.2695
+held-out vehicle,shape and level,random forest,101,0.2734
+held-out vehicle,shape and level,random forest,102,0.3359
+held-out vehicle,shape and level,random forest,103,0.1602
+held-out vehicle,shape and level,random forest,104,0.3086
+held-out vehicle,shape and level,random forest,105,0.2305
+held-out vehicle,shape and level,random forest,106,0.2969
+held-out vehicle,shape and level,random forest,107,0.3438
+held-out vehicle,shape and level,random forest,108,0.1562
+held-out vehicle,shape and level,random forest,109,0.2188
+held-out vehicle,shape and level,random forest,110,0.3438
+held-out vehicle,shape and level,random forest,111,0.2578
+held-out vehicle,shape and level,random forest,112,0.3906
+held-out vehicle,shape and level,random forest,113,0.2266
+held-out vehicle,shape and level,random forest,114,0.1836
+held-out vehicle,shape and level,random forest,115,0.1641
+held-out vehicle,shape and level,random forest,116,0.3984
+held-out vehicle,shape and level,random forest,117,0.2891
+held-out vehicle,shape and level,random forest,118,0.2930
+held-out vehicle,shape and level,random forest,119,0.2305
+held-out vehicle,shape and level,random forest,120,0.1523
+held-out vehicle,shape and level,random forest,121,0.3750
+held-out vehicle,shape and level,random forest,122,0.2617
+held-out vehicle,shape and level,random forest,123,0.2852
+held-out vehicle,shape and level,random forest,124,0.3320
+held-out vehicle,shape and level,random forest,125,0.0977
+held-out vehicle,shape and level,random forest,126,0.1836
+held-out vehicle,shape and level,random forest,127,0.2383
+held-out vehicle,shape and level,random forest,128,0.2070
+held-out vehicle,shape and level,random forest,129,0.1680
+held-out vehicle,shape and level,random forest,130,0.3320
+held-out vehicle,shape and level,random forest,131,0.2656
+held-out vehicle,shape and level,random forest,132,0.2773
+held-out vehicle,shape and level,random forest,133,0.1523
+held-out vehicle,shape and level,random forest,134,0.2266
+held-out vehicle,shape and level,random forest,135,0.1914
+held-out vehicle,shape and level,random forest,136,0.2500
+held-out vehicle,shape and level,random forest,137,0.1836
+held-out vehicle,shape and level,random forest,138,0.1562
+held-out vehicle,shape and level,random forest,139,0.1641
+held-out vehicle,shape and level,random forest,140,0.2578
+held-out vehicle,shape and level,random forest,141,0.2695
+held-out vehicle,shape and level,random forest,142,0.2734
+held-out vehicle,shape and level,random forest,143,0.2656
+held-out vehicle,shape and level,random forest,144,0.1719
+held-out vehicle,shape and level,random forest,145,0.1406
+held-out vehicle,shape and level,random forest,146,0.2969
+held-out vehicle,shape and level,random forest,147,0.1328
+held-out vehicle,shape and level,random forest,148,0.1406
+held-out vehicle,shape and level,random forest,149,0.1797
+held-out vehicle,shape and level,random forest,150,0.3203
+held-out vehicle,shape and level,random forest,151,0.1836
+held-out vehicle,shape and level,random forest,152,0.2461
+held-out vehicle,shape and level,random forest,153,0.2852
+held-out vehicle,shape and level,random forest,154,0.3164
+held-out vehicle,shape and level,random forest,155,0.2578
+held-out vehicle,shape and level,random forest,156,0.2344
+held-out vehicle,shape and level,random forest,157,0.2227
+held-out vehicle,shape and level,random forest,158,0.1484
+held-out vehicle,shape and level,random forest,159,0.3047
+held-out vehicle,shape and level,random forest,160,0.1758
+held-out vehicle,shape and level,random forest,161,0.1211
+held-out vehicle,shape and level,random forest,162,0.2305
+held-out vehicle,shape and level,random forest,163,0.2305
+held-out vehicle,shape and level,random forest,164,0.1953
+held-out vehicle,shape and level,random forest,165,0.2461
+held-out vehicle,shape and level,random forest,166,0.3164
+held-out vehicle,shape and level,random forest,167,0.3125
+held-out vehicle,shape and level,random forest,168,0.3633
+held-out vehicle,shape and level,random forest,169,0.4102
+held-out vehicle,shape and level,random forest,170,0.2695
+held-out vehicle,shape and level,random forest,171,0.2031
+held-out vehicle,shape and level,random forest,172,0.4180
+held-out vehicle,shape and level,random forest,173,0.3984
+held-out vehicle,shape and level,random forest,174,0.1797
+held-out vehicle,shape and level,random forest,175,0.1953
+held-out vehicle,shape and level,random forest,176,0.3516
+held-out vehicle,shape and level,random forest,177,0.1953
+held-out vehicle,shape and level,random forest,178,0.3086
+held-out vehicle,shape and level,random forest,179,0.3555
+held-out vehicle,shape and level,random forest,180,0.1211
+held-out vehicle,shape and level,random forest,181,0.0898
+held-out vehicle,shape and level,random forest,182,0.3320
+held-out vehicle,shape and level,random forest,183,0.2695
+held-out vehicle,shape and level,random forest,184,0.1562
+held-out vehicle,shape and level,random forest,185,0.2109
+held-out vehicle,shape and level,random forest,186,0.2539
+held-out vehicle,shape and level,random forest,187,0.1992
+held-out vehicle,shape and level,random forest,188,0.1914
+held-out vehicle,shape and level,random forest,189,0.0898
+held-out vehicle,shape and level,random forest,190,0.2188
+held-out vehicle,shape and level,random forest,191,0.1680
+held-out vehicle,shape and level,random forest,192,0.1914
+held-out vehicle,shape and level,random forest,193,0.1406
+held-out vehicle,shape and level,random forest,194,0.3477
+held-out vehicle,shape and level,random forest,195,0.2227
+held-out vehicle,shape and level,random forest,196,0.1875
+held-out vehicle,shape and level,random forest,197,0.2695
+held-out vehicle,shape and level,random forest,198,0.1680
+held-out vehicle,shape and level,random forest,199,0.2734
+held-out vehicle and direction,shape,logistic regression,0,0.2734
+held-out vehicle and direction,shape,logistic regression,1,0.2188
+held-out vehicle and direction,shape,logistic regression,2,0.2578
+held-out vehicle and direction,shape,logistic regression,3,0.3359
+held-out vehicle and direction,shape,logistic regression,4,0.2109
+held-out vehicle and direction,shape,logistic regression,5,0.2734
+held-out vehicle and direction,shape,logistic regression,6,0.1172
+held-out vehicle and direction,shape,logistic regression,7,0.2188
+held-out vehicle and direction,shape,logistic regression,8,0.3203
+held-out vehicle and direction,shape,logistic regression,9,0.2812
+held-out vehicle and direction,shape,logistic regression,10,0.3242
+held-out vehicle and direction,shape,logistic regression,11,0.4141
+held-out vehicle and direction,shape,logistic regression,12,0.2891
+held-out vehicle and direction,shape,logistic regression,13,0.3086
+held-out vehicle and direction,shape,logistic regression,14,0.1641
+held-out vehicle and direction,shape,logistic regression,15,0.2227
+held-out vehicle and direction,shape,logistic regression,16,0.2578
+held-out vehicle and direction,shape,logistic regression,17,0.2188
+held-out vehicle and direction,shape,logistic regression,18,0.3164
+held-out vehicle and direction,shape,logistic regression,19,0.2969
+held-out vehicle and direction,shape,logistic regression,20,0.2617
+held-out vehicle and direction,shape,logistic regression,21,0.3047
+held-out vehicle and direction,shape,logistic regression,22,0.2930
+held-out vehicle and direction,shape,logistic regression,23,0.1602
+held-out vehicle and direction,shape,logistic regression,24,0.3281
+held-out vehicle and direction,shape,logistic regression,25,0.3164
+held-out vehicle and direction,shape,logistic regression,26,0.2852
+held-out vehicle and direction,shape,logistic regression,27,0.1992
+held-out vehicle and direction,shape,logistic regression,28,0.1836
+held-out vehicle and direction,shape,logistic regression,29,0.4023
+held-out vehicle and direction,shape,logistic regression,30,0.2812
+held-out vehicle and direction,shape,logistic regression,31,0.2852
+held-out vehicle and direction,shape,logistic regression,32,0.2578
+held-out vehicle and direction,shape,logistic regression,33,0.1523
+held-out vehicle and direction,shape,logistic regression,34,0.1992
+held-out vehicle and direction,shape,logistic regression,35,0.3359
+held-out vehicle and direction,shape,logistic regression,36,0.1641
+held-out vehicle and direction,shape,logistic regression,37,0.2148
+held-out vehicle and direction,shape,logistic regression,38,0.2734
+held-out vehicle and direction,shape,logistic regression,39,0.3594
+held-out vehicle and direction,shape,logistic regression,40,0.2422
+held-out vehicle and direction,shape,logistic regression,41,0.2070
+held-out vehicle and direction,shape,logistic regression,42,0.3125
+held-out vehicle and direction,shape,logistic regression,43,0.1758
+held-out vehicle and direction,shape,logistic regression,44,0.2891
+held-out vehicle and direction,shape,logistic regression,45,0.2109
+held-out vehicle and direction,shape,logistic regression,46,0.4102
+held-out vehicle and direction,shape,logistic regression,47,0.1992
+held-out vehicle and direction,shape,logistic regression,48,0.1758
+held-out vehicle and direction,shape,logistic regression,49,0.2109
+held-out vehicle and direction,shape,logistic regression,50,0.1797
+held-out vehicle and direction,shape,logistic regression,51,0.2109
+held-out vehicle and direction,shape,logistic regression,52,0.3516
+held-out vehicle and direction,shape,logistic regression,53,0.3125
+held-out vehicle and direction,shape,logistic regression,54,0.1914
+held-out vehicle and direction,shape,logistic regression,55,0.2891
+held-out vehicle and direction,shape,logistic regression,56,0.2383
+held-out vehicle and direction,shape,logistic regression,57,0.2227
+held-out vehicle and direction,shape,logistic regression,58,0.2422
+held-out vehicle and direction,shape,logistic regression,59,0.2461
+held-out vehicle and direction,shape,logistic regression,60,0.3203
+held-out vehicle and direction,shape,logistic regression,61,0.1875
+held-out vehicle and direction,shape,logistic regression,62,0.3594
+held-out vehicle and direction,shape,logistic regression,63,0.2773
+held-out vehicle and direction,shape,logistic regression,64,0.3203
+held-out vehicle and direction,shape,logistic regression,65,0.1641
+held-out vehicle and direction,shape,logistic regression,66,0.3320
+held-out vehicle and direction,shape,logistic regression,67,0.2109
+held-out vehicle and direction,shape,logistic regression,68,0.1797
+held-out vehicle and direction,shape,logistic regression,69,0.2891
+held-out vehicle and direction,shape,logistic regression,70,0.2227
+held-out vehicle and direction,shape,logistic regression,71,0.2812
+held-out vehicle and direction,shape,logistic regression,72,0.2656
+held-out vehicle and direction,shape,logistic regression,73,0.2109
+held-out vehicle and direction,shape,logistic regression,74,0.2422
+held-out vehicle and direction,shape,logistic regression,75,0.1953
+held-out vehicle and direction,shape,logistic regression,76,0.2109
+held-out vehicle and direction,shape,logistic regression,77,0.2578
+held-out vehicle and direction,shape,logistic regression,78,0.1523
+held-out vehicle and direction,shape,logistic regression,79,0.1953
+held-out vehicle and direction,shape,logistic regression,80,0.1523
+held-out vehicle and direction,shape,logistic regression,81,0.2344
+held-out vehicle and direction,shape,logistic regression,82,0.1758
+held-out vehicle and direction,shape,logistic regression,83,0.1523
+held-out vehicle and direction,shape,logistic regression,84,0.1953
+held-out vehicle and direction,shape,logistic regression,85,0.2617
+held-out vehicle and direction,shape,logistic regression,86,0.2812
+held-out vehicle and direction,shape,logistic regression,87,0.2070
+held-out vehicle and direction,shape,logistic regression,88,0.2969
+held-out vehicle and direction,shape,logistic regression,89,0.2227
+held-out vehicle and direction,shape,logistic regression,90,0.1680
+held-out vehicle and direction,shape,logistic regression,91,0.2070
+held-out vehicle and direction,shape,logistic regression,92,0.1445
+held-out vehicle and direction,shape,logistic regression,93,0.2812
+held-out vehicle and direction,shape,logistic regression,94,0.2109
+held-out vehicle and direction,shape,logistic regression,95,0.2070
+held-out vehicle and direction,shape,logistic regression,96,0.1953
+held-out vehicle and direction,shape,logistic regression,97,0.1719
+held-out vehicle and direction,shape,logistic regression,98,0.1406
+held-out vehicle and direction,shape,logistic regression,99,0.3164
+held-out vehicle and direction,shape,logistic regression,100,0.2383
+held-out vehicle and direction,shape,logistic regression,101,0.1445
+held-out vehicle and direction,shape,logistic regression,102,0.2188
+held-out vehicle and direction,shape,logistic regression,103,0.1797
+held-out vehicle and direction,shape,logistic regression,104,0.1992
+held-out vehicle and direction,shape,logistic regression,105,0.2344
+held-out vehicle and direction,shape,logistic regression,106,0.1992
+held-out vehicle and direction,shape,logistic regression,107,0.4062
+held-out vehicle and direction,shape,logistic regression,108,0.2930
+held-out vehicle and direction,shape,logistic regression,109,0.3164
+held-out vehicle and direction,shape,logistic regression,110,0.0977
+held-out vehicle and direction,shape,logistic regression,111,0.1992
+held-out vehicle and direction,shape,logistic regression,112,0.2852
+held-out vehicle and direction,shape,logistic regression,113,0.2188
+held-out vehicle and direction,shape,logistic regression,114,0.1914
+held-out vehicle and direction,shape,logistic regression,115,0.1914
+held-out vehicle and direction,shape,logistic regression,116,0.2734
+held-out vehicle and direction,shape,logistic regression,117,0.2305
+held-out vehicle and direction,shape,logistic regression,118,0.1836
+held-out vehicle and direction,shape,logistic regression,119,0.2773
+held-out vehicle and direction,shape,logistic regression,120,0.3203
+held-out vehicle and direction,shape,logistic regression,121,0.2539
+held-out vehicle and direction,shape,logistic regression,122,0.1875
+held-out vehicle and direction,shape,logistic regression,123,0.1797
+held-out vehicle and direction,shape,logistic regression,124,0.1523
+held-out vehicle and direction,shape,logistic regression,125,0.1641
+held-out vehicle and direction,shape,logistic regression,126,0.2422
+held-out vehicle and direction,shape,logistic regression,127,0.3203
+held-out vehicle and direction,shape,logistic regression,128,0.2266
+held-out vehicle and direction,shape,logistic regression,129,0.1797
+held-out vehicle and direction,shape,logistic regression,130,0.3945
+held-out vehicle and direction,shape,logistic regression,131,0.3438
+held-out vehicle and direction,shape,logistic regression,132,0.1523
+held-out vehicle and direction,shape,logistic regression,133,0.1445
+held-out vehicle and direction,shape,logistic regression,134,0.2617
+held-out vehicle and direction,shape,logistic regression,135,0.1289
+held-out vehicle and direction,shape,logistic regression,136,0.2578
+held-out vehicle and direction,shape,logistic regression,137,0.2422
+held-out vehicle and direction,shape,logistic regression,138,0.1992
+held-out vehicle and direction,shape,logistic regression,139,0.3359
+held-out vehicle and direction,shape,logistic regression,140,0.1406
+held-out vehicle and direction,shape,logistic regression,141,0.3672
+held-out vehicle and direction,shape,logistic regression,142,0.2852
+held-out vehicle and direction,shape,logistic regression,143,0.2617
+held-out vehicle and direction,shape,logistic regression,144,0.2148
+held-out vehicle and direction,shape,logistic regression,145,0.0938
+held-out vehicle and direction,shape,logistic regression,146,0.3086
+held-out vehicle and direction,shape,logistic regression,147,0.1094
+held-out vehicle and direction,shape,logistic regression,148,0.3047
+held-out vehicle and direction,shape,logistic regression,149,0.1914
+held-out vehicle and direction,shape,logistic regression,150,0.3906
+held-out vehicle and direction,shape,logistic regression,151,0.2148
+held-out vehicle and direction,shape,logistic regression,152,0.2695
+held-out vehicle and direction,shape,logistic regression,153,0.2227
+held-out vehicle and direction,shape,logistic regression,154,0.4453
+held-out vehicle and direction,shape,logistic regression,155,0.1211
+held-out vehicle and direction,shape,logistic regression,156,0.2227
+held-out vehicle and direction,shape,logistic regression,157,0.3125
+held-out vehicle and direction,shape,logistic regression,158,0.1523
+held-out vehicle and direction,shape,logistic regression,159,0.1914
+held-out vehicle and direction,shape,logistic regression,160,0.2188
+held-out vehicle and direction,shape,logistic regression,161,0.1445
+held-out vehicle and direction,shape,logistic regression,162,0.3047
+held-out vehicle and direction,shape,logistic regression,163,0.1484
+held-out vehicle and direction,shape,logistic regression,164,0.3398
+held-out vehicle and direction,shape,logistic regression,165,0.1875
+held-out vehicle and direction,shape,logistic regression,166,0.2852
+held-out vehicle and direction,shape,logistic regression,167,0.2852
+held-out vehicle and direction,shape,logistic regression,168,0.1953
+held-out vehicle and direction,shape,logistic regression,169,0.2695
+held-out vehicle and direction,shape,logistic regression,170,0.1641
+held-out vehicle and direction,shape,logistic regression,171,0.1641
+held-out vehicle and direction,shape,logistic regression,172,0.2617
+held-out vehicle and direction,shape,logistic regression,173,0.1953
+held-out vehicle and direction,shape,logistic regression,174,0.2383
+held-out vehicle and direction,shape,logistic regression,175,0.3398
+held-out vehicle and direction,shape,logistic regression,176,0.2773
+held-out vehicle and direction,shape,logistic regression,177,0.1875
+held-out vehicle and direction,shape,logistic regression,178,0.2305
+held-out vehicle and direction,shape,logistic regression,179,0.3242
+held-out vehicle and direction,shape,logistic regression,180,0.2578
+held-out vehicle and direction,shape,logistic regression,181,0.1250
+held-out vehicle and direction,shape,logistic regression,182,0.2852
+held-out vehicle and direction,shape,logistic regression,183,0.3164
+held-out vehicle and direction,shape,logistic regression,184,0.0742
+held-out vehicle and direction,shape,logistic regression,185,0.3320
+held-out vehicle and direction,shape,logistic regression,186,0.2852
+held-out vehicle and direction,shape,logistic regression,187,0.2852
+held-out vehicle and direction,shape,logistic regression,188,0.2344
+held-out vehicle and direction,shape,logistic regression,189,0.1172
+held-out vehicle and direction,shape,logistic regression,190,0.2070
+held-out vehicle and direction,shape,logistic regression,191,0.1758
+held-out vehicle and direction,shape,logistic regression,192,0.1016
+held-out vehicle and direction,shape,logistic regression,193,0.1172
+held-out vehicle and direction,shape,logistic regression,194,0.2656
+held-out vehicle and direction,shape,logistic regression,195,0.1914
+held-out vehicle and direction,shape,logistic regression,196,0.3516
+held-out vehicle and direction,shape,logistic regression,197,0.2500
+held-out vehicle and direction,shape,logistic regression,198,0.2773
+held-out vehicle and direction,shape,logistic regression,199,0.1758
+held-out vehicle and direction,shape,random forest,0,0.3398
+held-out vehicle and direction,shape,random forest,1,0.2422
+held-out vehicle and direction,shape,random forest,2,0.4336
+held-out vehicle and direction,shape,random forest,3,0.3047
+held-out vehicle and direction,shape,random forest,4,0.1719
+held-out vehicle and direction,shape,random forest,5,0.2695
+held-out vehicle and direction,shape,random forest,6,0.1367
+held-out vehicle and direction,shape,random forest,7,0.1992
+held-out vehicle and direction,shape,random forest,8,0.2500
+held-out vehicle and direction,shape,random forest,9,0.2617
+held-out vehicle and direction,shape,random forest,10,0.3281
+held-out vehicle and direction,shape,random forest,11,0.3516
+held-out vehicle and direction,shape,random forest,12,0.1602
+held-out vehicle and direction,shape,random forest,13,0.2070
+held-out vehicle and direction,shape,random forest,14,0.2148
+held-out vehicle and direction,shape,random forest,15,0.2969
+held-out vehicle and direction,shape,random forest,16,0.2500
+held-out vehicle and direction,shape,random forest,17,0.2305
+held-out vehicle and direction,shape,random forest,18,0.3320
+held-out vehicle and direction,shape,random forest,19,0.1797
+held-out vehicle and direction,shape,random forest,20,0.2773
+held-out vehicle and direction,shape,random forest,21,0.3789
+held-out vehicle and direction,shape,random forest,22,0.3438
+held-out vehicle and direction,shape,random forest,23,0.2852
+held-out vehicle and direction,shape,random forest,24,0.3281
+held-out vehicle and direction,shape,random forest,25,0.3086
+held-out vehicle and direction,shape,random forest,26,0.2422
+held-out vehicle and direction,shape,random forest,27,0.2383
+held-out vehicle and direction,shape,random forest,28,0.1367
+held-out vehicle and direction,shape,random forest,29,0.3164
+held-out vehicle and direction,shape,random forest,30,0.2617
+held-out vehicle and direction,shape,random forest,31,0.1836
+held-out vehicle and direction,shape,random forest,32,0.2227
+held-out vehicle and direction,shape,random forest,33,0.1680
+held-out vehicle and direction,shape,random forest,34,0.2930
+held-out vehicle and direction,shape,random forest,35,0.3281
+held-out vehicle and direction,shape,random forest,36,0.1562
+held-out vehicle and direction,shape,random forest,37,0.3242
+held-out vehicle and direction,shape,random forest,38,0.1953
+held-out vehicle and direction,shape,random forest,39,0.2617
+held-out vehicle and direction,shape,random forest,40,0.2500
+held-out vehicle and direction,shape,random forest,41,0.2070
+held-out vehicle and direction,shape,random forest,42,0.3711
+held-out vehicle and direction,shape,random forest,43,0.1406
+held-out vehicle and direction,shape,random forest,44,0.4258
+held-out vehicle and direction,shape,random forest,45,0.3008
+held-out vehicle and direction,shape,random forest,46,0.3047
+held-out vehicle and direction,shape,random forest,47,0.2383
+held-out vehicle and direction,shape,random forest,48,0.2109
+held-out vehicle and direction,shape,random forest,49,0.2500
+held-out vehicle and direction,shape,random forest,50,0.2500
+held-out vehicle and direction,shape,random forest,51,0.1992
+held-out vehicle and direction,shape,random forest,52,0.3555
+held-out vehicle and direction,shape,random forest,53,0.2891
+held-out vehicle and direction,shape,random forest,54,0.2227
+held-out vehicle and direction,shape,random forest,55,0.2695
+held-out vehicle and direction,shape,random forest,56,0.2578
+held-out vehicle and direction,shape,random forest,57,0.2031
+held-out vehicle and direction,shape,random forest,58,0.2812
+held-out vehicle and direction,shape,random forest,59,0.1797
+held-out vehicle and direction,shape,random forest,60,0.3203
+held-out vehicle and direction,shape,random forest,61,0.2578
+held-out vehicle and direction,shape,random forest,62,0.3164
+held-out vehicle and direction,shape,random forest,63,0.2344
+held-out vehicle and direction,shape,random forest,64,0.2500
+held-out vehicle and direction,shape,random forest,65,0.3047
+held-out vehicle and direction,shape,random forest,66,0.2617
+held-out vehicle and direction,shape,random forest,67,0.2031
+held-out vehicle and direction,shape,random forest,68,0.1758
+held-out vehicle and direction,shape,random forest,69,0.3398
+held-out vehicle and direction,shape,random forest,70,0.2500
+held-out vehicle and direction,shape,random forest,71,0.2188
+held-out vehicle and direction,shape,random forest,72,0.1562
+held-out vehicle and direction,shape,random forest,73,0.2656
+held-out vehicle and direction,shape,random forest,74,0.2305
+held-out vehicle and direction,shape,random forest,75,0.1875
+held-out vehicle and direction,shape,random forest,76,0.2656
+held-out vehicle and direction,shape,random forest,77,0.3125
+held-out vehicle and direction,shape,random forest,78,0.2109
+held-out vehicle and direction,shape,random forest,79,0.2344
+held-out vehicle and direction,shape,random forest,80,0.1328
+held-out vehicle and direction,shape,random forest,81,0.3203
+held-out vehicle and direction,shape,random forest,82,0.2227
+held-out vehicle and direction,shape,random forest,83,0.2305
+held-out vehicle and direction,shape,random forest,84,0.1914
+held-out vehicle and direction,shape,random forest,85,0.2383
+held-out vehicle and direction,shape,random forest,86,0.3516
+held-out vehicle and direction,shape,random forest,87,0.2070
+held-out vehicle and direction,shape,random forest,88,0.2539
+held-out vehicle and direction,shape,random forest,89,0.1914
+held-out vehicle and direction,shape,random forest,90,0.1289
+held-out vehicle and direction,shape,random forest,91,0.1367
+held-out vehicle and direction,shape,random forest,92,0.1992
+held-out vehicle and direction,shape,random forest,93,0.2734
+held-out vehicle and direction,shape,random forest,94,0.2383
+held-out vehicle and direction,shape,random forest,95,0.2148
+held-out vehicle and direction,shape,random forest,96,0.2695
+held-out vehicle and direction,shape,random forest,97,0.2422
+held-out vehicle and direction,shape,random forest,98,0.2539
+held-out vehicle and direction,shape,random forest,99,0.3555
+held-out vehicle and direction,shape,random forest,100,0.2344
+held-out vehicle and direction,shape,random forest,101,0.2344
+held-out vehicle and direction,shape,random forest,102,0.3828
+held-out vehicle and direction,shape,random forest,103,0.1953
+held-out vehicle and direction,shape,random forest,104,0.2070
+held-out vehicle and direction,shape,random forest,105,0.2109
+held-out vehicle and direction,shape,random forest,106,0.3281
+held-out vehicle and direction,shape,random forest,107,0.2773
+held-out vehicle and direction,shape,random forest,108,0.3281
+held-out vehicle and direction,shape,random forest,109,0.3008
+held-out vehicle and direction,shape,random forest,110,0.3086
+held-out vehicle and direction,shape,random forest,111,0.1875
+held-out vehicle and direction,shape,random forest,112,0.2461
+held-out vehicle and direction,shape,random forest,113,0.3164
+held-out vehicle and direction,shape,random forest,114,0.2422
+held-out vehicle and direction,shape,random forest,115,0.1914
+held-out vehicle and direction,shape,random forest,116,0.3242
+held-out vehicle and direction,shape,random forest,117,0.1758
+held-out vehicle and direction,shape,random forest,118,0.2422
+held-out vehicle and direction,shape,random forest,119,0.2500
+held-out vehicle and direction,shape,random forest,120,0.2305
+held-out vehicle and direction,shape,random forest,121,0.2070
+held-out vehicle and direction,shape,random forest,122,0.1641
+held-out vehicle and direction,shape,random forest,123,0.2695
+held-out vehicle and direction,shape,random forest,124,0.2812
+held-out vehicle and direction,shape,random forest,125,0.1641
+held-out vehicle and direction,shape,random forest,126,0.2656
+held-out vehicle and direction,shape,random forest,127,0.3008
+held-out vehicle and direction,shape,random forest,128,0.1914
+held-out vehicle and direction,shape,random forest,129,0.2695
+held-out vehicle and direction,shape,random forest,130,0.4062
+held-out vehicle and direction,shape,random forest,131,0.2930
+held-out vehicle and direction,shape,random forest,132,0.3789
+held-out vehicle and direction,shape,random forest,133,0.2188
+held-out vehicle and direction,shape,random forest,134,0.1914
+held-out vehicle and direction,shape,random forest,135,0.2812
+held-out vehicle and direction,shape,random forest,136,0.3086
+held-out vehicle and direction,shape,random forest,137,0.1406
+held-out vehicle and direction,shape,random forest,138,0.1484
+held-out vehicle and direction,shape,random forest,139,0.2227
+held-out vehicle and direction,shape,random forest,140,0.1680
+held-out vehicle and direction,shape,random forest,141,0.3945
+held-out vehicle and direction,shape,random forest,142,0.2266
+held-out vehicle and direction,shape,random forest,143,0.2656
+held-out vehicle and direction,shape,random forest,144,0.1133
+held-out vehicle and direction,shape,random forest,145,0.2188
+held-out vehicle and direction,shape,random forest,146,0.2773
+held-out vehicle and direction,shape,random forest,147,0.1680
+held-out vehicle and direction,shape,random forest,148,0.2617
+held-out vehicle and direction,shape,random forest,149,0.1602
+held-out vehicle and direction,shape,random forest,150,0.2773
+held-out vehicle and direction,shape,random forest,151,0.2305
+held-out vehicle and direction,shape,random forest,152,0.2539
+held-out vehicle and direction,shape,random forest,153,0.1836
+held-out vehicle and direction,shape,random forest,154,0.3242
+held-out vehicle and direction,shape,random forest,155,0.1328
+held-out vehicle and direction,shape,random forest,156,0.2305
+held-out vehicle and direction,shape,random forest,157,0.1836
+held-out vehicle and direction,shape,random forest,158,0.1211
+held-out vehicle and direction,shape,random forest,159,0.2734
+held-out vehicle and direction,shape,random forest,160,0.1562
+held-out vehicle and direction,shape,random forest,161,0.2539
+held-out vehicle and direction,shape,random forest,162,0.2109
+held-out vehicle and direction,shape,random forest,163,0.1367
+held-out vehicle and direction,shape,random forest,164,0.4531
+held-out vehicle and direction,shape,random forest,165,0.2188
+held-out vehicle and direction,shape,random forest,166,0.3008
+held-out vehicle and direction,shape,random forest,167,0.2656
+held-out vehicle and direction,shape,random forest,168,0.2852
+held-out vehicle and direction,shape,random forest,169,0.2383
+held-out vehicle and direction,shape,random forest,170,0.1445
+held-out vehicle and direction,shape,random forest,171,0.1953
+held-out vehicle and direction,shape,random forest,172,0.2812
+held-out vehicle and direction,shape,random forest,173,0.2148
+held-out vehicle and direction,shape,random forest,174,0.2031
+held-out vehicle and direction,shape,random forest,175,0.2578
+held-out vehicle and direction,shape,random forest,176,0.2539
+held-out vehicle and direction,shape,random forest,177,0.1602
+held-out vehicle and direction,shape,random forest,178,0.2422
+held-out vehicle and direction,shape,random forest,179,0.3008
+held-out vehicle and direction,shape,random forest,180,0.2656
+held-out vehicle and direction,shape,random forest,181,0.1445
+held-out vehicle and direction,shape,random forest,182,0.3633
+held-out vehicle and direction,shape,random forest,183,0.2344
+held-out vehicle and direction,shape,random forest,184,0.1445
+held-out vehicle and direction,shape,random forest,185,0.2695
+held-out vehicle and direction,shape,random forest,186,0.1992
+held-out vehicle and direction,shape,random forest,187,0.2812
+held-out vehicle and direction,shape,random forest,188,0.2188
+held-out vehicle and direction,shape,random forest,189,0.1094
+held-out vehicle and direction,shape,random forest,190,0.1562
+held-out vehicle and direction,shape,random forest,191,0.2930
+held-out vehicle and direction,shape,random forest,192,0.1875
+held-out vehicle and direction,shape,random forest,193,0.1602
+held-out vehicle and direction,shape,random forest,194,0.3242
+held-out vehicle and direction,shape,random forest,195,0.1484
+held-out vehicle and direction,shape,random forest,196,0.3711
+held-out vehicle and direction,shape,random forest,197,0.2461
+held-out vehicle and direction,shape,random forest,198,0.2109
+held-out vehicle and direction,shape,random forest,199,0.1406
+held-out vehicle and direction,shape and level,logistic regression,0,0.3477
+held-out vehicle and direction,shape and level,logistic regression,1,0.2461
+held-out vehicle and direction,shape and level,logistic regression,2,0.2695
+held-out vehicle and direction,shape and level,logistic regression,3,0.2734
+held-out vehicle and direction,shape and level,logistic regression,4,0.3086
+held-out vehicle and direction,shape and level,logistic regression,5,0.1875
+held-out vehicle and direction,shape and level,logistic regression,6,0.1328
+held-out vehicle and direction,shape and level,logistic regression,7,0.1875
+held-out vehicle and direction,shape and level,logistic regression,8,0.2422
+held-out vehicle and direction,shape and level,logistic regression,9,0.2422
+held-out vehicle and direction,shape and level,logistic regression,10,0.2227
+held-out vehicle and direction,shape and level,logistic regression,11,0.3906
+held-out vehicle and direction,shape and level,logistic regression,12,0.2773
+held-out vehicle and direction,shape and level,logistic regression,13,0.3047
+held-out vehicle and direction,shape and level,logistic regression,14,0.2344
+held-out vehicle and direction,shape and level,logistic regression,15,0.2500
+held-out vehicle and direction,shape and level,logistic regression,16,0.1719
+held-out vehicle and direction,shape and level,logistic regression,17,0.2656
+held-out vehicle and direction,shape and level,logistic regression,18,0.3359
+held-out vehicle and direction,shape and level,logistic regression,19,0.3203
+held-out vehicle and direction,shape and level,logistic regression,20,0.3203
+held-out vehicle and direction,shape and level,logistic regression,21,0.3398
+held-out vehicle and direction,shape and level,logistic regression,22,0.2812
+held-out vehicle and direction,shape and level,logistic regression,23,0.1602
+held-out vehicle and direction,shape and level,logistic regression,24,0.3086
+held-out vehicle and direction,shape and level,logistic regression,25,0.3125
+held-out vehicle and direction,shape and level,logistic regression,26,0.2773
+held-out vehicle and direction,shape and level,logistic regression,27,0.2344
+held-out vehicle and direction,shape and level,logistic regression,28,0.2148
+held-out vehicle and direction,shape and level,logistic regression,29,0.3008
+held-out vehicle and direction,shape and level,logistic regression,30,0.2305
+held-out vehicle and direction,shape and level,logistic regression,31,0.2656
+held-out vehicle and direction,shape and level,logistic regression,32,0.2812
+held-out vehicle and direction,shape and level,logistic regression,33,0.1523
+held-out vehicle and direction,shape and level,logistic regression,34,0.1758
+held-out vehicle and direction,shape and level,logistic regression,35,0.2969
+held-out vehicle and direction,shape and level,logistic regression,36,0.1445
+held-out vehicle and direction,shape and level,logistic regression,37,0.3242
+held-out vehicle and direction,shape and level,logistic regression,38,0.2109
+held-out vehicle and direction,shape and level,logistic regression,39,0.3164
+held-out vehicle and direction,shape and level,logistic regression,40,0.1914
+held-out vehicle and direction,shape and level,logistic regression,41,0.2305
+held-out vehicle and direction,shape and level,logistic regression,42,0.3320
+held-out vehicle and direction,shape and level,logistic regression,43,0.1602
+held-out vehicle and direction,shape and level,logistic regression,44,0.2148
+held-out vehicle and direction,shape and level,logistic regression,45,0.2500
+held-out vehicle and direction,shape and level,logistic regression,46,0.4141
+held-out vehicle and direction,shape and level,logistic regression,47,0.1836
+held-out vehicle and direction,shape and level,logistic regression,48,0.2188
+held-out vehicle and direction,shape and level,logistic regression,49,0.2031
+held-out vehicle and direction,shape and level,logistic regression,50,0.2891
+held-out vehicle and direction,shape and level,logistic regression,51,0.2383
+held-out vehicle and direction,shape and level,logistic regression,52,0.2930
+held-out vehicle and direction,shape and level,logistic regression,53,0.2695
+held-out vehicle and direction,shape and level,logistic regression,54,0.1836
+held-out vehicle and direction,shape and level,logistic regression,55,0.3164
+held-out vehicle and direction,shape and level,logistic regression,56,0.2461
+held-out vehicle and direction,shape and level,logistic regression,57,0.1797
+held-out vehicle and direction,shape and level,logistic regression,58,0.2461
+held-out vehicle and direction,shape and level,logistic regression,59,0.2070
+held-out vehicle and direction,shape and level,logistic regression,60,0.2578
+held-out vehicle and direction,shape and level,logistic regression,61,0.2773
+held-out vehicle and direction,shape and level,logistic regression,62,0.3086
+held-out vehicle and direction,shape and level,logistic regression,63,0.2852
+held-out vehicle and direction,shape and level,logistic regression,64,0.2109
+held-out vehicle and direction,shape and level,logistic regression,65,0.3320
+held-out vehicle and direction,shape and level,logistic regression,66,0.2852
+held-out vehicle and direction,shape and level,logistic regression,67,0.1484
+held-out vehicle and direction,shape and level,logistic regression,68,0.1602
+held-out vehicle and direction,shape and level,logistic regression,69,0.3438
+held-out vehicle and direction,shape and level,logistic regression,70,0.2969
+held-out vehicle and direction,shape and level,logistic regression,71,0.2852
+held-out vehicle and direction,shape and level,logistic regression,72,0.1953
+held-out vehicle and direction,shape and level,logistic regression,73,0.2148
+held-out vehicle and direction,shape and level,logistic regression,74,0.2695
+held-out vehicle and direction,shape and level,logistic regression,75,0.0938
+held-out vehicle and direction,shape and level,logistic regression,76,0.1914
+held-out vehicle and direction,shape and level,logistic regression,77,0.2227
+held-out vehicle and direction,shape and level,logistic regression,78,0.2266
+held-out vehicle and direction,shape and level,logistic regression,79,0.2695
+held-out vehicle and direction,shape and level,logistic regression,80,0.1758
+held-out vehicle and direction,shape and level,logistic regression,81,0.2578
+held-out vehicle and direction,shape and level,logistic regression,82,0.2305
+held-out vehicle and direction,shape and level,logistic regression,83,0.1953
+held-out vehicle and direction,shape and level,logistic regression,84,0.2070
+held-out vehicle and direction,shape and level,logistic regression,85,0.1953
+held-out vehicle and direction,shape and level,logistic regression,86,0.2891
+held-out vehicle and direction,shape and level,logistic regression,87,0.2188
+held-out vehicle and direction,shape and level,logistic regression,88,0.2969
+held-out vehicle and direction,shape and level,logistic regression,89,0.2344
+held-out vehicle and direction,shape and level,logistic regression,90,0.1250
+held-out vehicle and direction,shape and level,logistic regression,91,0.2656
+held-out vehicle and direction,shape and level,logistic regression,92,0.2305
+held-out vehicle and direction,shape and level,logistic regression,93,0.2812
+held-out vehicle and direction,shape and level,logistic regression,94,0.1445
+held-out vehicle and direction,shape and level,logistic regression,95,0.2617
+held-out vehicle and direction,shape and level,logistic regression,96,0.2188
+held-out vehicle and direction,shape and level,logistic regression,97,0.2109
+held-out vehicle and direction,shape and level,logistic regression,98,0.1758
+held-out vehicle and direction,shape and level,logistic regression,99,0.3125
+held-out vehicle and direction,shape and level,logistic regression,100,0.2031
+held-out vehicle and direction,shape and level,logistic regression,101,0.1875
+held-out vehicle and direction,shape and level,logistic regression,102,0.2891
+held-out vehicle and direction,shape and level,logistic regression,103,0.2266
+held-out vehicle and direction,shape and level,logistic regression,104,0.2695
+held-out vehicle and direction,shape and level,logistic regression,105,0.3164
+held-out vehicle and direction,shape and level,logistic regression,106,0.2734
+held-out vehicle and direction,shape and level,logistic regression,107,0.3516
+held-out vehicle and direction,shape and level,logistic regression,108,0.2812
+held-out vehicle and direction,shape and level,logistic regression,109,0.2148
+held-out vehicle and direction,shape and level,logistic regression,110,0.1484
+held-out vehicle and direction,shape and level,logistic regression,111,0.1758
+held-out vehicle and direction,shape and level,logistic regression,112,0.2852
+held-out vehicle and direction,shape and level,logistic regression,113,0.2148
+held-out vehicle and direction,shape and level,logistic regression,114,0.1719
+held-out vehicle and direction,shape and level,logistic regression,115,0.1328
+held-out vehicle and direction,shape and level,logistic regression,116,0.2266
+held-out vehicle and direction,shape and level,logistic regression,117,0.3164
+held-out vehicle and direction,shape and level,logistic regression,118,0.2227
+held-out vehicle and direction,shape and level,logistic regression,119,0.2773
+held-out vehicle and direction,shape and level,logistic regression,120,0.2695
+held-out vehicle and direction,shape and level,logistic regression,121,0.2852
+held-out vehicle and direction,shape and level,logistic regression,122,0.2109
+held-out vehicle and direction,shape and level,logistic regression,123,0.2422
+held-out vehicle and direction,shape and level,logistic regression,124,0.1836
+held-out vehicle and direction,shape and level,logistic regression,125,0.2109
+held-out vehicle and direction,shape and level,logistic regression,126,0.1836
+held-out vehicle and direction,shape and level,logistic regression,127,0.3320
+held-out vehicle and direction,shape and level,logistic regression,128,0.1914
+held-out vehicle and direction,shape and level,logistic regression,129,0.2422
+held-out vehicle and direction,shape and level,logistic regression,130,0.2695
+held-out vehicle and direction,shape and level,logistic regression,131,0.3594
+held-out vehicle and direction,shape and level,logistic regression,132,0.1953
+held-out vehicle and direction,shape and level,logistic regression,133,0.2852
+held-out vehicle and direction,shape and level,logistic regression,134,0.2734
+held-out vehicle and direction,shape and level,logistic regression,135,0.1602
+held-out vehicle and direction,shape and level,logistic regression,136,0.2617
+held-out vehicle and direction,shape and level,logistic regression,137,0.2266
+held-out vehicle and direction,shape and level,logistic regression,138,0.2188
+held-out vehicle and direction,shape and level,logistic regression,139,0.3398
+held-out vehicle and direction,shape and level,logistic regression,140,0.1875
+held-out vehicle and direction,shape and level,logistic regression,141,0.3203
+held-out vehicle and direction,shape and level,logistic regression,142,0.2109
+held-out vehicle and direction,shape and level,logistic regression,143,0.2969
+held-out vehicle and direction,shape and level,logistic regression,144,0.2305
+held-out vehicle and direction,shape and level,logistic regression,145,0.2422
+held-out vehicle and direction,shape and level,logistic regression,146,0.2383
+held-out vehicle and direction,shape and level,logistic regression,147,0.2070
+held-out vehicle and direction,shape and level,logistic regression,148,0.2070
+held-out vehicle and direction,shape and level,logistic regression,149,0.0586
+held-out vehicle and direction,shape and level,logistic regression,150,0.3086
+held-out vehicle and direction,shape and level,logistic regression,151,0.1836
+held-out vehicle and direction,shape and level,logistic regression,152,0.2266
+held-out vehicle and direction,shape and level,logistic regression,153,0.2188
+held-out vehicle and direction,shape and level,logistic regression,154,0.2969
+held-out vehicle and direction,shape and level,logistic regression,155,0.2070
+held-out vehicle and direction,shape and level,logistic regression,156,0.2344
+held-out vehicle and direction,shape and level,logistic regression,157,0.2188
+held-out vehicle and direction,shape and level,logistic regression,158,0.2344
+held-out vehicle and direction,shape and level,logistic regression,159,0.2188
+held-out vehicle and direction,shape and level,logistic regression,160,0.1992
+held-out vehicle and direction,shape and level,logistic regression,161,0.2422
+held-out vehicle and direction,shape and level,logistic regression,162,0.2422
+held-out vehicle and direction,shape and level,logistic regression,163,0.1680
+held-out vehicle and direction,shape and level,logistic regression,164,0.2148
+held-out vehicle and direction,shape and level,logistic regression,165,0.2539
+held-out vehicle and direction,shape and level,logistic regression,166,0.3047
+held-out vehicle and direction,shape and level,logistic regression,167,0.1797
+held-out vehicle and direction,shape and level,logistic regression,168,0.2188
+held-out vehicle and direction,shape and level,logistic regression,169,0.3164
+held-out vehicle and direction,shape and level,logistic regression,170,0.1328
+held-out vehicle and direction,shape and level,logistic regression,171,0.2422
+held-out vehicle and direction,shape and level,logistic regression,172,0.2734
+held-out vehicle and direction,shape and level,logistic regression,173,0.2461
+held-out vehicle and direction,shape and level,logistic regression,174,0.2383
+held-out vehicle and direction,shape and level,logistic regression,175,0.2539
+held-out vehicle and direction,shape and level,logistic regression,176,0.2656
+held-out vehicle and direction,shape and level,logistic regression,177,0.2461
+held-out vehicle and direction,shape and level,logistic regression,178,0.2422
+held-out vehicle and direction,shape and level,logistic regression,179,0.3008
+held-out vehicle and direction,shape and level,logistic regression,180,0.2500
+held-out vehicle and direction,shape and level,logistic regression,181,0.1719
+held-out vehicle and direction,shape and level,logistic regression,182,0.2422
+held-out vehicle and direction,shape and level,logistic regression,183,0.2695
+held-out vehicle and direction,shape and level,logistic regression,184,0.1836
+held-out vehicle and direction,shape and level,logistic regression,185,0.2734
+held-out vehicle and direction,shape and level,logistic regression,186,0.2656
+held-out vehicle and direction,shape and level,logistic regression,187,0.2266
+held-out vehicle and direction,shape and level,logistic regression,188,0.2617
+held-out vehicle and direction,shape and level,logistic regression,189,0.1758
+held-out vehicle and direction,shape and level,logistic regression,190,0.1406
+held-out vehicle and direction,shape and level,logistic regression,191,0.2422
+held-out vehicle and direction,shape and level,logistic regression,192,0.1328
+held-out vehicle and direction,shape and level,logistic regression,193,0.2188
+held-out vehicle and direction,shape and level,logistic regression,194,0.1953
+held-out vehicle and direction,shape and level,logistic regression,195,0.2266
+held-out vehicle and direction,shape and level,logistic regression,196,0.3633
+held-out vehicle and direction,shape and level,logistic regression,197,0.2422
+held-out vehicle and direction,shape and level,logistic regression,198,0.3047
+held-out vehicle and direction,shape and level,logistic regression,199,0.1797
+held-out vehicle and direction,shape and level,random forest,0,0.3672
+held-out vehicle and direction,shape and level,random forest,1,0.1641
+held-out vehicle and direction,shape and level,random forest,2,0.4375
+held-out vehicle and direction,shape and level,random forest,3,0.3359
+held-out vehicle and direction,shape and level,random forest,4,0.1836
+held-out vehicle and direction,shape and level,random forest,5,0.2266
+held-out vehicle and direction,shape and level,random forest,6,0.1289
+held-out vehicle and direction,shape and level,random forest,7,0.1797
+held-out vehicle and direction,shape and level,random forest,8,0.2500
+held-out vehicle and direction,shape and level,random forest,9,0.1992
+held-out vehicle and direction,shape and level,random forest,10,0.3203
+held-out vehicle and direction,shape and level,random forest,11,0.3398
+held-out vehicle and direction,shape and level,random forest,12,0.2109
+held-out vehicle and direction,shape and level,random forest,13,0.1953
+held-out vehicle and direction,shape and level,random forest,14,0.2070
+held-out vehicle and direction,shape and level,random forest,15,0.2383
+held-out vehicle and direction,shape and level,random forest,16,0.2148
+held-out vehicle and direction,shape and level,random forest,17,0.2812
+held-out vehicle and direction,shape and level,random forest,18,0.3711
+held-out vehicle and direction,shape and level,random forest,19,0.1367
+held-out vehicle and direction,shape and level,random forest,20,0.3125
+held-out vehicle and direction,shape and level,random forest,21,0.3672
+held-out vehicle and direction,shape and level,random forest,22,0.2344
+held-out vehicle and direction,shape and level,random forest,23,0.2734
+held-out vehicle and direction,shape and level,random forest,24,0.3320
+held-out vehicle and direction,shape and level,random forest,25,0.3086
+held-out vehicle and direction,shape and level,random forest,26,0.2617
+held-out vehicle and direction,shape and level,random forest,27,0.2461
+held-out vehicle and direction,shape and level,random forest,28,0.1172
+held-out vehicle and direction,shape and level,random forest,29,0.3125
+held-out vehicle and direction,shape and level,random forest,30,0.2891
+held-out vehicle and direction,shape and level,random forest,31,0.1797
+held-out vehicle and direction,shape and level,random forest,32,0.2344
+held-out vehicle and direction,shape and level,random forest,33,0.1680
+held-out vehicle and direction,shape and level,random forest,34,0.2773
+held-out vehicle and direction,shape and level,random forest,35,0.3164
+held-out vehicle and direction,shape and level,random forest,36,0.1797
+held-out vehicle and direction,shape and level,random forest,37,0.3242
+held-out vehicle and direction,shape and level,random forest,38,0.2070
+held-out vehicle and direction,shape and level,random forest,39,0.2422
+held-out vehicle and direction,shape and level,random forest,40,0.2500
+held-out vehicle and direction,shape and level,random forest,41,0.1875
+held-out vehicle and direction,shape and level,random forest,42,0.4023
+held-out vehicle and direction,shape and level,random forest,43,0.1445
+held-out vehicle and direction,shape and level,random forest,44,0.3320
+held-out vehicle and direction,shape and level,random forest,45,0.2383
+held-out vehicle and direction,shape and level,random forest,46,0.2734
+held-out vehicle and direction,shape and level,random forest,47,0.2773
+held-out vehicle and direction,shape and level,random forest,48,0.1602
+held-out vehicle and direction,shape and level,random forest,49,0.3047
+held-out vehicle and direction,shape and level,random forest,50,0.2812
+held-out vehicle and direction,shape and level,random forest,51,0.2266
+held-out vehicle and direction,shape and level,random forest,52,0.3398
+held-out vehicle and direction,shape and level,random forest,53,0.2695
+held-out vehicle and direction,shape and level,random forest,54,0.1953
+held-out vehicle and direction,shape and level,random forest,55,0.2852
+held-out vehicle and direction,shape and level,random forest,56,0.2422
+held-out vehicle and direction,shape and level,random forest,57,0.2188
+held-out vehicle and direction,shape and level,random forest,58,0.2461
+held-out vehicle and direction,shape and level,random forest,59,0.2188
+held-out vehicle and direction,shape and level,random forest,60,0.2773
+held-out vehicle and direction,shape and level,random forest,61,0.2422
+held-out vehicle and direction,shape and level,random forest,62,0.3125
+held-out vehicle and direction,shape and level,random forest,63,0.2500
+held-out vehicle and direction,shape and level,random forest,64,0.2656
+held-out vehicle and direction,shape and level,random forest,65,0.3125
+held-out vehicle and direction,shape and level,random forest,66,0.2969
+held-out vehicle and direction,shape and level,random forest,67,0.2227
+held-out vehicle and direction,shape and level,random forest,68,0.1602
+held-out vehicle and direction,shape and level,random forest,69,0.3203
+held-out vehicle and direction,shape and level,random forest,70,0.2578
+held-out vehicle and direction,shape and level,random forest,71,0.2344
+held-out vehicle and direction,shape and level,random forest,72,0.1758
+held-out vehicle and direction,shape and level,random forest,73,0.2461
+held-out vehicle and direction,shape and level,random forest,74,0.2188
+held-out vehicle and direction,shape and level,random forest,75,0.1445
+held-out vehicle and direction,shape and level,random forest,76,0.2422
+held-out vehicle and direction,shape and level,random forest,77,0.2383
+held-out vehicle and direction,shape and level,random forest,78,0.2266
+held-out vehicle and direction,shape and level,random forest,79,0.1992
+held-out vehicle and direction,shape and level,random forest,80,0.1445
+held-out vehicle and direction,shape and level,random forest,81,0.3203
+held-out vehicle and direction,shape and level,random forest,82,0.2109
+held-out vehicle and direction,shape and level,random forest,83,0.2383
+held-out vehicle and direction,shape and level,random forest,84,0.1797
+held-out vehicle and direction,shape and level,random forest,85,0.2070
+held-out vehicle and direction,shape and level,random forest,86,0.2734
+held-out vehicle and direction,shape and level,random forest,87,0.2266
+held-out vehicle and direction,shape and level,random forest,88,0.2734
+held-out vehicle and direction,shape and level,random forest,89,0.1641
+held-out vehicle and direction,shape and level,random forest,90,0.1406
+held-out vehicle and direction,shape and level,random forest,91,0.1562
+held-out vehicle and direction,shape and level,random forest,92,0.2422
+held-out vehicle and direction,shape and level,random forest,93,0.2695
+held-out vehicle and direction,shape and level,random forest,94,0.1875
+held-out vehicle and direction,shape and level,random forest,95,0.2500
+held-out vehicle and direction,shape and level,random forest,96,0.2930
+held-out vehicle and direction,shape and level,random forest,97,0.2734
+held-out vehicle and direction,shape and level,random forest,98,0.2812
+held-out vehicle and direction,shape and level,random forest,99,0.3203
+held-out vehicle and direction,shape and level,random forest,100,0.2500
+held-out vehicle and direction,shape and level,random forest,101,0.2734
+held-out vehicle and direction,shape and level,random forest,102,0.3281
+held-out vehicle and direction,shape and level,random forest,103,0.1953
+held-out vehicle and direction,shape and level,random forest,104,0.1758
+held-out vehicle and direction,shape and level,random forest,105,0.2891
+held-out vehicle and direction,shape and level,random forest,106,0.2539
+held-out vehicle and direction,shape and level,random forest,107,0.2812
+held-out vehicle and direction,shape and level,random forest,108,0.3555
+held-out vehicle and direction,shape and level,random forest,109,0.3086
+held-out vehicle and direction,shape and level,random forest,110,0.3242
+held-out vehicle and direction,shape and level,random forest,111,0.2188
+held-out vehicle and direction,shape and level,random forest,112,0.2695
+held-out vehicle and direction,shape and level,random forest,113,0.3281
+held-out vehicle and direction,shape and level,random forest,114,0.2188
+held-out vehicle and direction,shape and level,random forest,115,0.1992
+held-out vehicle and direction,shape and level,random forest,116,0.4180
+held-out vehicle and direction,shape and level,random forest,117,0.2031
+held-out vehicle and direction,shape and level,random forest,118,0.2500
+held-out vehicle and direction,shape and level,random forest,119,0.2930
+held-out vehicle and direction,shape and level,random forest,120,0.1953
+held-out vehicle and direction,shape and level,random forest,121,0.1914
+held-out vehicle and direction,shape and level,random forest,122,0.1836
+held-out vehicle and direction,shape and level,random forest,123,0.2500
+held-out vehicle and direction,shape and level,random forest,124,0.2539
+held-out vehicle and direction,shape and level,random forest,125,0.1484
+held-out vehicle and direction,shape and level,random forest,126,0.2539
+held-out vehicle and direction,shape and level,random forest,127,0.3398
+held-out vehicle and direction,shape and level,random forest,128,0.2344
+held-out vehicle and direction,shape and level,random forest,129,0.2773
+held-out vehicle and direction,shape and level,random forest,130,0.3906
+held-out vehicle and direction,shape and level,random forest,131,0.2266
+held-out vehicle and direction,shape and level,random forest,132,0.2852
+held-out vehicle and direction,shape and level,random forest,133,0.1797
+held-out vehicle and direction,shape and level,random forest,134,0.2070
+held-out vehicle and direction,shape and level,random forest,135,0.2812
+held-out vehicle and direction,shape and level,random forest,136,0.2852
+held-out vehicle and direction,shape and level,random forest,137,0.1641
+held-out vehicle and direction,shape and level,random forest,138,0.1797
+held-out vehicle and direction,shape and level,random forest,139,0.2539
+held-out vehicle and direction,shape and level,random forest,140,0.1641
+held-out vehicle and direction,shape and level,random forest,141,0.2773
+held-out vehicle and direction,shape and level,random forest,142,0.2188
+held-out vehicle and direction,shape and level,random forest,143,0.3594
+held-out vehicle and direction,shape and level,random forest,144,0.1875
+held-out vehicle and direction,shape and level,random forest,145,0.1797
+held-out vehicle and direction,shape and level,random forest,146,0.2852
+held-out vehicle and direction,shape and level,random forest,147,0.0898
+held-out vehicle and direction,shape and level,random forest,148,0.2773
+held-out vehicle and direction,shape and level,random forest,149,0.1602
+held-out vehicle and direction,shape and level,random forest,150,0.3008
+held-out vehicle and direction,shape and level,random forest,151,0.2227
+held-out vehicle and direction,shape and level,random forest,152,0.2969
+held-out vehicle and direction,shape and level,random forest,153,0.2266
+held-out vehicle and direction,shape and level,random forest,154,0.2930
+held-out vehicle and direction,shape and level,random forest,155,0.1055
+held-out vehicle and direction,shape and level,random forest,156,0.1562
+held-out vehicle and direction,shape and level,random forest,157,0.2070
+held-out vehicle and direction,shape and level,random forest,158,0.1992
+held-out vehicle and direction,shape and level,random forest,159,0.2578
+held-out vehicle and direction,shape and level,random forest,160,0.2305
+held-out vehicle and direction,shape and level,random forest,161,0.2188
+held-out vehicle and direction,shape and level,random forest,162,0.1875
+held-out vehicle and direction,shape and level,random forest,163,0.1641
+held-out vehicle and direction,shape and level,random forest,164,0.4258
+held-out vehicle and direction,shape and level,random forest,165,0.2461
+held-out vehicle and direction,shape and level,random forest,166,0.3203
+held-out vehicle and direction,shape and level,random forest,167,0.3203
+held-out vehicle and direction,shape and level,random forest,168,0.2852
+held-out vehicle and direction,shape and level,random forest,169,0.2852
+held-out vehicle and direction,shape and level,random forest,170,0.1523
+held-out vehicle and direction,shape and level,random forest,171,0.1836
+held-out vehicle and direction,shape and level,random forest,172,0.2578
+held-out vehicle and direction,shape and level,random forest,173,0.1367
+held-out vehicle and direction,shape and level,random forest,174,0.2188
+held-out vehicle and direction,shape and level,random forest,175,0.2773
+held-out vehicle and direction,shape and level,random forest,176,0.2852
+held-out vehicle and direction,shape and level,random forest,177,0.2344
+held-out vehicle and direction,shape and level,random forest,178,0.1992
+held-out vehicle and direction,shape and level,random forest,179,0.3164
+held-out vehicle and direction,shape and level,random forest,180,0.2500
+held-out vehicle and direction,shape and level,random forest,181,0.1211
+held-out vehicle and direction,shape and level,random forest,182,0.3398
+held-out vehicle and direction,shape and level,random forest,183,0.2617
+held-out vehicle and direction,shape and level,random forest,184,0.1211
+held-out vehicle and direction,shape and level,random forest,185,0.2891
+held-out vehicle and direction,shape and level,random forest,186,0.2500
+held-out vehicle and direction,shape and level,random forest,187,0.2539
+held-out vehicle and direction,shape and level,random forest,188,0.2305
+held-out vehicle and direction,shape and level,random forest,189,0.1367
+held-out vehicle and direction,shape and level,random forest,190,0.1562
+held-out vehicle and direction,shape and level,random forest,191,0.2930
+held-out vehicle and direction,shape and level,random forest,192,0.2070
+held-out vehicle and direction,shape and level,random forest,193,0.2188
+held-out vehicle and direction,shape and level,random forest,194,0.3242
+held-out vehicle and direction,shape and level,random forest,195,0.1367
+held-out vehicle and direction,shape and level,random forest,196,0.3555
+held-out vehicle and direction,shape and level,random forest,197,0.2305
+held-out vehicle and direction,shape and level,random forest,198,0.1836
+held-out vehicle and direction,shape and level,random forest,199,0.1016

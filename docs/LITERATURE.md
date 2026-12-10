@@ -74,7 +74,7 @@ A look-up of current work on inverse synthetic aperture radar (ISAR) imaging, wi
 | Autofocus and motion compensation | None: the data arrive motion-compensated from known trajectories | Defocus the data with synthetic phase errors and test entropy-minimization and phase-gradient autofocus, as the data set's authors do for MIMO-ISAR |
 | Using several images or channels | Three-image and four-look non-coherent averages | Register and combine neighbouring images coherently; a network that takes a short image sequence |
 | Honest evaluation | Whole approach directions held out; the leak of a random split measured | The other three vehicle classes of the data set; measured data |
-| Recognition from sequences | Per-drive majority vote over single-image answers | A recurrent or temporal-convolution model over the measurements of a drive |
+| Recognition from sequences | The time course of four measurements through a drive, given to a logistic regression and a random forest, with shuffled-label tests ([RESULTS.md](RESULTS.md), section 6); per-drive majority vote over single-image answers | A recurrent or temporal-convolution model over the measurements of a drive; noise removal before measuring |
 
 ## Abbreviations in the quoted titles
 

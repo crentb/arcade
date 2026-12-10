@@ -1,0 +1,15 @@
+vehicle,condition,scenes,share_found_in_both,range_extent_median_error,range_extent_90th_percentile_error,range_extent_share_far_off,doppler_extent_median_error,doppler_extent_90th_percentile_error,doppler_extent_share_far_off
+fullsize_car,clutter_10mps,749,1.0000,0.0000,0.9900,0.1615,0.0000,0.1307,0.0494
+fullsize_car,clutter_5mps,749,1.0000,0.0000,0.9144,0.1295,0.0000,0.0236,0.0187
+fullsize_car,clutter_7.5mps,749,1.0000,0.0000,0.9691,0.1522,0.0000,0.0447,0.0334
+fullsize_car,noise_+0dB,749,0.9760,0.0526,1.7452,0.2777,0.1278,1.2657,0.2845
+fullsize_car,noise_+10dB,749,1.0000,0.0000,0.9101,0.1121,0.0000,0.0978,0.0387
+fullsize_car,noise_+5dB,749,1.0000,0.0000,0.9161,0.1175,0.0112,0.2194,0.0454
+fullsize_car,noise_-5dB,749,0.7677,1.0986,2.2285,0.6261,0.6140,1.6666,0.5409
+truck,clutter_10mps,749,1.0000,0.0000,0.0213,0.0067,0.0000,0.0094,0.0174
+truck,clutter_5mps,749,1.0000,0.0000,0.0104,0.0000,0.0000,0.0000,0.0027
+truck,clutter_7.5mps,749,1.0000,0.0000,0.0201,0.0040,0.0000,0.0019,0.0093
+truck,noise_+0dB,749,1.0000,0.0118,0.0542,0.0134,0.0237,0.3025,0.0694
+truck,noise_+10dB,749,1.0000,0.0000,0.0149,0.0134,0.0000,0.0124,0.0027
+truck,noise_+5dB,749,1.0000,0.0000,0.0187,0.0134,0.0000,0.0234,0.0027
+truck,noise_-5dB,749,1.0000,0.0364,0.2266,0.0227,0.0537,0.5540,0.1041

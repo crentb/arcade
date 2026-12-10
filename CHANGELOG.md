@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- `arcade_isar.features`: `describe_target`, `target_excess` and `cut_factor`, a measurement on locally averaged power that keeps a weak vehicle measurable and gives it the same size at every noise level.
+- `arcade_isar.drives`: the time course of a drive's measurements, two descriptors of it, the shuffling of maneuver labels among drives and the resampling of whole drives.
+- `arcade_isar.splits.leave_one_pair_out`: rounds of testing that hold out a vehicle and a direction together.
+- `scripts/14_build_drive_table.py`, `15_recognize_maneuver_from_drives.py` and `16_figure_maneuver_from_drives.py`, a `drives` part in `scripts/run_all.sh`, their result tables in `results/` and the figure `docs/figures/maneuver_from_drives.png`: the maneuver is recognized from how the image changes during a drive, where single images stay at chance.
+- Twelve tests of the new measurement and of the time courses.
+
+### Changed
+
+- `scripts/07_recognize.py --skip-network` no longer needs the compact pictures, so it also runs on the drive table and gives the single-image scores on the same measurements.
+
 ## [0.1.0] - 2026-12-09
 
 ### Added

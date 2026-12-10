@@ -7,7 +7,7 @@
 #   Produce every table and figure behind the README from the two zip files of the
 #   data set: the data facts, the image cache, the classical methods, the three trained
 #   networks and their scores, the image table, vehicle and maneuver recognition, the
-#   self-organizing map, and the figures.
+#   self-organizing map, the recognition of maneuvers from whole drives, and the figures.
 #
 # Why this exists
 #   One command reproduces the published numbers. A step is skipped when its final output
@@ -19,8 +19,8 @@
 #   before resuming.
 #
 # Inputs
-#   $1           which part to run: denoising, recognition, or all (default: all).
-#                The two parts share nothing but the zip files, so on a computer with
+#   $1           which part to run: denoising, recognition, drives, or all (default: all).
+#                The parts share nothing but the zip files, so on a computer with
 #                cores to spare they can run at the same time, one per terminal. Each
 #                network training uses four threads, and so does the recognition
 #                network: on a four-core computer, one part after the other is faster.
@@ -32,6 +32,7 @@
 #   cache/    test, validation and training scenes cut from the zip files (about 4 GB)
 #   models/   the three trained networks, one folder each
 #   table/    measurements and a small picture of every image (about 1 GB)
+#   drive_table/  measurements of every image for following a vehicle through its drive
 #   results/  the result tables (comma-separated files) and the records of each step
 #   figures/  the figures
 #   logs/     one log per step; <part>.done when a part ends, <part>.failed if it stops
@@ -134,12 +135,32 @@ recognition() {
     "$PYTHON" "$HERE/13_figure_overview.py" --table "$WORK/table" --out "$WORK/figures/overview.png"
 }
 
-# --- 5. Run the part asked for ---------------------------------------------------------
+# --- 5. Part three: the maneuver from whole drives ---------------------------------------
+# Step 07 runs a second time here, on the drive table and without its network: it gives
+# the single-image scores on the very measurements the whole-drive test uses, so the two
+# differ only in what a model is given (one image, or one drive).
+drives() {
+  step 14_build_drive_table "$WORK/drive_table/record.json" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/14_build_drive_table.py" --out "$WORK/drive_table"
+  step 15_recognize_maneuver_from_drives "$WORK/results/maneuver_from_drives/record.json" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/15_recognize_maneuver_from_drives.py" \
+    --table "$WORK/drive_table" --out "$WORK/results/maneuver_from_drives"
+  step 07_single_images_on_drive_table "$WORK/results/maneuver_single_images/record.json" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/07_recognize.py" --table "$WORK/drive_table" \
+    --task maneuver --skip-network --out "$WORK/results/maneuver_single_images"
+  step 16_figure_maneuver_from_drives "$WORK/figures/maneuver_from_drives.png" \
+    "$PYTHON" "$HERE/16_figure_maneuver_from_drives.py" \
+    --drives "$WORK/results/maneuver_from_drives" \
+    --single "$WORK/results/maneuver_single_images" --out "$WORK/figures/maneuver_from_drives.png"
+}
+
+# --- 6. Run the part asked for ---------------------------------------------------------
 case "$PART" in
   denoising) denoising ;;
   recognition) recognition ;;
-  all) recognition; denoising ;;
-  *) echo "unknown part '$PART': use denoising, recognition or all" >&2; exit 2 ;;
+  drives) drives ;;
+  all) recognition; drives; denoising ;;
+  *) echo "unknown part '$PART': use denoising, recognition, drives or all" >&2; exit 2 ;;
 esac
 date '+%F %T' > "$WORK/logs/$PART.done"
 echo "$(date '+%F %T')  finished $PART"

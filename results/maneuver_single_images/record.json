@@ -1,0 +1,49 @@
+{
+ "task": "maneuver",
+ "classes": [
+  "left_turn",
+  "right_turn",
+  "straight",
+  "u_turn"
+ ],
+ "n_images": 11984,
+ "classical_settings": {
+  "logistic regression": {
+   "C": 1.0,
+   "max_iter": 2000
+  },
+  "support vector machine": {
+   "C": 3.0,
+   "kernel": "rbf",
+   "gamma": "scale"
+  },
+  "random forest": {
+   "n_estimators": 300
+  }
+ },
+ "network_settings": {
+  "epochs": 6,
+  "batch": 64,
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "dropout": 0.2,
+  "width": 16
+ },
+ "seed": 0,
+ "drives_shared_between_train_and_test": {
+  "held-out direction": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "random images": [
+   32
+  ],
+  "held-out vehicle": [
+   0,
+   0
+  ]
+ },
+ "seconds": 43
+}

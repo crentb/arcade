@@ -23,7 +23,8 @@ A complex image (range bins x Doppler bins) and its mean noise power.
 Outputs
 -------
 `describe` gives a dict of named numbers (FEATURE_NAMES lists them in order);
-`pooled_db` gives an array (133, 300) of block-averaged power in decibels.
+`describe_target` gives the same numbers measured on smoothed power, for following a
+weak vehicle; `pooled_db` gives an array (133, 300) of block-averaged power in decibels.
 
 Side effects / non-obvious behaviour
 ------------------------------------
@@ -35,6 +36,10 @@ Side effects / non-obvious behaviour
   `reference_power`: every image is then described by the same part of its target.
 * A weak target can vanish under the cut; then the extents are zero and the other
   measurements fall back to neutral values.
+* A cut of 8 x the noise is needed pixel by pixel, because single noise pixels stray far
+  above their mean. `describe_target` first averages the power over 7 x 15 pixels, which
+  lets the cut drop to about 1.5 x the noise, and then drops small isolated groups of
+  pixels. It trades fine detail (the averaging blurs by a few bins) for reach.
 * Positions are in bins (range rows counted from the far edge, Doppler columns from
   zero Doppler); multiply by 7.5 cm or 10 Hz for physical units.
 """
@@ -42,6 +47,8 @@ Side effects / non-obvious behaviour
 from __future__ import annotations
 
 import numpy as np
+from scipy import ndimage
+from scipy.special import gammainccinv
 
 from arcade_isar.imaging import block_mean_power
 
@@ -49,6 +56,11 @@ EXCESS_FACTOR = 8.0  # target = power above 8 x the mean noise power
 N_RANGE_PROFILE = 12  # coarse bins of the range profile
 N_DOPPLER_PROFILE = 16  # coarse bins of the Doppler profile
 TINY = 1e-30
+
+# Settings of `target_excess`, the recipe that keeps a weak vehicle measurable.
+SMOOTHING_WINDOW = (7, 15)  # pixels averaged before the cut: 7 range bins x 15 Doppler bins = 105
+FALSE_ALARM = 1e-5  # chance that a smoothed pixel holding only noise passes the cut
+MIN_GROUP_PX = 105  # smallest connected group of pixels kept: one smoothing window's worth
 
 FEATURE_NAMES = (
     [
@@ -109,6 +121,102 @@ def describe(
     cut = EXCESS_FACTOR * noise if cut_power is None else cut_power
     reference = noise if reference_power is None else reference_power
     excess = np.maximum(power - cut, 0.0)  # what rises above the cut: the target
+    return _measure(excess, float(power.max()), reference)
+
+
+def cut_factor(looks: int, false_alarm: float = FALSE_ALARM) -> float:
+    """Multiple of the mean noise power that the mean of `looks` noise pixels exceeds with chance `false_alarm`.
+
+    The power of one noise pixel follows an exponential distribution, so a single pixel
+    is often far above the mean: one in 100,000 exceeds 11.5 times the mean. The mean
+    of several pixels strays much less, so a cut can sit much closer to the noise:
+        pixels averaged      1      15      45     105
+        factor           11.51    2.50    1.77    1.47      (chance of 1 in 100,000)
+    The mean of n exponential values follows a gamma distribution with shape n, and
+    `gammainccinv` inverts the upper tail of that distribution.
+    """
+    return float(gammainccinv(looks, false_alarm) / looks)
+
+
+def target_excess(
+    image: np.ndarray,
+    noise: float,
+    floor_power: float | None = None,
+    window: tuple[int, int] = SMOOTHING_WINDOW,
+    false_alarm: float = FALSE_ALARM,
+    min_group: int = MIN_GROUP_PX,
+) -> np.ndarray:
+    """Smoothed power above a cut set just over the noise, with the specks of noise removed.
+
+    Three steps:
+      1. Average the power over `window` (range bins x Doppler bins) and subtract the
+         noise power: what is left estimates the vehicle's own power. Averaging steadies
+         the noise, so the cut can drop from 8 x the noise power (`describe`) to about
+         1.5 x: weak parts of a vehicle that no single pixel shows now count.
+      2. Keep the pixels where that estimate exceeds the cut. With F = `cut_factor`
+         (1.47 for the default window), the cut is the larger of two numbers:
+           (F - 1) x noise     what smoothed noise alone exceeds with chance `false_alarm`;
+           F x floor_power     a fixed depth, used only when `floor_power` is given.
+         The second number makes every file be measured to the same depth into the
+         vehicle at most. Without it a file with little noise would be measured deeper
+         than a file with none, and the same vehicle would come out larger.
+      3. Join the kept pixels into connected groups (pixels that touch by a side or a
+         corner) and drop every group smaller than `min_group` pixels. The noise that
+         still passes the cut comes as small, isolated specks; a vehicle comes as
+         large groups.
+
+    Worked example of step 2 with F = 1.47 and floor_power = 1:
+        noise 0 (a file without noise):  cut = larger of 0.00 and 1.47 = 1.47
+        noise 1:                         cut = larger of 0.47 and 1.47 = 1.47
+        noise 10:                        cut = larger of 4.70 and 1.47 = 4.70
+    Worked example of step 3 on a small mask (1 = above the cut) with min_group = 3:
+        1 1 0 0 0        group A: the three touching pixels on the left  -> kept
+        0 1 0 0 1        group B: the single pixel on the right          -> dropped
+        0 0 0 0 0
+    Returns an array shaped like the image: the vehicle's estimated power minus the cut
+    where a pixel is kept, and 0 everywhere else.
+    """
+    smooth = ndimage.uniform_filter(np.abs(image) ** 2, size=window, mode="nearest")
+    signal = smooth - noise  # the vehicle's own power, as far as the noise allows it to be known
+    factor = cut_factor(window[0] * window[1], false_alarm)
+    cut = (factor - 1.0) * noise
+    if floor_power is not None:
+        cut = max(cut, factor * floor_power)
+    above = signal > cut
+    # `label` numbers the connected groups 1, 2, 3, ... (0 marks the pixels below the cut);
+    # the 3 x 3 block of ones says that touching by a corner also connects two pixels.
+    groups, _ = ndimage.label(above, structure=np.ones((3, 3)))
+    sizes = np.bincount(groups.ravel())  # sizes[k] = number of pixels of group k
+    large = sizes >= min_group
+    large[0] = False  # group 0 is the background, never part of the target
+    return np.where(large[groups], signal - cut, 0.0)
+
+
+def describe_target(
+    image: np.ndarray,
+    noise: float,
+    floor_power: float | None = None,
+    reference_power: float | None = None,
+    **settings,
+) -> dict[str, float]:
+    """The measurements of `describe`, taken on `target_excess` instead of on single pixels.
+
+    Use this to follow one vehicle through noise levels or through time: it keeps a weak
+    vehicle measurable where `describe` with a high fixed cut leaves a handful of pixels.
+    `settings` are passed to `target_excess` (window, false_alarm, min_group).
+    """
+    excess = target_excess(image, noise, floor_power, **settings)
+    reference = noise if reference_power is None else reference_power
+    return _measure(excess, float(np.max(np.abs(image) ** 2)), reference)
+
+
+def _measure(excess: np.ndarray, peak_power: float, reference: float) -> dict[str, float]:
+    """The named measurements of a map of excess power (`describe` and `describe_target` share it).
+
+    excess       power above the cut in every pixel, 0 where there is no target
+    peak_power   power of the strongest pixel of the image, before any cut
+    reference    power that energy_db and peak_db are relative to
+    """
     total = excess.sum()
     n_range, n_doppler = excess.shape
     rows = np.arange(n_range)
@@ -140,7 +248,7 @@ def describe(
     near_zero = slice(n_doppler // 2 - 10, n_doppler // 2 + 11)  # within 100 Hz of zero Doppler
     measured = {
         "energy_db": 10.0 * np.log10(max(total, TINY) / reference),
-        "peak_db": 10.0 * np.log10(max(power.max(), TINY) / reference),
+        "peak_db": 10.0 * np.log10(max(peak_power, TINY) / reference),
         "area_px": float((excess > 0).sum()),
         "range_extent": _extent(range_profile),
         "doppler_extent": _extent(doppler_profile),

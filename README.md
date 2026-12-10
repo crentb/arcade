@@ -6,7 +6,7 @@ Automotive Radar Classification And DEnoising: raising the signal-to-noise ratio
 [![Python](https://img.shields.io/badge/python-3.10--3.14-blue)](https://github.com/crentb/arcade/blob/main/pyproject.toml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/crentb/arcade/blob/main/LICENSE)
 
-ARCADE works on the complex range-Doppler images of a public, simulated 77 GHz automotive radar data set (Pandey and Ram, IEEE DataPort). It is organized around two questions. How far can the signal-to-noise ratio (SNR) of a single radar image be raised, and how close do methods that never see a clean image come to one trained on clean images? And what can a single image say about the vehicle and its maneuver, once the test is built so that no drive appears in both training and testing? Every number in this repository is produced by the scripts in [scripts/](https://github.com/crentb/arcade/tree/main/scripts), which read the published archives directly, and every figure is drawn by those scripts.
+ARCADE works on the complex range-Doppler images of a public, simulated 77 GHz automotive radar data set (Pandey and Ram, IEEE DataPort). It is organized around two questions. How far can the signal-to-noise ratio (SNR) of a single radar image be raised, and how close do methods that never see a clean image come to one trained on clean images? And what can a single image say about the vehicle and its maneuver, and what does following the whole drive add, once the test is built so that no drive appears in both training and testing? Every number in this repository is produced by the scripts in [scripts/](https://github.com/crentb/arcade/tree/main/scripts), which read the published archives directly, and every figure is drawn by those scripts.
 
 ## Methods
 
@@ -15,6 +15,7 @@ ARCADE works on the complex range-Doppler images of a public, simulated 77 GHz a
 | Raise the SNR, classical | Matched pulse weighting, soft and hard thresholding, a local Wiener gain, singular-value truncation, wavelet shrinkage, averaging of looks and of neighbouring images in time | no | `arcade_isar.enhance` |
 | Raise the SNR, learned | A U-Net of 164,161 weights that predicts a gain between 0 and 1 for every pixel, trained three ways: on clean targets, on noisy targets (Noise2Noise), and on single recordings whose pulses are split into two interleaved halves with independent noise | only for clean targets | `arcade_isar.learning.denoiser`, `scripts/04_train_denoiser.py` |
 | Recognize vehicle and maneuver | Logistic regression, a support vector machine and a random forest on 42 measurements that do not depend on the noise level; a compact convolutional network on pooled pictures; whole approach directions held out for testing | labels | `arcade_isar.features`, `arcade_isar.splits`, `arcade_isar.learning.classifier` |
+| Recognize the maneuver from a whole drive | The time course of four measurements in eight slices of 0.6 s, taken on locally averaged power so that the weak car stays measurable; logistic regression and a random forest; a direction, a vehicle, or both held out; every score compared with the same test on shuffled labels | labels | `arcade_isar.drives`, `scripts/15_recognize_maneuver_from_drives.py` |
 | Organize without labels | A self-organizing map of 14 x 20 nodes over the same 42 measurements | none | `arcade_isar.self_organizing_map` |
 | Remove motion blur | Minimum-entropy and phase-gradient autofocus (tested; not yet used for a result) | none | `arcade_isar.autofocus` |
 | Test with known truth | A point-scatterer simulator | none | `arcade_isar.simulate` |
@@ -30,9 +31,10 @@ The settings of every method are in [docs/METHODS.md](https://github.com/crentb/
 - **Raising the SNR.** A gain network of 164,161 weights beats every classical method by 2.2 to 3.9 dB and comes within 1 dB of the ideal Wiener gain, which needs the clean image. Trained without any clean image, on noisy targets or on the two halves of single recordings, it gives up only 0.03 to 0.16 dB.
 - **Vehicle.** With whole approach directions held out for testing, the best models tell the truck from the full-size car on 99.6 % of single images, and on at least 99 % at every noise and clutter level.
 - **Maneuver.** A single image does not tell the maneuver: with held-out directions every model scores 0.22 to 0.25, no better than always answering the most common maneuver (0.255). A random split of images, which puts the same drives into training and testing, inflates this to 0.92.
+- **Maneuver from a whole drive.** Given how the image changes during the 4.8 s of a drive, a random forest names the maneuver correctly 61 % of the time for drives from a direction it never saw (0.475 to 0.748 when whole drives are resampled), 68 % for a vehicle it never saw and 56 % when both are new. Single images measured the same way stay at 0.22 to 0.27, and none of 200 shuffles of the labels reached any of these scores. Turning widens the image in Doppler, and each maneuver does so at its own time and for its own length of time ([figure](https://github.com/crentb/arcade/blob/main/docs/figures/maneuver_from_drives.png)). The limits: 32 drives, left turns often taken for U-turns, and the car lost at the noisiest level.
 - **Without labels.** A self-organizing map of the 42 measurements separates the two vehicles (purity 0.98).
 
-The final run (9 December 2026) took about two hours on one desktop computer with four processor cores and no graphics processor. Every number is traced to its table in [docs/RESULTS.md](https://github.com/crentb/arcade/blob/main/docs/RESULTS.md), and every figure is described in [docs/figures/](https://github.com/crentb/arcade/tree/main/docs/figures).
+The final run (9 December 2026) took about two hours on one desktop computer with four processor cores and no graphics processor; the whole-drive part was added on 10 December 2026 and takes about 20 minutes on the same computer. Every number is traced to its table in [docs/RESULTS.md](https://github.com/crentb/arcade/blob/main/docs/RESULTS.md), and every figure is described in [docs/figures/](https://github.com/crentb/arcade/tree/main/docs/figures).
 
 ## Installation
 
@@ -89,10 +91,11 @@ The radar data are not part of this repository. They are the "Dataset of simulat
 ```bash
 export ARCADE_DATA=/path/to/archives
 WORK=work bash scripts/run_all.sh recognition   # data facts, image table, recognition, map, figures
+WORK=work bash scripts/run_all.sh drives        # drive table, maneuvers from whole drives, figure
 WORK=work bash scripts/run_all.sh denoising     # cache, classical methods, three networks, scores, figures
 ```
 
-The two parts are independent: they can run side by side, or one after the other with `all`. A step whose final output already exists is skipped, so a stopped run resumes where it stopped, and no result is ever overwritten. Every setting is listed in [docs/METHODS.md](https://github.com/crentb/arcade/blob/main/docs/METHODS.md).
+The three parts are independent: they can run side by side, or one after the other with `all`. A step whose final output already exists is skipped, so a stopped run resumes where it stopped, and no result is ever overwritten. Every setting is listed in [docs/METHODS.md](https://github.com/crentb/arcade/blob/main/docs/METHODS.md).
 
 ## Lessons
 
@@ -115,6 +118,7 @@ arcade_isar/
   autofocus.py             phase errors across the pulses and two ways to remove them
   simulate.py              point-scatterer simulator with known ground truth
   features.py              measurements and compact pictures for recognition
+  drives.py                the time course of a drive's measurements, for maneuver recognition
   splits.py                training and test splits that keep whole drives together
   self_organizing_map.py   a self-organizing map in NumPy
   cache.py                 a compact copy on disk of selected images
@@ -122,7 +126,7 @@ arcade_isar/
   lessons.py               the checker behind the exercises
   command_line.py          the arcade-isar command
   learning/                the neural networks: gain denoiser and classifier      [ml]
-scripts/                   00 to 13: every analysis and figure; run_all.sh runs them in order
+scripts/                   00 to 16: every analysis and figure; run_all.sh runs them in order
 results/                   the result tables of the final run and its software versions
 docs/                      methods, data, results, literature survey, figures, lessons
 tests/                     fast test suite on simulated scenes; no radar data needed
@@ -131,7 +135,7 @@ tests/                     fast test suite on simulated scenes; no radar data ne
 ## Testing and continuous integration
 
 ```bash
-pytest       # 73 tests, about 20 seconds on a laptop, no radar data needed
+pytest       # 85 tests, about 20 seconds on a laptop, no radar data needed
 ```
 
 One of the tests keeps the code readable: every abbreviation used in a comment, a docstring or a document has to be spelled out in the same file.

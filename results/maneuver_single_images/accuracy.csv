@@ -1,0 +1,82 @@
+protocol,model,condition,accuracy,n_test
+held-out direction,logistic regression,clutter_10mps,0.20627503337783712,1498
+held-out direction,logistic regression,clutter_2.5mps,0.21829105473965288,1498
+held-out direction,logistic regression,clutter_5mps,0.2102803738317757,1498
+held-out direction,logistic regression,clutter_7.5mps,0.2102803738317757,1498
+held-out direction,logistic regression,noise_+0dB,0.22830440587449932,1498
+held-out direction,logistic regression,noise_+10dB,0.21762349799732977,1498
+held-out direction,logistic regression,noise_+5dB,0.21695594125500667,1498
+held-out direction,logistic regression,noise_-5dB,0.22496662216288385,1498
+held-out direction,random forest,clutter_10mps,0.23030707610146864,1498
+held-out direction,random forest,clutter_2.5mps,0.232977303070761,1498
+held-out direction,random forest,clutter_5mps,0.2336448598130841,1498
+held-out direction,random forest,clutter_7.5mps,0.23030707610146864,1498
+held-out direction,random forest,noise_+0dB,0.24299065420560748,1498
+held-out direction,random forest,noise_+10dB,0.2356475300400534,1498
+held-out direction,random forest,noise_+5dB,0.23230974632843793,1498
+held-out direction,random forest,noise_-5dB,0.22830440587449932,1498
+held-out direction,support vector machine,clutter_10mps,0.22496662216288385,1498
+held-out direction,support vector machine,clutter_2.5mps,0.22429906542056074,1498
+held-out direction,support vector machine,clutter_5mps,0.22763684913217624,1498
+held-out direction,support vector machine,clutter_7.5mps,0.22096128170894527,1498
+held-out direction,support vector machine,noise_+0dB,0.2383177570093458,1498
+held-out direction,support vector machine,noise_+10dB,0.22429906542056074,1498
+held-out direction,support vector machine,noise_+5dB,0.22229639519359146,1498
+held-out direction,support vector machine,noise_-5dB,0.2576769025367156,1498
+held-out vehicle,logistic regression,clutter_10mps,0.2616822429906542,1498
+held-out vehicle,logistic regression,clutter_2.5mps,0.2636849132176235,1498
+held-out vehicle,logistic regression,clutter_5mps,0.2696929238985314,1498
+held-out vehicle,logistic regression,clutter_7.5mps,0.27303070761014686,1498
+held-out vehicle,logistic regression,noise_+0dB,0.2583444592790387,1498
+held-out vehicle,logistic regression,noise_+10dB,0.2583444592790387,1498
+held-out vehicle,logistic regression,noise_+5dB,0.25634178905206945,1498
+held-out vehicle,logistic regression,noise_-5dB,0.25567423230974634,1498
+held-out vehicle,random forest,clutter_10mps,0.27102803738317754,1498
+held-out vehicle,random forest,clutter_2.5mps,0.27436582109479307,1498
+held-out vehicle,random forest,clutter_5mps,0.2656875834445928,1498
+held-out vehicle,random forest,clutter_7.5mps,0.2623497997329773,1498
+held-out vehicle,random forest,noise_+0dB,0.2823765020026702,1498
+held-out vehicle,random forest,noise_+10dB,0.27303070761014686,1498
+held-out vehicle,random forest,noise_+5dB,0.27102803738317754,1498
+held-out vehicle,random forest,noise_-5dB,0.26635514018691586,1498
+held-out vehicle,support vector machine,clutter_10mps,0.22563417890520696,1498
+held-out vehicle,support vector machine,clutter_2.5mps,0.24032042723631508,1498
+held-out vehicle,support vector machine,clutter_5mps,0.2409879839786382,1498
+held-out vehicle,support vector machine,clutter_7.5mps,0.23431241655540722,1498
+held-out vehicle,support vector machine,noise_+0dB,0.24499332443257676,1498
+held-out vehicle,support vector machine,noise_+10dB,0.2369826435246996,1498
+held-out vehicle,support vector machine,noise_+5dB,0.24232309746328437,1498
+held-out vehicle,support vector machine,noise_-5dB,0.25166889185580776,1498
+random images,logistic regression,clutter_10mps,0.4501108647450111,451
+random images,logistic regression,clutter_2.5mps,0.452991452991453,468
+random images,logistic regression,clutter_5mps,0.42417582417582417,455
+random images,logistic regression,clutter_7.5mps,0.41575492341356673,457
+random images,logistic regression,noise_+0dB,0.4346846846846847,444
+random images,logistic regression,noise_+10dB,0.4485776805251641,457
+random images,logistic regression,noise_+5dB,0.4142857142857143,420
+random images,logistic regression,noise_-5dB,0.42663656884875845,443
+random images,random forest,clutter_10mps,0.9866962305986696,451
+random images,random forest,clutter_2.5mps,0.9829059829059829,468
+random images,random forest,clutter_5mps,0.9868131868131869,455
+random images,random forest,clutter_7.5mps,0.9890590809628009,457
+random images,random forest,noise_+0dB,0.8603603603603603,444
+random images,random forest,noise_+10dB,0.986870897155361,457
+random images,random forest,noise_+5dB,0.9809523809523809,420
+random images,random forest,noise_-5dB,0.744920993227991,443
+random images,support vector machine,clutter_10mps,0.7117516629711752,451
+random images,support vector machine,clutter_2.5mps,0.688034188034188,468
+random images,support vector machine,clutter_5mps,0.7318681318681318,455
+random images,support vector machine,clutter_7.5mps,0.6849015317286652,457
+random images,support vector machine,noise_+0dB,0.6711711711711712,444
+random images,support vector machine,noise_+10dB,0.7089715536105032,457
+random images,support vector machine,noise_+5dB,0.7119047619047619,420
+random images,support vector machine,noise_-5dB,0.6230248306997742,443
+held-out direction,logistic regression,all,0.21662216288384512,11984
+held-out direction,random forest,all,0.23331108144192256,11984
+held-out direction,support vector machine,all,0.23005674232309747,11984
+held-out vehicle,logistic regression,all,0.26209946595460615,11984
+held-out vehicle,random forest,all,0.2707777036048064,11984
+held-out vehicle,support vector machine,all,0.23965287049399198,11984
+random images,logistic regression,all,0.4336578581363004,3595
+random images,random forest,all,0.9404728789986092,3595
+random images,support vector machine,all,0.6915159944367176,3595

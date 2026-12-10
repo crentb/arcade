@@ -26,6 +26,7 @@ enhance               classical methods that raise the signal-to-noise ratio
 autofocus             phase errors across the pulses and two ways to remove them
 simulate              a small point-scatterer simulator with known ground truth
 features              measurements and compact pictures for recognition
+drives                the time course of a drive's measurements, for maneuver recognition
 self_organizing_map   a self-organizing map in NumPy
 splits                training and test splits that keep whole drives together
 cache                 a compact copy on disk of selected images

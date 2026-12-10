@@ -1,6 +1,6 @@
 # Results
 
-Every number on this page comes from the final run of [scripts/run_all.sh](../scripts/run_all.sh) (version 0.1.0, 9 December 2026) and can be traced to a table in [results/](../results). How each number was produced is in [METHODS.md](METHODS.md); what the data files contain is in [DATA.md](DATA.md).
+Every number on this page comes from the final run of [scripts/run_all.sh](../scripts/run_all.sh) (version 0.1.0, 9 December 2026; section 6 from its `drives` part, added and run on 10 December 2026) and can be traced to a table in [results/](../results). How each number was produced is in [METHODS.md](METHODS.md); what the data files contain is in [DATA.md](DATA.md).
 
 Unless a table says otherwise, values are means over the 160 test scenes (the west approach direction, never used for training or tuning), at each of the four noise levels. A level is named by the label in the data set's folder names. That label is a noise floor, not a signal-to-noise ratio (SNR): measured over the whole frame against the clean reference, the input's SNR is -16.0, -11.0, -6.0 and -1.0 dB for the labels -5, 0, +5 and +10 dB, with a standard deviation over scenes of 9.8 dB.
 
@@ -100,7 +100,7 @@ Maneuver accuracy (left turn, right turn, U-turn or straight) per image, and in 
 
 8. **The vehicle is recognized from a single image at every noise and clutter level.** With whole approach directions held out, the random forest and the convolutional network are right on 99.6 % of the images, and no model falls below 0.975 at any of the eight noise and clutter conditions (figure [recognition.png](figures/recognition.png), panels a and b). With two vehicles of different length the test is an easy one: range extent alone nearly separates them ([overview.png](figures/overview.png), panel b).
 9. **A random split of images inflates every accuracy.** It puts images of all 32 drives into both training and testing, against none in the other two protocols, and every vehicle model scores higher on it, by 0.4 to 2.2 points. For maneuvers the inflation is the whole result: the random forest goes from 0.246 with held-out directions to 0.915 with random images, and its vote over a drive from 0.328 to 0.977. A model can score that well on a random split by recognizing the drive rather than the maneuver ([lesson 7](lessons/07_splits_and_leakage.md)).
-10. **A single image does not tell the maneuver.** With held-out directions every model scores 0.223 to 0.246, no better than always answering the most common maneuver (0.255); with a held-out vehicle, 0.256 to 0.277. The vote over a drive reaches at most 0.33 (random forest), which is not clearly better than chance: the 256 votes come from only 32 drives, and the eight conditions of a drive share one target signal (section 1). The best model takes a straight drive for a left turn 48 % of the time and a right turn for a U-turn 38 % of the time (panel d). Averaged over drives, the Doppler spread rises in the middle of turns and U-turns but not of straight drives ([overview.png](figures/overview.png), panel c), so the sequence of images may carry what a single image lacks; no model of the sequence was tested.
+10. **A single image does not tell the maneuver.** With held-out directions every model scores 0.223 to 0.246, no better than always answering the most common maneuver (0.255); with a held-out vehicle, 0.256 to 0.277. The vote over a drive reaches at most 0.33 (random forest), which is not clearly better than chance: the 256 votes come from only 32 drives, and the eight conditions of a drive share one target signal (section 1). The best model takes a straight drive for a left turn 48 % of the time and a right turn for a U-turn 38 % of the time (panel d). Averaged over drives, the Doppler spread rises in the middle of turns and U-turns but not of straight drives ([overview.png](figures/overview.png), panel c), so the sequence of images may carry what a single image lacks; section 6 tests that.
 
 ## 5. Self-organizing map
 
@@ -120,11 +120,63 @@ The purity of a label is the share of images that sit on a node whose majority c
 12. **Its maneuver purity is not maneuver recognition.** Purity is measured on the images the map was trained on, and each drive fixes the vehicle, the maneuver and the approach direction together. The map is purer in approach direction (0.71) than in maneuver (0.61), which is what nodes that collect images of the same drives would show. The test with held-out directions (finding 10) is the one that measures the maneuver.
 13. **The measurements carry little of the impairment, as intended.** Purity is 0.58 against 0.50 for noise or clutter, and 0.21 against 0.125 for the eight conditions: every measurement is taken above one fixed power cut, so that it does not depend on the noise level ([METHODS.md](METHODS.md), section 6).
 
-## 6. What these results do not show
+## 6. The maneuver from a whole drive
+
+A maneuver takes seconds, and an image covers a tenth of one. Here a model is given a whole drive: how four measurements of the vehicle's image (range extent, Doppler extent, Doppler spread and energy) change over eight slices of 0.6 s, each course with its own mean removed so that only its shape is left (32 numbers). The 32 drives under the 8 conditions give 256 rows, and every drive is answered by models trained on none of its rows ([results/maneuver_from_drives/](../results/maneuver_from_drives); figure [maneuver_from_drives.png](figures/maneuver_from_drives.png); [METHODS.md](METHODS.md), section 7). With only 32 drives a score can be luck. Each score therefore comes with a range, the middle 95 % of the scores obtained when whole drives are resampled, and each test was repeated 200 times with the maneuver labels shuffled among the drives.
+
+Maneuver accuracy over the 256 rows, with the range in parentheses; the forest is the mean of five seeds. The single-image rows are the classical models of section 4 on the measurements of this section ([results/maneuver_single_images/](../results/maneuver_single_images)); that script has no round that holds out both. Guessing gives 0.25.
+
+| A model is given | Model | Held-out direction | Held-out vehicle | Vehicle and direction held out |
+|:--|:--|--:|--:|--:|
+| One image | Logistic regression | 0.217 | 0.262 | |
+| One image | Support vector machine | 0.230 | 0.240 | |
+| One image | Random forest | 0.233 | 0.271 | |
+| The whole drive | Logistic regression | 0.555 (0.406 to 0.699) | 0.598 (0.441 to 0.742) | 0.453 (0.301 to 0.609) |
+| The whole drive | Random forest | 0.611 (0.475 to 0.748) | 0.683 (0.562 to 0.803) | 0.564 (0.408 to 0.719) |
+
+The same whole-drive tests on shuffled labels, 200 times each (logistic regression, then random forest):
+
+| Shuffled labels | Held-out direction | Held-out vehicle | Vehicle and direction held out |
+|:--|--:|--:|--:|
+| Mean score | 0.24, 0.24 | 0.24, 0.23 | 0.24, 0.25 |
+| 95 % of the tests score below | 0.363, 0.371 | 0.375, 0.352 | 0.352, 0.364 |
+| Highest score | 0.449, 0.434 | 0.496, 0.449 | 0.445, 0.453 |
+
+14. **Following the drive tells the maneuver where one image does not.** With held-out directions the random forest is right on 0.611 of the rows (0.475 to 0.748) and the logistic regression on 0.555; for a vehicle never seen, 0.683 and 0.598; with neither the vehicle nor the direction seen, 0.564 and 0.453. No shuffled-label test reached the real score in any of the 12 tests (two models, two descriptors, three protocols), so each real score has less than 1 chance in 200 of being luck. One answer per drive, the answer given most often over its eight conditions, is right for 0.64, 0.69 and 0.56 of the drives (forest). The second descriptor, which adds each measurement's mean over the drive, scores the same within the ranges (forest: 0.618, 0.663 and 0.532).
+15. **It is the time course that does it, not the better measurement.** Given one image at a time, the same measurements say nothing about the maneuver: 0.217 to 0.233 with held-out directions and 0.240 to 0.271 with a held-out vehicle, and a vote over the images of a drive reaches at most 0.29.
+16. **What carries it is the widening of the image in Doppler while the vehicle turns** (panel a). In the cleanest files the Doppler extent of a left turn rises to 2.4 and 2.8 times its mean over the drive between 1.8 and 3.0 s and then falls back to 0.6 to 0.7 times. A U-turn rises to 2.3 and 2.0 times in the same slices and is still at 1.3 times until 3.6 s. A right turn stays between 0.9 and 1.5 times from 1.8 s to the end of the drive, and a straight drive between 0.86 and 1.23 times throughout. Given one course alone (8 numbers), the forest scores 0.630 with the Doppler spread, 0.530 with the range extent, 0.519 with the Doppler extent and 0.316 with the energy (held-out direction; `single_measurement.csv`): the Doppler spread alone scores as high as the four together.
+17. **Straight drives are recognized best; left turns and U-turns are taken for each other** (panel c). With held-out directions the forest names 83 % of the straight drives, 65 % of the right turns, 55 % of the U-turns and 41 % of the left turns. It takes 45 % of the left turns for U-turns and 25 % of the U-turns for left turns, whose images widen at the same time, and 20 % of the right turns for straight drives. Left and right turns are exchanged in 12 % and 14 % of the cases. When neither the vehicle nor the direction was seen, U-turns fall to 0.23.
+18. **The truck is recognized at every noise and clutter level; the car is lost at the noisiest** (panel d). With held-out directions the truck's accuracy is 0.625 to 0.688 at all eight conditions. The car's is 0.550 to 0.675 at seven of them and 0.313 at the -5 dB level.
+19. **About two and a half seconds of a drive are enough, and one second is not** (panel e). Given only the first 1.2 s of every drive, the forest scores 0.291 with held-out directions and 0.293 with a held-out vehicle; given 2.4 s, 0.636 and 0.699; given 3.6 s, 0.619 and 0.705; given all 4.8 s, 0.611 and 0.683. In these drives the images begin to widen about 1.8 s in.
+
+**The measurement behind it.** The table of section 4 measures every image above one fixed cut of -66 dBm. The car's strongest pixel is typically at -59 dBm, so a median of 10 to 11 of its pixels clear that cut in seven of the eight conditions, against 290 or more of the truck's ([results/table/](../results/table), column `area_px`); at -5 dB the car's median is 124, in an image where about 107 pixels of noise alone are expected to clear it. For this section every image was measured again on power averaged over 7 x 15 pixels, with the noise power subtracted and small isolated groups of pixels removed ([results/drive_table/](../results/drive_table)):
+
+| Pixels kept per image (median) | Car | Truck |
+|:--|--:|--:|
+| Clutter files, +10 dB and +5 dB | 1,478 to 1,771 | 9,888 to 11,362 |
+| 0 dB | 618 | 6,037 |
+| -5 dB | 238 | 3,475 |
+| Images in which nothing is kept, at 0 dB and at -5 dB | 2.4 % and 23.2 % | none |
+
+Every scene exists under all eight conditions, so the measurement can be checked against itself: the extents of a scene in a degraded file against those of the same scene in the cleanest file (`agreement.csv`; all 749 scenes of each vehicle). The error is the absolute natural logarithm of their ratio: 0.1 is about 10 %, and "far off" means above 0.5, a factor of 1.65.
+
+| Files compared with the cleanest | Range extent: median error | Range extent: share far off | Doppler extent: median error | Doppler extent: share far off |
+|:--|--:|--:|--:|--:|
+| Truck: clutter files, +10 dB, +5 dB | 0.000 | 0.0 to 1.3 % | 0.000 | 0.3 to 1.7 % |
+| Truck: 0 dB | 0.012 | 1.3 % | 0.024 | 6.9 % |
+| Truck: -5 dB | 0.036 | 2.3 % | 0.054 | 10.4 % |
+| Car: clutter files, +10 dB, +5 dB | 0.000 | 11.2 to 16.2 % | 0.000 to 0.011 | 1.9 to 4.9 % |
+| Car: 0 dB | 0.053 | 27.8 % | 0.128 | 28.5 % |
+| Car: -5 dB (found in both files in 76.8 % of the scenes) | 1.099 | 62.6 % | 0.614 | 54.1 % |
+
+20. **The truck is measured the same at every level; the car only down to 0 dB, and with a tail.** The truck's extents agree with the cleanest file to a median of 0.054 or better everywhere. The car's agree in the median down to the 0 dB level; at -5 dB most of its body lies below the noise, its extents are off by a median factor of 3.0 in range and 1.8 in Doppler, and its maneuvers are not recognized (finding 18). In 11 to 16 % of the car's images the range extent in the cleanest file is far from that in every other file, including the +10 and +5 dB noise files, which hold no ground clutter: the cleanest file does hold clutter near zero Doppler, and where the car is weak some of it passes the cut. A background that follows the clutter would be the next refinement of the measurement.
+
+## 7. What these results do not show
 
 - **Measured data, other radars, other vehicles.** Every image is simulated, by one radar, of two vehicles. Nothing here was tested on measured radar data or on a third vehicle.
 - **The spread between trainings.** Each network was trained once (seed 0). The gaps between the three networks (0.03 to 0.16 dB) are consistent across test scenes (finding 5) but could change with another seed, and two of the networks were still improving at their last iteration.
 - **Other test directions for the denoisers.** The denoisers were tested on one approach direction (west, 160 scenes), with the classical settings and the network weights chosen on 80 scenes of a second direction (south) and the networks trained on the other two.
 - **A reference free of clutter.** Scores are measured against the image with the weakest clutter (2.5 m/s), which holds the same target signal (section 1) but some clutter near zero Doppler. The gains far from zero Doppler, where the reference holds no clutter, are in the result tables (`gain_far_from_zero_doppler_db`).
-- **Maneuvers from sequences of images.** Only single images, and votes over them, were tested.
+- **More than 32 drives.** The whole-drive test (section 6) rests on 32 drives of two vehicles: one drive per vehicle, maneuver and direction, simulated along the data set's own paths. Its ranges are wide (0.475 to 0.748 for the main score), and what separates the maneuvers, when a turn begins and how long it lasts, is the timing of those simulated paths. The three vehicle classes of the data set that were not used would give 48 drives on which no choice made here was tried.
+- **Networks on drives, and noise removal before measuring.** Only a logistic regression and a random forest were given the drives, and the images were measured as stored. The gain networks of section 3 were not applied first, which is where the car at the noisiest level might be recovered.
 - **Autofocus.** Two autofocus methods are implemented and tested on simulated scenes, but neither was used for a result.

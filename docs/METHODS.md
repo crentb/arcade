@@ -66,29 +66,46 @@ Table of all images built by [scripts/06_build_image_table.py](../scripts/06_bui
 - **Protocols:** (1) *held-out direction*: four folds, each direction label tested by models trained on the other three; (2) *random images*: 70 % of all images for training, 30 % for testing, seed 0, kept to measure the leak; (3) for maneuvers, *held-out vehicle*: trained on one vehicle and tested on the other.
 - **Tasks:** vehicle (truck or full-size car) and maneuver (left turn, right turn, U-turn, straight). For maneuvers the per-image answers of each drive and condition are also combined by majority vote.
 
-## 7. Self-organizing map
+## 7. The maneuver from a whole drive
+
+Table for following a drive built by [scripts/14_build_drive_table.py](../scripts/14_build_drive_table.py); time courses by `arcade_isar.drives`; test by [scripts/15_recognize_maneuver_from_drives.py](../scripts/15_recognize_maneuver_from_drives.py).
+
+- **Why a second table.** The fixed cut of section 6 (-66 dBm) leaves the full-size car about 10 pixels per image (its strongest pixel is typically at -59 dBm), too few to measure a size from. Following a vehicle through a drive needs its size in every image.
+- **Measurement of each image** (`arcade_isar.features.describe_target`): the power is averaged over 7 range bins x 15 Doppler bins (105 pixels) and the image's own noise power (median rule) is subtracted. What is left is kept where it exceeds the larger of two cuts: 0.47 x the noise power, which the mean of 105 noise pixels exceeds its own mean by with a chance of 1 in 100,000 per pixel, and -88.3 dBm, 1.47 x the noise floor of the cleanest noisy files, so that no file is measured deeper into the vehicle than another. Connected groups of fewer than 105 pixels are dropped. The 42 measurements of section 6 are then taken on the kept power.
+- **How that recipe was chosen:** by one rule, set before looking: a vehicle's range and Doppler extents should be the same in a degraded file as in the cleanest file of the same scene. Windows of 3 x 5, 5 x 9 and 7 x 15 pixels, with and without the removal of small groups, were compared on 93 scenes under all eight conditions; that comparison was preliminary and is not among the repository's results. The chosen recipe is checked by step 14 itself, on every scene: `agreement.csv` lists how far each vehicle's extents in each condition are from those in the cleanest file ([RESULTS.md](RESULTS.md), section 6).
+- **Time course** (`arcade_isar.drives`): the image numbers of a drive (2 to 49) are divided into 8 slices of 6 (0.6 s each). In each slice the median is taken, over the images in which the vehicle was found, of ln(1 + range extent), ln(1 + Doppler extent), ln(1 + Doppler spread) and the energy in units of 10 dB.
+- **Descriptors:** *shape*, each of the four courses minus its mean over the drive (32 numbers; it cannot use the size of the vehicle), named the main one before the test; *shape and level*, the same plus the four means (36 numbers).
+- **Models:** logistic regression (C = 1, standardized inputs) and a random forest (300 trees; seeds 0 to 4, scores averaged). These are the settings of section 6; none was tuned.
+- **Protocols:** every drive is tested by models trained on none of its rows. *Held-out direction* (4 rounds), *held-out vehicle* (2 rounds), and *held-out vehicle and direction* (8 rounds, in which the test drives share neither their vehicle nor their direction with a training drive). Models train and test on all eight conditions of their drives.
+- **Statistics, with the drive as the unit:** (1) *shuffled labels*: each test is repeated 200 times with the maneuver labels dealt at random among the drives, within each vehicle and direction so that every round stays balanced, with the same settings; (2) *range*: the middle 95 % of the accuracy over 2,000 resamples of the 32 drives with replacement; (3) *one answer per drive*: the answer given most often over its eight conditions.
+- **Single images on the same measurements:** step 07 with its three classical models, run on this table.
+- **Shorter observation:** the tests repeated with only the first 2, 4 or 6 slices (1.2, 2.4 or 3.6 s) of every drive.
+
+## 8. Self-organizing map
 
 `arcade_isar.self_organizing_map`; [scripts/08_self_organizing_map.py](../scripts/08_self_organizing_map.py). Batch training on a 14 x 20 rectangular grid, 40 epochs, Gaussian neighbourhood shrinking geometrically from a third of the map to 0.6 node, weights initialized on the plane of the first two principal components, inputs standardized. All 11,984 images, the 42 measurements above, no labels.
 
-## 8. Computing
+## 9. Computing
 
 One desktop computer with a 4-core Intel i5-6500 and 31 GB of memory and no graphics processor; Python 3.12 with the package versions in [results/environment_pip_freeze.txt](../results/environment_pip_freeze.txt) (NumPy 2.5.5, SciPy 1.18.1, PyTorch 2.15.0 built for processors only, scikit-learn 1.9.1). All jobs ran at the lowest processor and disk priority.
 
-## 9. Reproducing
+## 10. Reproducing
 
 With the two archives in a folder named by `ARCADE_DATA`, one command runs every step in order, at the lowest priority, with one log per step:
 
 ```bash
 export ARCADE_DATA=/path/to/archives
 WORK=work bash scripts/run_all.sh recognition   # data facts, image table, recognition, map, figures
+WORK=work bash scripts/run_all.sh drives        # drive table, maneuvers from whole drives, figure
 WORK=work bash scripts/run_all.sh denoising     # cache, classical methods, three networks, scores, figures
 ```
 
-The two parts are independent and can run side by side (`all` runs both, one after the other). A step whose final output already exists is skipped, so an interrupted run resumes where it stopped; `work/logs/<part>.done` or `work/logs/<part>.failed` records how a part ended. The steps:
+The three parts are independent and can run side by side (`all` runs them one after the other). A step whose final output already exists is skipped, so an interrupted run resumes where it stopped; `work/logs/<part>.done` or `work/logs/<part>.failed` records how a part ended. The steps:
 
 | Part | Scripts, in order |
 |:--|:--|
 | recognition | `00_data_facts`, `01_first_look`, `09_figure_pulse_domain`, `06_build_image_table`, `07_recognize` (vehicle, then maneuver), `08_self_organizing_map`, `11_figure_recognition`, `12_figure_self_organizing_map`, `13_figure_overview` |
+| drives | `14_build_drive_table`, `15_recognize_maneuver_from_drives`, `07_recognize` (maneuver, classical models, on the drive table), `16_figure_maneuver_from_drives` |
 | denoising | `02_build_cache`, `03_classical_methods`, `04_train_denoiser` (clean targets, noisy targets, pulse split), `05_score_denoisers`, `10_figure_noise_results` |
 
 Each script also runs on its own; its settings are listed by `python scripts/<script>.py --help`. Every script refuses to overwrite existing results.

@@ -1,0 +1,295 @@
+{
+ "n_images": 11984,
+ "measurement_names": [
+  "energy_db",
+  "peak_db",
+  "area_px",
+  "range_extent",
+  "doppler_extent",
+  "range_centroid",
+  "doppler_centroid",
+  "range_spread",
+  "doppler_spread",
+  "tilt",
+  "elongation",
+  "entropy",
+  "contrast",
+  "zero_doppler_fraction",
+  "range_profile_00",
+  "range_profile_01",
+  "range_profile_02",
+  "range_profile_03",
+  "range_profile_04",
+  "range_profile_05",
+  "range_profile_06",
+  "range_profile_07",
+  "range_profile_08",
+  "range_profile_09",
+  "range_profile_10",
+  "range_profile_11",
+  "doppler_profile_00",
+  "doppler_profile_01",
+  "doppler_profile_02",
+  "doppler_profile_03",
+  "doppler_profile_04",
+  "doppler_profile_05",
+  "doppler_profile_06",
+  "doppler_profile_07",
+  "doppler_profile_08",
+  "doppler_profile_09",
+  "doppler_profile_10",
+  "doppler_profile_11",
+  "doppler_profile_12",
+  "doppler_profile_13",
+  "doppler_profile_14",
+  "doppler_profile_15"
+ ],
+ "settings": {
+  "smoothing_window_range_x_doppler": [
+   7,
+   15
+  ],
+  "false_alarm_chance_per_pixel": 1e-05,
+  "cut_factor": 1.4718951911077376,
+  "smallest_group_kept_px": 105,
+  "fixed_depth_dbm": -88.32123113601861,
+  "reference_power_dbm": -90.0
+ },
+ "pixels_kept": {
+  "fullsize_car / clutter_10mps": {
+   "median_pixels": 1771.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / clutter_2.5mps": {
+   "median_pixels": 1601.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / clutter_5mps": {
+   "median_pixels": 1699.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / clutter_7.5mps": {
+   "median_pixels": 1746.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / noise_+0dB": {
+   "median_pixels": 618.0,
+   "share_not_found": 0.024
+  },
+  "fullsize_car / noise_+10dB": {
+   "median_pixels": 1478.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / noise_+5dB": {
+   "median_pixels": 1483.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / noise_-5dB": {
+   "median_pixels": 238.0,
+   "share_not_found": 0.232
+  },
+  "truck / clutter_10mps": {
+   "median_pixels": 11362.0,
+   "share_not_found": 0.0
+  },
+  "truck / clutter_2.5mps": {
+   "median_pixels": 10345.0,
+   "share_not_found": 0.0
+  },
+  "truck / clutter_5mps": {
+   "median_pixels": 10636.0,
+   "share_not_found": 0.0
+  },
+  "truck / clutter_7.5mps": {
+   "median_pixels": 10857.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_+0dB": {
+   "median_pixels": 6037.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_+10dB": {
+   "median_pixels": 10011.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_+5dB": {
+   "median_pixels": 9888.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_-5dB": {
+   "median_pixels": 3475.0,
+   "share_not_found": 0.0
+  }
+ },
+ "extent_agreement_with_the_cleanest_file": [
+  {
+   "vehicle": "fullsize_car",
+   "condition": "clutter_10mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.99,
+   "range_extent_share_far_off": 0.1615,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.1307,
+   "doppler_extent_share_far_off": 0.0494
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "clutter_5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.9144,
+   "range_extent_share_far_off": 0.1295,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0236,
+   "doppler_extent_share_far_off": 0.0187
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "clutter_7.5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.9691,
+   "range_extent_share_far_off": 0.1522,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0447,
+   "doppler_extent_share_far_off": 0.0334
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_+0dB",
+   "scenes": 749,
+   "share_found_in_both": 0.976,
+   "range_extent_median_error": 0.0526,
+   "range_extent_90th_percentile_error": 1.7452,
+   "range_extent_share_far_off": 0.2777,
+   "doppler_extent_median_error": 0.1278,
+   "doppler_extent_90th_percentile_error": 1.2657,
+   "doppler_extent_share_far_off": 0.2845
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_+10dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.9101,
+   "range_extent_share_far_off": 0.1121,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0978,
+   "doppler_extent_share_far_off": 0.0387
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_+5dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.9161,
+   "range_extent_share_far_off": 0.1175,
+   "doppler_extent_median_error": 0.0112,
+   "doppler_extent_90th_percentile_error": 0.2194,
+   "doppler_extent_share_far_off": 0.0454
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_-5dB",
+   "scenes": 749,
+   "share_found_in_both": 0.7677,
+   "range_extent_median_error": 1.0986,
+   "range_extent_90th_percentile_error": 2.2285,
+   "range_extent_share_far_off": 0.6261,
+   "doppler_extent_median_error": 0.614,
+   "doppler_extent_90th_percentile_error": 1.6666,
+   "doppler_extent_share_far_off": 0.5409
+  },
+  {
+   "vehicle": "truck",
+   "condition": "clutter_10mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0213,
+   "range_extent_share_far_off": 0.0067,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0094,
+   "doppler_extent_share_far_off": 0.0174
+  },
+  {
+   "vehicle": "truck",
+   "condition": "clutter_5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0104,
+   "range_extent_share_far_off": 0.0,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0,
+   "doppler_extent_share_far_off": 0.0027
+  },
+  {
+   "vehicle": "truck",
+   "condition": "clutter_7.5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0201,
+   "range_extent_share_far_off": 0.004,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0019,
+   "doppler_extent_share_far_off": 0.0093
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_+0dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0118,
+   "range_extent_90th_percentile_error": 0.0542,
+   "range_extent_share_far_off": 0.0134,
+   "doppler_extent_median_error": 0.0237,
+   "doppler_extent_90th_percentile_error": 0.3025,
+   "doppler_extent_share_far_off": 0.0694
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_+10dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0149,
+   "range_extent_share_far_off": 0.0134,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0124,
+   "doppler_extent_share_far_off": 0.0027
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_+5dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0187,
+   "range_extent_share_far_off": 0.0134,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0234,
+   "doppler_extent_share_far_off": 0.0027
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_-5dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0364,
+   "range_extent_90th_percentile_error": 0.2266,
+   "range_extent_share_far_off": 0.0227,
+   "doppler_extent_median_error": 0.0537,
+   "doppler_extent_90th_percentile_error": 0.554,
+   "doppler_extent_share_far_off": 0.1041
+  }
+ ],
+ "seconds": 284
+}

@@ -1,0 +1,10 @@
+protocol,model,drive_accuracy,n_drives
+held-out direction,logistic regression,0.18359375,256
+held-out direction,random forest,0.265625,256
+held-out direction,support vector machine,0.2578125,256
+held-out vehicle,logistic regression,0.24609375,256
+held-out vehicle,random forest,0.28515625,256
+held-out vehicle,support vector machine,0.25,256
+random images,logistic regression,0.546875,256
+random images,random forest,0.98828125,256
+random images,support vector machine,0.91796875,256

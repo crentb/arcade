@@ -29,7 +29,7 @@ Side effects / non-obvious behaviour
 ------------------------------------
 None; the functions only compute. `DEFAULT_SPLIT` is the fixed split used for the
 denoiser; `leave_one_direction_out` gives the four rounds of testing used for the
-classifiers.
+classifiers; `leave_one_pair_out` holds out a vehicle and a direction at once.
 """
 
 from __future__ import annotations
@@ -69,6 +69,27 @@ def leave_one_out(table, column: str):
 def leave_one_direction_out(table):
     """Four rounds: each direction label is tested by models that never saw it."""
     yield from leave_one_out(table, "direction")
+
+
+def leave_one_pair_out(table, first: str, second: str):
+    """One round per pair of values of two columns: the strictest test of the two together.
+
+    The test rows share one value of `first` and one value of `second`; the training
+    rows share neither. With first="vehicle" and second="direction":
+      round 1: test = the car's drives from the east;
+               training = the truck's drives from the north, south and west
+               (no drive of the car, and no drive from the east, is trained on)
+      round 2: test = the car's drives from the north; training = the truck's drives
+               from the east, south and west
+      ... eight rounds for two vehicles and four directions. Every row is tested once.
+    Each round hands back ("value of first / value of second", training rows, test rows).
+    """
+    a, b = table[first].to_numpy(), table[second].to_numpy()
+    for held_a in sorted(set(a)):
+        for held_b in sorted(set(b)):
+            train = np.flatnonzero((a != held_a) & (b != held_b))
+            test = np.flatnonzero((a == held_a) & (b == held_b))
+            yield f"{held_a} / {held_b}", train, test
 
 
 def random_image_split(n: int, test_fraction: float = 0.3, seed: int = 0) -> tuple[np.ndarray, np.ndarray]:
