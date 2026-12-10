@@ -7,7 +7,8 @@
 #   Produce every table and figure behind the README from the two zip files of the
 #   data set: the data facts, the image cache, the classical methods, the three trained
 #   networks and their scores, the image table, vehicle and maneuver recognition, the
-#   self-organizing map, the recognition of maneuvers from whole drives, and the figures.
+#   self-organizing map, the recognition of maneuvers from whole drives (as stored and
+#   after noise removal), and the figures.
 #
 # Why this exists
 #   One command reproduces the published numbers. A step is skipped when its final output
@@ -19,11 +20,14 @@
 #   before resuming.
 #
 # Inputs
-#   $1           which part to run: denoising, recognition, drives, or all (default: all).
-#                The parts share nothing but the zip files, so on a computer with
+#   $1           which part to run: denoising, recognition, drives,
+#                drives_after_noise_removal, or all (default: all).
+#                The first three share nothing but the zip files, so on a computer with
 #                cores to spare they can run at the same time, one per terminal. Each
 #                network training uses four threads, and so does the recognition
 #                network: on a four-core computer, one part after the other is faster.
+#                The part drives_after_noise_removal needs the trained networks of
+#                denoising and the drive table of drives, so it runs after both.
 #   ARCADE_DATA  (environment, required) folder holding Truck.zip and Fullsize_car.zip
 #   WORK         (environment) folder for every output (default: ./arcade_work)
 #   PYTHON       (environment) Python with the dependencies installed (default: python3)
@@ -33,6 +37,7 @@
 #   models/   the three trained networks, one folder each
 #   table/    measurements and a small picture of every image (about 1 GB)
 #   drive_table/  measurements of every image for following a vehicle through its drive
+#   drive_table_<method>/  the same after noise removal by <method>
 #   results/  the result tables (comma-separated files) and the records of each step
 #   figures/  the figures
 #   logs/     one log per step; <part>.done when a part ends, <part>.failed if it stops
@@ -154,13 +159,45 @@ drives() {
     --single "$WORK/results/maneuver_single_images" --out "$WORK/figures/maneuver_from_drives.png"
 }
 
-# --- 6. Run the part asked for ---------------------------------------------------------
+# --- 6. Part four: the same test after the noise has been removed from the images -------------
+# One pass per method: measure the noisy images again after noise removal (step 17), then
+# run the whole-drive test of step 15 on that table.
+#   pass 1: wiener                   the local Wiener gain of the classical study
+#   pass 2: network_clean_targets    the gain network trained on clean targets
+#   pass 3: network_one_recording    the gain network trained from single recordings
+# Step 18 then sets the three next to the stored images.
+after_noise_removal() {
+  local method=$1
+  shift
+  step "17_remove_noise_$method" "$WORK/drive_table_$method/record.json" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/17_remove_noise_then_measure.py" \
+    --table "$WORK/drive_table" --out "$WORK/drive_table_$method" "$@"
+  step "15_recognize_maneuver_$method" "$WORK/results/maneuver_from_drives_$method/record.json" \
+    env OMP_NUM_THREADS=1 "$PYTHON" "$HERE/15_recognize_maneuver_from_drives.py" \
+    --table "$WORK/drive_table_$method" --out "$WORK/results/maneuver_from_drives_$method"
+}
+drives_after_noise_removal() {
+  after_noise_removal wiener --method wiener
+  after_noise_removal network_clean_targets --method network --model "$WORK/models/supervised"
+  after_noise_removal network_one_recording --method network --model "$WORK/models/pulse_split"
+  step 18_compare_noise_removal "$WORK/figures/noise_removal_before_measuring.png" \
+    "$PYTHON" "$HERE/18_compare_noise_removal.py" \
+    --stored "$WORK/drive_table" "$WORK/results/maneuver_from_drives" \
+    --variant "$WORK/drive_table_wiener" "$WORK/results/maneuver_from_drives_wiener" \
+    --variant "$WORK/drive_table_network_clean_targets" "$WORK/results/maneuver_from_drives_network_clean_targets" \
+    --variant "$WORK/drive_table_network_one_recording" "$WORK/results/maneuver_from_drives_network_one_recording" \
+    --out "$WORK/results/noise_removal_comparison" \
+    --figure "$WORK/figures/noise_removal_before_measuring.png"
+}
+
+# --- 7. Run the part asked for ---------------------------------------------------------
 case "$PART" in
   denoising) denoising ;;
   recognition) recognition ;;
   drives) drives ;;
-  all) recognition; drives; denoising ;;
-  *) echo "unknown part '$PART': use denoising, recognition, drives or all" >&2; exit 2 ;;
+  drives_after_noise_removal) drives_after_noise_removal ;;
+  all) recognition; drives; denoising; drives_after_noise_removal ;;
+  *) echo "unknown part '$PART': use denoising, recognition, drives, drives_after_noise_removal or all" >&2; exit 2 ;;
 esac
 date '+%F %T' > "$WORK/logs/$PART.done"
 echo "$(date '+%F %T')  finished $PART"

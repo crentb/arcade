@@ -1,0 +1,283 @@
+{
+ "classes": [
+  "left_turn",
+  "right_turn",
+  "straight",
+  "u_turn"
+ ],
+ "n_rows": 256,
+ "n_drives": 32,
+ "conditions": [
+  "clutter_10mps",
+  "clutter_2.5mps",
+  "clutter_5mps",
+  "clutter_7.5mps",
+  "noise_+0dB",
+  "noise_+10dB",
+  "noise_+5dB",
+  "noise_-5dB"
+ ],
+ "measurements": {
+  "range_extent": "log",
+  "doppler_extent": "log",
+  "doppler_spread": "log",
+  "energy_db": "bel"
+ },
+ "slices": 8,
+ "images_per_slice": 6,
+ "descriptors": {
+  "shape": [
+   "range_extent_slice0",
+   "range_extent_slice1",
+   "range_extent_slice2",
+   "range_extent_slice3",
+   "range_extent_slice4",
+   "range_extent_slice5",
+   "range_extent_slice6",
+   "range_extent_slice7",
+   "doppler_extent_slice0",
+   "doppler_extent_slice1",
+   "doppler_extent_slice2",
+   "doppler_extent_slice3",
+   "doppler_extent_slice4",
+   "doppler_extent_slice5",
+   "doppler_extent_slice6",
+   "doppler_extent_slice7",
+   "doppler_spread_slice0",
+   "doppler_spread_slice1",
+   "doppler_spread_slice2",
+   "doppler_spread_slice3",
+   "doppler_spread_slice4",
+   "doppler_spread_slice5",
+   "doppler_spread_slice6",
+   "doppler_spread_slice7",
+   "energy_db_slice0",
+   "energy_db_slice1",
+   "energy_db_slice2",
+   "energy_db_slice3",
+   "energy_db_slice4",
+   "energy_db_slice5",
+   "energy_db_slice6",
+   "energy_db_slice7"
+  ],
+  "shape and level": [
+   "range_extent_slice0",
+   "range_extent_slice1",
+   "range_extent_slice2",
+   "range_extent_slice3",
+   "range_extent_slice4",
+   "range_extent_slice5",
+   "range_extent_slice6",
+   "range_extent_slice7",
+   "doppler_extent_slice0",
+   "doppler_extent_slice1",
+   "doppler_extent_slice2",
+   "doppler_extent_slice3",
+   "doppler_extent_slice4",
+   "doppler_extent_slice5",
+   "doppler_extent_slice6",
+   "doppler_extent_slice7",
+   "doppler_spread_slice0",
+   "doppler_spread_slice1",
+   "doppler_spread_slice2",
+   "doppler_spread_slice3",
+   "doppler_spread_slice4",
+   "doppler_spread_slice5",
+   "doppler_spread_slice6",
+   "doppler_spread_slice7",
+   "energy_db_slice0",
+   "energy_db_slice1",
+   "energy_db_slice2",
+   "energy_db_slice3",
+   "energy_db_slice4",
+   "energy_db_slice5",
+   "energy_db_slice6",
+   "energy_db_slice7",
+   "range_extent_level",
+   "doppler_extent_level",
+   "doppler_spread_level",
+   "energy_db_level"
+  ]
+ },
+ "model_settings": {
+  "logistic regression": {
+   "C": 1.0,
+   "max_iter": 5000
+  },
+  "random forest": {
+   "n_estimators": 300
+  }
+ },
+ "forest_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "drives_shared_between_train_and_test": {
+  "held-out direction": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "held-out vehicle": [
+   0,
+   0
+  ],
+  "held-out vehicle and direction": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "shuffles": 200,
+ "resamples": 2000,
+ "share_of_images_in_which_the_vehicle_was_found": {
+  "fullsize_car / clutter_10mps": 1.0,
+  "fullsize_car / clutter_2.5mps": 1.0,
+  "fullsize_car / clutter_5mps": 1.0,
+  "fullsize_car / clutter_7.5mps": 1.0,
+  "fullsize_car / noise_+0dB": 0.992,
+  "fullsize_car / noise_+10dB": 1.0,
+  "fullsize_car / noise_+5dB": 1.0,
+  "fullsize_car / noise_-5dB": 0.9466,
+  "truck / clutter_10mps": 1.0,
+  "truck / clutter_2.5mps": 1.0,
+  "truck / clutter_5mps": 1.0,
+  "truck / clutter_7.5mps": 1.0,
+  "truck / noise_+0dB": 1.0,
+  "truck / noise_+10dB": 1.0,
+  "truck / noise_+5dB": 1.0,
+  "truck / noise_-5dB": 1.0
+ },
+ "shuffled_label_tests": [
+  {
+   "protocol": "held-out direction",
+   "descriptor": "shape",
+   "model": "logistic regression",
+   "real": 0.4961,
+   "shuffled_mean": 0.2377,
+   "shuffled_95th": 0.3598,
+   "shuffled_highest": 0.5508,
+   "chance_of_luck": 0.01
+  },
+  {
+   "protocol": "held-out direction",
+   "descriptor": "shape",
+   "model": "random forest",
+   "real": 0.6055,
+   "shuffled_mean": 0.2375,
+   "shuffled_95th": 0.3678,
+   "shuffled_highest": 0.4531,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out direction",
+   "descriptor": "shape and level",
+   "model": "logistic regression",
+   "real": 0.5586,
+   "shuffled_mean": 0.2343,
+   "shuffled_95th": 0.3637,
+   "shuffled_highest": 0.4805,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out direction",
+   "descriptor": "shape and level",
+   "model": "random forest",
+   "real": 0.6133,
+   "shuffled_mean": 0.2342,
+   "shuffled_95th": 0.3605,
+   "shuffled_highest": 0.4961,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out vehicle",
+   "descriptor": "shape",
+   "model": "logistic regression",
+   "real": 0.6328,
+   "shuffled_mean": 0.2364,
+   "shuffled_95th": 0.3594,
+   "shuffled_highest": 0.4609,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out vehicle",
+   "descriptor": "shape",
+   "model": "random forest",
+   "real": 0.6758,
+   "shuffled_mean": 0.2375,
+   "shuffled_95th": 0.3789,
+   "shuffled_highest": 0.4375,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out vehicle",
+   "descriptor": "shape and level",
+   "model": "logistic regression",
+   "real": 0.625,
+   "shuffled_mean": 0.2378,
+   "shuffled_95th": 0.34,
+   "shuffled_highest": 0.4805,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out vehicle",
+   "descriptor": "shape and level",
+   "model": "random forest",
+   "real": 0.6992,
+   "shuffled_mean": 0.2366,
+   "shuffled_95th": 0.3752,
+   "shuffled_highest": 0.4688,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out vehicle and direction",
+   "descriptor": "shape",
+   "model": "logistic regression",
+   "real": 0.418,
+   "shuffled_mean": 0.2382,
+   "shuffled_95th": 0.3557,
+   "shuffled_highest": 0.4375,
+   "chance_of_luck": 0.0149
+  },
+  {
+   "protocol": "held-out vehicle and direction",
+   "descriptor": "shape",
+   "model": "random forest",
+   "real": 0.5742,
+   "shuffled_mean": 0.2477,
+   "shuffled_95th": 0.3635,
+   "shuffled_highest": 0.4883,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out vehicle and direction",
+   "descriptor": "shape and level",
+   "model": "logistic regression",
+   "real": 0.5391,
+   "shuffled_mean": 0.2402,
+   "shuffled_95th": 0.332,
+   "shuffled_highest": 0.4258,
+   "chance_of_luck": 0.005
+  },
+  {
+   "protocol": "held-out vehicle and direction",
+   "descriptor": "shape and level",
+   "model": "random forest",
+   "real": 0.5977,
+   "shuffled_mean": 0.2443,
+   "shuffled_95th": 0.3439,
+   "shuffled_highest": 0.4375,
+   "chance_of_luck": 0.005
+  }
+ ],
+ "seconds": 908
+}

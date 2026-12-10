@@ -1,0 +1,17 @@
+protocol,measurement,model,accuracy,lowest_seed,highest_seed
+held-out direction,range_extent,logistic regression,0.2500,0.2500,0.2500
+held-out direction,range_extent,random forest,0.5781,0.5664,0.5898
+held-out vehicle,range_extent,logistic regression,0.4766,0.4766,0.4766
+held-out vehicle,range_extent,random forest,0.6609,0.6523,0.6758
+held-out direction,doppler_extent,logistic regression,0.5781,0.5781,0.5781
+held-out direction,doppler_extent,random forest,0.5719,0.5625,0.5898
+held-out vehicle,doppler_extent,logistic regression,0.5625,0.5625,0.5625
+held-out vehicle,doppler_extent,random forest,0.6016,0.5859,0.6211
+held-out direction,doppler_spread,logistic regression,0.5312,0.5312,0.5312
+held-out direction,doppler_spread,random forest,0.5898,0.5820,0.6055
+held-out vehicle,doppler_spread,logistic regression,0.6094,0.6094,0.6094
+held-out vehicle,doppler_spread,random forest,0.7383,0.7305,0.7461
+held-out direction,energy_db,logistic regression,0.2617,0.2617,0.2617
+held-out direction,energy_db,random forest,0.3305,0.3164,0.3359
+held-out vehicle,energy_db,logistic regression,0.3984,0.3984,0.3984
+held-out vehicle,energy_db,random forest,0.4102,0.3828,0.4258

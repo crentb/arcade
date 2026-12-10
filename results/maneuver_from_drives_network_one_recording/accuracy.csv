@@ -1,0 +1,181 @@
+protocol,descriptor,model,subset,accuracy,lowest_seed,highest_seed,range_low,range_high,drive_accuracy,n_rows
+held-out direction,shape,logistic regression,all,0.5273,0.5273,0.5273,0.3671,0.6836,0.5625,256
+held-out direction,shape,logistic regression,condition: clutter_10mps,0.5000,,,,,,32
+held-out direction,shape,logistic regression,condition: clutter_2.5mps,0.4688,,,,,,32
+held-out direction,shape,logistic regression,condition: clutter_5mps,0.5625,,,,,,32
+held-out direction,shape,logistic regression,condition: clutter_7.5mps,0.5000,,,,,,32
+held-out direction,shape,logistic regression,condition: noise_+0dB,0.5938,,,,,,32
+held-out direction,shape,logistic regression,condition: noise_+10dB,0.5625,,,,,,32
+held-out direction,shape,logistic regression,condition: noise_+5dB,0.5312,,,,,,32
+held-out direction,shape,logistic regression,condition: noise_-5dB,0.5000,,,,,,32
+held-out direction,shape,logistic regression,vehicle: fullsize_car,0.5938,,,,,,128
+held-out direction,shape,logistic regression,vehicle: truck,0.4609,,,,,,128
+held-out direction,shape,logistic regression,maneuver: left_turn,0.4531,,,,,,64
+held-out direction,shape,logistic regression,maneuver: right_turn,0.4531,,,,,,64
+held-out direction,shape,logistic regression,maneuver: straight,0.8125,,,,,,64
+held-out direction,shape,logistic regression,maneuver: u_turn,0.3906,,,,,,64
+held-out direction,shape,random forest,all,0.5969,0.5781,0.6367,0.4531,0.7438,0.6062,256
+held-out direction,shape,random forest,condition: clutter_10mps,0.5938,,,,,,32
+held-out direction,shape,random forest,condition: clutter_2.5mps,0.5750,,,,,,32
+held-out direction,shape,random forest,condition: clutter_5mps,0.6250,,,,,,32
+held-out direction,shape,random forest,condition: clutter_7.5mps,0.6000,,,,,,32
+held-out direction,shape,random forest,condition: noise_+0dB,0.6125,,,,,,32
+held-out direction,shape,random forest,condition: noise_+10dB,0.6062,,,,,,32
+held-out direction,shape,random forest,condition: noise_+5dB,0.6062,,,,,,32
+held-out direction,shape,random forest,condition: noise_-5dB,0.5563,,,,,,32
+held-out direction,shape,random forest,vehicle: fullsize_car,0.5656,,,,,,128
+held-out direction,shape,random forest,vehicle: truck,0.6281,,,,,,128
+held-out direction,shape,random forest,maneuver: left_turn,0.3937,,,,,,64
+held-out direction,shape,random forest,maneuver: right_turn,0.6344,,,,,,64
+held-out direction,shape,random forest,maneuver: straight,0.8438,,,,,,64
+held-out direction,shape,random forest,maneuver: u_turn,0.5156,,,,,,64
+held-out direction,shape and level,logistic regression,all,0.5391,0.5391,0.5391,0.3711,0.6953,0.5625,256
+held-out direction,shape and level,logistic regression,condition: clutter_10mps,0.5312,,,,,,32
+held-out direction,shape and level,logistic regression,condition: clutter_2.5mps,0.5000,,,,,,32
+held-out direction,shape and level,logistic regression,condition: clutter_5mps,0.5938,,,,,,32
+held-out direction,shape and level,logistic regression,condition: clutter_7.5mps,0.5312,,,,,,32
+held-out direction,shape and level,logistic regression,condition: noise_+0dB,0.5938,,,,,,32
+held-out direction,shape and level,logistic regression,condition: noise_+10dB,0.5312,,,,,,32
+held-out direction,shape and level,logistic regression,condition: noise_+5dB,0.5938,,,,,,32
+held-out direction,shape and level,logistic regression,condition: noise_-5dB,0.4375,,,,,,32
+held-out direction,shape and level,logistic regression,vehicle: fullsize_car,0.6094,,,,,,128
+held-out direction,shape and level,logistic regression,vehicle: truck,0.4688,,,,,,128
+held-out direction,shape and level,logistic regression,maneuver: left_turn,0.4219,,,,,,64
+held-out direction,shape and level,logistic regression,maneuver: right_turn,0.4531,,,,,,64
+held-out direction,shape and level,logistic regression,maneuver: straight,0.8281,,,,,,64
+held-out direction,shape and level,logistic regression,maneuver: u_turn,0.4531,,,,,,64
+held-out direction,shape and level,random forest,all,0.5859,0.5664,0.6133,0.4476,0.7289,0.5938,256
+held-out direction,shape and level,random forest,condition: clutter_10mps,0.5813,,,,,,32
+held-out direction,shape and level,random forest,condition: clutter_2.5mps,0.5375,,,,,,32
+held-out direction,shape and level,random forest,condition: clutter_5mps,0.5875,,,,,,32
+held-out direction,shape and level,random forest,condition: clutter_7.5mps,0.5687,,,,,,32
+held-out direction,shape and level,random forest,condition: noise_+0dB,0.6125,,,,,,32
+held-out direction,shape and level,random forest,condition: noise_+10dB,0.6000,,,,,,32
+held-out direction,shape and level,random forest,condition: noise_+5dB,0.6375,,,,,,32
+held-out direction,shape and level,random forest,condition: noise_-5dB,0.5625,,,,,,32
+held-out direction,shape and level,random forest,vehicle: fullsize_car,0.5578,,,,,,128
+held-out direction,shape and level,random forest,vehicle: truck,0.6141,,,,,,128
+held-out direction,shape and level,random forest,maneuver: left_turn,0.4125,,,,,,64
+held-out direction,shape and level,random forest,maneuver: right_turn,0.5719,,,,,,64
+held-out direction,shape and level,random forest,maneuver: straight,0.8531,,,,,,64
+held-out direction,shape and level,random forest,maneuver: u_turn,0.5062,,,,,,64
+held-out vehicle,shape,logistic regression,all,0.6602,0.6602,0.6602,0.5078,0.8047,0.6875,256
+held-out vehicle,shape,logistic regression,condition: clutter_10mps,0.6562,,,,,,32
+held-out vehicle,shape,logistic regression,condition: clutter_2.5mps,0.6562,,,,,,32
+held-out vehicle,shape,logistic regression,condition: clutter_5mps,0.6875,,,,,,32
+held-out vehicle,shape,logistic regression,condition: clutter_7.5mps,0.6875,,,,,,32
+held-out vehicle,shape,logistic regression,condition: noise_+0dB,0.6250,,,,,,32
+held-out vehicle,shape,logistic regression,condition: noise_+10dB,0.6875,,,,,,32
+held-out vehicle,shape,logistic regression,condition: noise_+5dB,0.6562,,,,,,32
+held-out vehicle,shape,logistic regression,condition: noise_-5dB,0.6250,,,,,,32
+held-out vehicle,shape,logistic regression,vehicle: fullsize_car,0.5625,,,,,,128
+held-out vehicle,shape,logistic regression,vehicle: truck,0.7578,,,,,,128
+held-out vehicle,shape,logistic regression,maneuver: left_turn,0.6875,,,,,,64
+held-out vehicle,shape,logistic regression,maneuver: right_turn,0.6406,,,,,,64
+held-out vehicle,shape,logistic regression,maneuver: straight,1.0000,,,,,,64
+held-out vehicle,shape,logistic regression,maneuver: u_turn,0.3125,,,,,,64
+held-out vehicle,shape,random forest,all,0.6859,0.6445,0.7031,0.5539,0.8141,0.7250,256
+held-out vehicle,shape,random forest,condition: clutter_10mps,0.6562,,,,,,32
+held-out vehicle,shape,random forest,condition: clutter_2.5mps,0.7000,,,,,,32
+held-out vehicle,shape,random forest,condition: clutter_5mps,0.7250,,,,,,32
+held-out vehicle,shape,random forest,condition: clutter_7.5mps,0.6625,,,,,,32
+held-out vehicle,shape,random forest,condition: noise_+0dB,0.6813,,,,,,32
+held-out vehicle,shape,random forest,condition: noise_+10dB,0.7188,,,,,,32
+held-out vehicle,shape,random forest,condition: noise_+5dB,0.6875,,,,,,32
+held-out vehicle,shape,random forest,condition: noise_-5dB,0.6562,,,,,,32
+held-out vehicle,shape,random forest,vehicle: fullsize_car,0.6766,,,,,,128
+held-out vehicle,shape,random forest,vehicle: truck,0.6953,,,,,,128
+held-out vehicle,shape,random forest,maneuver: left_turn,0.7063,,,,,,64
+held-out vehicle,shape,random forest,maneuver: right_turn,0.6781,,,,,,64
+held-out vehicle,shape,random forest,maneuver: straight,0.8938,,,,,,64
+held-out vehicle,shape,random forest,maneuver: u_turn,0.4656,,,,,,64
+held-out vehicle,shape and level,logistic regression,all,0.6719,0.6719,0.6719,0.5195,0.8125,0.7188,256
+held-out vehicle,shape and level,logistic regression,condition: clutter_10mps,0.6562,,,,,,32
+held-out vehicle,shape and level,logistic regression,condition: clutter_2.5mps,0.6875,,,,,,32
+held-out vehicle,shape and level,logistic regression,condition: clutter_5mps,0.6875,,,,,,32
+held-out vehicle,shape and level,logistic regression,condition: clutter_7.5mps,0.7188,,,,,,32
+held-out vehicle,shape and level,logistic regression,condition: noise_+0dB,0.6875,,,,,,32
+held-out vehicle,shape and level,logistic regression,condition: noise_+10dB,0.6562,,,,,,32
+held-out vehicle,shape and level,logistic regression,condition: noise_+5dB,0.6875,,,,,,32
+held-out vehicle,shape and level,logistic regression,condition: noise_-5dB,0.5938,,,,,,32
+held-out vehicle,shape and level,logistic regression,vehicle: fullsize_car,0.5859,,,,,,128
+held-out vehicle,shape and level,logistic regression,vehicle: truck,0.7578,,,,,,128
+held-out vehicle,shape and level,logistic regression,maneuver: left_turn,0.8594,,,,,,64
+held-out vehicle,shape and level,logistic regression,maneuver: right_turn,0.8281,,,,,,64
+held-out vehicle,shape and level,logistic regression,maneuver: straight,0.8594,,,,,,64
+held-out vehicle,shape and level,logistic regression,maneuver: u_turn,0.1406,,,,,,64
+held-out vehicle,shape and level,random forest,all,0.6508,0.6328,0.6875,0.5077,0.7883,0.6625,256
+held-out vehicle,shape and level,random forest,condition: clutter_10mps,0.6188,,,,,,32
+held-out vehicle,shape and level,random forest,condition: clutter_2.5mps,0.6625,,,,,,32
+held-out vehicle,shape and level,random forest,condition: clutter_5mps,0.6813,,,,,,32
+held-out vehicle,shape and level,random forest,condition: clutter_7.5mps,0.6250,,,,,,32
+held-out vehicle,shape and level,random forest,condition: noise_+0dB,0.6562,,,,,,32
+held-out vehicle,shape and level,random forest,condition: noise_+10dB,0.6625,,,,,,32
+held-out vehicle,shape and level,random forest,condition: noise_+5dB,0.6500,,,,,,32
+held-out vehicle,shape and level,random forest,condition: noise_-5dB,0.6500,,,,,,32
+held-out vehicle,shape and level,random forest,vehicle: fullsize_car,0.6312,,,,,,128
+held-out vehicle,shape and level,random forest,vehicle: truck,0.6703,,,,,,128
+held-out vehicle,shape and level,random forest,maneuver: left_turn,0.8000,,,,,,64
+held-out vehicle,shape and level,random forest,maneuver: right_turn,0.6219,,,,,,64
+held-out vehicle,shape and level,random forest,maneuver: straight,0.8906,,,,,,64
+held-out vehicle,shape and level,random forest,maneuver: u_turn,0.2906,,,,,,64
+held-out vehicle and direction,shape,logistic regression,all,0.4141,0.4141,0.4141,0.2695,0.5664,0.3750,256
+held-out vehicle and direction,shape,logistic regression,condition: clutter_10mps,0.3750,,,,,,32
+held-out vehicle and direction,shape,logistic regression,condition: clutter_2.5mps,0.3750,,,,,,32
+held-out vehicle and direction,shape,logistic regression,condition: clutter_5mps,0.3750,,,,,,32
+held-out vehicle and direction,shape,logistic regression,condition: clutter_7.5mps,0.3750,,,,,,32
+held-out vehicle and direction,shape,logistic regression,condition: noise_+0dB,0.5000,,,,,,32
+held-out vehicle and direction,shape,logistic regression,condition: noise_+10dB,0.4375,,,,,,32
+held-out vehicle and direction,shape,logistic regression,condition: noise_+5dB,0.4375,,,,,,32
+held-out vehicle and direction,shape,logistic regression,condition: noise_-5dB,0.4375,,,,,,32
+held-out vehicle and direction,shape,logistic regression,vehicle: fullsize_car,0.3750,,,,,,128
+held-out vehicle and direction,shape,logistic regression,vehicle: truck,0.4531,,,,,,128
+held-out vehicle and direction,shape,logistic regression,maneuver: left_turn,0.4062,,,,,,64
+held-out vehicle and direction,shape,logistic regression,maneuver: right_turn,0.2812,,,,,,64
+held-out vehicle and direction,shape,logistic regression,maneuver: straight,0.8125,,,,,,64
+held-out vehicle and direction,shape,logistic regression,maneuver: u_turn,0.1562,,,,,,64
+held-out vehicle and direction,shape,random forest,all,0.5594,0.5508,0.5742,0.4078,0.7164,0.5375,256
+held-out vehicle and direction,shape,random forest,condition: clutter_10mps,0.5375,,,,,,32
+held-out vehicle and direction,shape,random forest,condition: clutter_2.5mps,0.5625,,,,,,32
+held-out vehicle and direction,shape,random forest,condition: clutter_5mps,0.5813,,,,,,32
+held-out vehicle and direction,shape,random forest,condition: clutter_7.5mps,0.5500,,,,,,32
+held-out vehicle and direction,shape,random forest,condition: noise_+0dB,0.5875,,,,,,32
+held-out vehicle and direction,shape,random forest,condition: noise_+10dB,0.5437,,,,,,32
+held-out vehicle and direction,shape,random forest,condition: noise_+5dB,0.5437,,,,,,32
+held-out vehicle and direction,shape,random forest,condition: noise_-5dB,0.5687,,,,,,32
+held-out vehicle and direction,shape,random forest,vehicle: fullsize_car,0.5437,,,,,,128
+held-out vehicle and direction,shape,random forest,vehicle: truck,0.5750,,,,,,128
+held-out vehicle and direction,shape,random forest,maneuver: left_turn,0.5781,,,,,,64
+held-out vehicle and direction,shape,random forest,maneuver: right_turn,0.5219,,,,,,64
+held-out vehicle and direction,shape,random forest,maneuver: straight,0.8906,,,,,,64
+held-out vehicle and direction,shape,random forest,maneuver: u_turn,0.2469,,,,,,64
+held-out vehicle and direction,shape and level,logistic regression,all,0.5352,0.5352,0.5352,0.3750,0.6954,0.5625,256
+held-out vehicle and direction,shape and level,logistic regression,condition: clutter_10mps,0.5312,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,condition: clutter_2.5mps,0.5625,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,condition: clutter_5mps,0.5938,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,condition: clutter_7.5mps,0.5625,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,condition: noise_+0dB,0.5312,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,condition: noise_+10dB,0.5312,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,condition: noise_+5dB,0.5312,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,condition: noise_-5dB,0.4375,,,,,,32
+held-out vehicle and direction,shape and level,logistic regression,vehicle: fullsize_car,0.5078,,,,,,128
+held-out vehicle and direction,shape and level,logistic regression,vehicle: truck,0.5625,,,,,,128
+held-out vehicle and direction,shape and level,logistic regression,maneuver: left_turn,0.6875,,,,,,64
+held-out vehicle and direction,shape and level,logistic regression,maneuver: right_turn,0.5000,,,,,,64
+held-out vehicle and direction,shape and level,logistic regression,maneuver: straight,0.8281,,,,,,64
+held-out vehicle and direction,shape and level,logistic regression,maneuver: u_turn,0.1250,,,,,,64
+held-out vehicle and direction,shape and level,random forest,all,0.5680,0.5469,0.5820,0.4070,0.7242,0.5563,256
+held-out vehicle and direction,shape and level,random forest,condition: clutter_10mps,0.5437,,,,,,32
+held-out vehicle and direction,shape and level,random forest,condition: clutter_2.5mps,0.5750,,,,,,32
+held-out vehicle and direction,shape and level,random forest,condition: clutter_5mps,0.5625,,,,,,32
+held-out vehicle and direction,shape and level,random forest,condition: clutter_7.5mps,0.5437,,,,,,32
+held-out vehicle and direction,shape and level,random forest,condition: noise_+0dB,0.6062,,,,,,32
+held-out vehicle and direction,shape and level,random forest,condition: noise_+10dB,0.5437,,,,,,32
+held-out vehicle and direction,shape and level,random forest,condition: noise_+5dB,0.5750,,,,,,32
+held-out vehicle and direction,shape and level,random forest,condition: noise_-5dB,0.5938,,,,,,32
+held-out vehicle and direction,shape and level,random forest,vehicle: fullsize_car,0.5281,,,,,,128
+held-out vehicle and direction,shape and level,random forest,vehicle: truck,0.6078,,,,,,128
+held-out vehicle and direction,shape and level,random forest,maneuver: left_turn,0.5875,,,,,,64
+held-out vehicle and direction,shape and level,random forest,maneuver: right_turn,0.5156,,,,,,64
+held-out vehicle and direction,shape and level,random forest,maneuver: straight,0.9344,,,,,,64
+held-out vehicle and direction,shape and level,random forest,maneuver: u_turn,0.2344,,,,,,64

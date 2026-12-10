@@ -1,0 +1,33 @@
+protocol,descriptor,model,seconds,accuracy,lowest_seed,highest_seed
+held-out direction,shape,logistic regression,1.2000,0.2930,0.2930,0.2930
+held-out direction,shape,random forest,1.2000,0.2930,0.2812,0.3047
+held-out vehicle,shape,logistic regression,1.2000,0.3945,0.3945,0.3945
+held-out vehicle,shape,random forest,1.2000,0.3289,0.2812,0.3750
+held-out direction,shape and level,logistic regression,1.2000,0.4023,0.4023,0.4023
+held-out direction,shape and level,random forest,1.2000,0.3172,0.3125,0.3203
+held-out vehicle,shape and level,logistic regression,1.2000,0.2891,0.2891,0.2891
+held-out vehicle,shape and level,random forest,1.2000,0.3711,0.3555,0.3906
+held-out direction,shape,logistic regression,2.4000,0.6289,0.6289,0.6289
+held-out direction,shape,random forest,2.4000,0.6023,0.5586,0.6211
+held-out vehicle,shape,logistic regression,2.4000,0.6289,0.6289,0.6289
+held-out vehicle,shape,random forest,2.4000,0.7156,0.6914,0.7422
+held-out direction,shape and level,logistic regression,2.4000,0.6797,0.6797,0.6797
+held-out direction,shape and level,random forest,2.4000,0.6180,0.6016,0.6367
+held-out vehicle,shape and level,logistic regression,2.4000,0.5078,0.5078,0.5078
+held-out vehicle,shape and level,random forest,2.4000,0.6734,0.6289,0.7148
+held-out direction,shape,logistic regression,3.6000,0.5430,0.5430,0.5430
+held-out direction,shape,random forest,3.6000,0.5906,0.5703,0.6211
+held-out vehicle,shape,logistic regression,3.6000,0.5664,0.5664,0.5664
+held-out vehicle,shape,random forest,3.6000,0.7250,0.7031,0.7422
+held-out direction,shape and level,logistic regression,3.6000,0.5430,0.5430,0.5430
+held-out direction,shape and level,random forest,3.6000,0.5867,0.5547,0.6172
+held-out vehicle,shape and level,logistic regression,3.6000,0.6172,0.6172,0.6172
+held-out vehicle,shape and level,random forest,3.6000,0.6469,0.6445,0.6484
+held-out direction,shape,logistic regression,4.8000,0.5273,0.5273,0.5273
+held-out direction,shape,random forest,4.8000,0.5969,0.5781,0.6367
+held-out vehicle,shape,logistic regression,4.8000,0.6602,0.6602,0.6602
+held-out vehicle,shape,random forest,4.8000,0.6859,0.6445,0.7031
+held-out direction,shape and level,logistic regression,4.8000,0.5391,0.5391,0.5391
+held-out direction,shape and level,random forest,4.8000,0.5859,0.5664,0.6133
+held-out vehicle,shape and level,logistic regression,4.8000,0.6719,0.6719,0.6719
+held-out vehicle,shape and level,random forest,4.8000,0.6508,0.6328,0.6875

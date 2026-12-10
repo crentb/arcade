@@ -1,0 +1,170 @@
+protocol,descriptor,model,truth,answer,count
+held-out direction,shape,logistic regression,left_turn,left_turn,26
+held-out direction,shape,logistic regression,left_turn,right_turn,14
+held-out direction,shape,logistic regression,left_turn,straight,8
+held-out direction,shape,logistic regression,left_turn,u_turn,16
+held-out direction,shape,logistic regression,right_turn,left_turn,7
+held-out direction,shape,logistic regression,right_turn,right_turn,20
+held-out direction,shape,logistic regression,right_turn,straight,15
+held-out direction,shape,logistic regression,right_turn,u_turn,22
+held-out direction,shape,logistic regression,straight,left_turn,1
+held-out direction,shape,logistic regression,straight,right_turn,19
+held-out direction,shape,logistic regression,straight,straight,41
+held-out direction,shape,logistic regression,straight,u_turn,3
+held-out direction,shape,logistic regression,u_turn,left_turn,23
+held-out direction,shape,logistic regression,u_turn,right_turn,7
+held-out direction,shape,logistic regression,u_turn,straight,8
+held-out direction,shape,logistic regression,u_turn,u_turn,26
+held-out direction,shape,random forest,left_turn,left_turn,155
+held-out direction,shape,random forest,left_turn,right_turn,40
+held-out direction,shape,random forest,left_turn,u_turn,125
+held-out direction,shape,random forest,right_turn,left_turn,66
+held-out direction,shape,random forest,right_turn,right_turn,202
+held-out direction,shape,random forest,right_turn,straight,52
+held-out direction,shape,random forest,straight,right_turn,85
+held-out direction,shape,random forest,straight,straight,230
+held-out direction,shape,random forest,straight,u_turn,5
+held-out direction,shape,random forest,u_turn,left_turn,81
+held-out direction,shape,random forest,u_turn,right_turn,68
+held-out direction,shape,random forest,u_turn,straight,22
+held-out direction,shape,random forest,u_turn,u_turn,149
+held-out direction,shape and level,logistic regression,left_turn,left_turn,27
+held-out direction,shape and level,logistic regression,left_turn,right_turn,12
+held-out direction,shape and level,logistic regression,left_turn,straight,9
+held-out direction,shape and level,logistic regression,left_turn,u_turn,16
+held-out direction,shape and level,logistic regression,right_turn,left_turn,10
+held-out direction,shape and level,logistic regression,right_turn,right_turn,24
+held-out direction,shape and level,logistic regression,right_turn,straight,14
+held-out direction,shape and level,logistic regression,right_turn,u_turn,16
+held-out direction,shape and level,logistic regression,straight,left_turn,1
+held-out direction,shape and level,logistic regression,straight,right_turn,20
+held-out direction,shape and level,logistic regression,straight,straight,41
+held-out direction,shape and level,logistic regression,straight,u_turn,2
+held-out direction,shape and level,logistic regression,u_turn,left_turn,18
+held-out direction,shape and level,logistic regression,u_turn,right_turn,14
+held-out direction,shape and level,logistic regression,u_turn,straight,8
+held-out direction,shape and level,logistic regression,u_turn,u_turn,24
+held-out direction,shape and level,random forest,left_turn,left_turn,143
+held-out direction,shape and level,random forest,left_turn,right_turn,50
+held-out direction,shape and level,random forest,left_turn,u_turn,127
+held-out direction,shape and level,random forest,right_turn,left_turn,52
+held-out direction,shape and level,random forest,right_turn,right_turn,213
+held-out direction,shape and level,random forest,right_turn,straight,52
+held-out direction,shape and level,random forest,right_turn,u_turn,3
+held-out direction,shape and level,random forest,straight,right_turn,70
+held-out direction,shape and level,random forest,straight,straight,246
+held-out direction,shape and level,random forest,straight,u_turn,4
+held-out direction,shape and level,random forest,u_turn,left_turn,71
+held-out direction,shape and level,random forest,u_turn,right_turn,69
+held-out direction,shape and level,random forest,u_turn,straight,23
+held-out direction,shape and level,random forest,u_turn,u_turn,157
+held-out vehicle,shape,logistic regression,left_turn,left_turn,42
+held-out vehicle,shape,logistic regression,left_turn,right_turn,8
+held-out vehicle,shape,logistic regression,left_turn,straight,10
+held-out vehicle,shape,logistic regression,left_turn,u_turn,4
+held-out vehicle,shape,logistic regression,right_turn,left_turn,7
+held-out vehicle,shape,logistic regression,right_turn,right_turn,27
+held-out vehicle,shape,logistic regression,right_turn,straight,22
+held-out vehicle,shape,logistic regression,right_turn,u_turn,8
+held-out vehicle,shape,logistic regression,straight,right_turn,7
+held-out vehicle,shape,logistic regression,straight,straight,57
+held-out vehicle,shape,logistic regression,u_turn,left_turn,23
+held-out vehicle,shape,logistic regression,u_turn,right_turn,2
+held-out vehicle,shape,logistic regression,u_turn,straight,12
+held-out vehicle,shape,logistic regression,u_turn,u_turn,27
+held-out vehicle,shape,random forest,left_turn,left_turn,231
+held-out vehicle,shape,random forest,left_turn,right_turn,45
+held-out vehicle,shape,random forest,left_turn,straight,27
+held-out vehicle,shape,random forest,left_turn,u_turn,17
+held-out vehicle,shape,random forest,right_turn,left_turn,54
+held-out vehicle,shape,random forest,right_turn,right_turn,207
+held-out vehicle,shape,random forest,right_turn,straight,55
+held-out vehicle,shape,random forest,right_turn,u_turn,4
+held-out vehicle,shape,random forest,straight,right_turn,39
+held-out vehicle,shape,random forest,straight,straight,281
+held-out vehicle,shape,random forest,u_turn,left_turn,99
+held-out vehicle,shape,random forest,u_turn,right_turn,23
+held-out vehicle,shape,random forest,u_turn,straight,37
+held-out vehicle,shape,random forest,u_turn,u_turn,161
+held-out vehicle,shape and level,logistic regression,left_turn,left_turn,52
+held-out vehicle,shape and level,logistic regression,left_turn,right_turn,8
+held-out vehicle,shape and level,logistic regression,left_turn,straight,3
+held-out vehicle,shape and level,logistic regression,left_turn,u_turn,1
+held-out vehicle,shape and level,logistic regression,right_turn,left_turn,9
+held-out vehicle,shape and level,logistic regression,right_turn,right_turn,23
+held-out vehicle,shape and level,logistic regression,right_turn,straight,32
+held-out vehicle,shape and level,logistic regression,straight,left_turn,4
+held-out vehicle,shape and level,logistic regression,straight,right_turn,4
+held-out vehicle,shape and level,logistic regression,straight,straight,56
+held-out vehicle,shape and level,logistic regression,u_turn,left_turn,27
+held-out vehicle,shape and level,logistic regression,u_turn,right_turn,8
+held-out vehicle,shape and level,logistic regression,u_turn,straight,20
+held-out vehicle,shape and level,logistic regression,u_turn,u_turn,9
+held-out vehicle,shape and level,random forest,left_turn,left_turn,229
+held-out vehicle,shape and level,random forest,left_turn,right_turn,53
+held-out vehicle,shape and level,random forest,left_turn,straight,29
+held-out vehicle,shape and level,random forest,left_turn,u_turn,9
+held-out vehicle,shape and level,random forest,right_turn,left_turn,55
+held-out vehicle,shape and level,random forest,right_turn,right_turn,198
+held-out vehicle,shape and level,random forest,right_turn,straight,55
+held-out vehicle,shape and level,random forest,right_turn,u_turn,12
+held-out vehicle,shape and level,random forest,straight,right_turn,40
+held-out vehicle,shape and level,random forest,straight,straight,280
+held-out vehicle,shape and level,random forest,u_turn,left_turn,116
+held-out vehicle,shape and level,random forest,u_turn,right_turn,25
+held-out vehicle,shape and level,random forest,u_turn,straight,40
+held-out vehicle,shape and level,random forest,u_turn,u_turn,139
+held-out vehicle and direction,shape,logistic regression,left_turn,left_turn,25
+held-out vehicle and direction,shape,logistic regression,left_turn,right_turn,10
+held-out vehicle and direction,shape,logistic regression,left_turn,straight,16
+held-out vehicle and direction,shape,logistic regression,left_turn,u_turn,13
+held-out vehicle and direction,shape,logistic regression,right_turn,left_turn,11
+held-out vehicle and direction,shape,logistic regression,right_turn,right_turn,22
+held-out vehicle and direction,shape,logistic regression,right_turn,straight,19
+held-out vehicle and direction,shape,logistic regression,right_turn,u_turn,12
+held-out vehicle and direction,shape,logistic regression,straight,right_turn,21
+held-out vehicle and direction,shape,logistic regression,straight,straight,43
+held-out vehicle and direction,shape,logistic regression,u_turn,left_turn,35
+held-out vehicle and direction,shape,logistic regression,u_turn,right_turn,8
+held-out vehicle and direction,shape,logistic regression,u_turn,straight,14
+held-out vehicle and direction,shape,logistic regression,u_turn,u_turn,7
+held-out vehicle and direction,shape,random forest,left_turn,left_turn,180
+held-out vehicle and direction,shape,random forest,left_turn,right_turn,45
+held-out vehicle and direction,shape,random forest,left_turn,straight,26
+held-out vehicle and direction,shape,random forest,left_turn,u_turn,69
+held-out vehicle and direction,shape,random forest,right_turn,left_turn,89
+held-out vehicle and direction,shape,random forest,right_turn,right_turn,160
+held-out vehicle and direction,shape,random forest,right_turn,straight,71
+held-out vehicle and direction,shape,random forest,straight,right_turn,47
+held-out vehicle and direction,shape,random forest,straight,straight,273
+held-out vehicle and direction,shape,random forest,u_turn,left_turn,216
+held-out vehicle and direction,shape,random forest,u_turn,right_turn,10
+held-out vehicle and direction,shape,random forest,u_turn,straight,28
+held-out vehicle and direction,shape,random forest,u_turn,u_turn,66
+held-out vehicle and direction,shape and level,logistic regression,left_turn,left_turn,35
+held-out vehicle and direction,shape and level,logistic regression,left_turn,right_turn,14
+held-out vehicle and direction,shape and level,logistic regression,left_turn,straight,14
+held-out vehicle and direction,shape and level,logistic regression,left_turn,u_turn,1
+held-out vehicle and direction,shape and level,logistic regression,right_turn,left_turn,11
+held-out vehicle and direction,shape and level,logistic regression,right_turn,right_turn,17
+held-out vehicle and direction,shape and level,logistic regression,right_turn,straight,33
+held-out vehicle and direction,shape and level,logistic regression,right_turn,u_turn,3
+held-out vehicle and direction,shape and level,logistic regression,straight,right_turn,16
+held-out vehicle and direction,shape and level,logistic regression,straight,straight,48
+held-out vehicle and direction,shape and level,logistic regression,u_turn,left_turn,25
+held-out vehicle and direction,shape and level,logistic regression,u_turn,right_turn,11
+held-out vehicle and direction,shape and level,logistic regression,u_turn,straight,20
+held-out vehicle and direction,shape and level,logistic regression,u_turn,u_turn,8
+held-out vehicle and direction,shape and level,random forest,left_turn,left_turn,182
+held-out vehicle and direction,shape and level,random forest,left_turn,right_turn,44
+held-out vehicle and direction,shape and level,random forest,left_turn,straight,23
+held-out vehicle and direction,shape and level,random forest,left_turn,u_turn,71
+held-out vehicle and direction,shape and level,random forest,right_turn,left_turn,82
+held-out vehicle and direction,shape and level,random forest,right_turn,right_turn,163
+held-out vehicle and direction,shape and level,random forest,right_turn,straight,75
+held-out vehicle and direction,shape and level,random forest,straight,right_turn,45
+held-out vehicle and direction,shape and level,random forest,straight,straight,275
+held-out vehicle and direction,shape and level,random forest,u_turn,left_turn,211
+held-out vehicle and direction,shape and level,random forest,u_turn,right_turn,11
+held-out vehicle and direction,shape and level,random forest,u_turn,straight,38
+held-out vehicle and direction,shape and level,random forest,u_turn,u_turn,60

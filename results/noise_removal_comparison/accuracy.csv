@@ -1,0 +1,721 @@
+method,protocol,model,vehicle,condition,accuracy,n_rows,difference,difference_low,difference_high
+as stored,held-out direction,logistic regression,fullsize_car,clutter_10mps,0.5625,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,clutter_2.5mps,0.5625,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,clutter_5mps,0.6250,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,clutter_7.5mps,0.5000,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,noise_+0dB,0.5000,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,noise_+10dB,0.6875,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,noise_+5dB,0.6875,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,noise_-5dB,0.5000,16,,,
+as stored,held-out direction,logistic regression,fullsize_car,noise levels together,0.5938,64,,,
+as stored,held-out direction,logistic regression,fullsize_car,all,0.5781,128,,,
+as stored,held-out direction,logistic regression,truck,clutter_10mps,0.5000,16,,,
+as stored,held-out direction,logistic regression,truck,clutter_2.5mps,0.5000,16,,,
+as stored,held-out direction,logistic regression,truck,clutter_5mps,0.5000,16,,,
+as stored,held-out direction,logistic regression,truck,clutter_7.5mps,0.5000,16,,,
+as stored,held-out direction,logistic regression,truck,noise_+0dB,0.6250,16,,,
+as stored,held-out direction,logistic regression,truck,noise_+10dB,0.5000,16,,,
+as stored,held-out direction,logistic regression,truck,noise_+5dB,0.5000,16,,,
+as stored,held-out direction,logistic regression,truck,noise_-5dB,0.6250,16,,,
+as stored,held-out direction,logistic regression,truck,noise levels together,0.5625,64,,,
+as stored,held-out direction,logistic regression,truck,all,0.5312,128,,,
+as stored,held-out direction,logistic regression,both,clutter_10mps,0.5312,32,,,
+as stored,held-out direction,logistic regression,both,clutter_2.5mps,0.5312,32,,,
+as stored,held-out direction,logistic regression,both,clutter_5mps,0.5625,32,,,
+as stored,held-out direction,logistic regression,both,clutter_7.5mps,0.5000,32,,,
+as stored,held-out direction,logistic regression,both,noise_+0dB,0.5625,32,,,
+as stored,held-out direction,logistic regression,both,noise_+10dB,0.5938,32,,,
+as stored,held-out direction,logistic regression,both,noise_+5dB,0.5938,32,,,
+as stored,held-out direction,logistic regression,both,noise_-5dB,0.5625,32,,,
+as stored,held-out direction,logistic regression,both,noise levels together,0.5781,128,,,
+as stored,held-out direction,logistic regression,both,all,0.5547,256,,,
+local Wiener,held-out direction,logistic regression,fullsize_car,clutter_10mps,0.5625,16,0.0000,-0.2500,0.2500
+local Wiener,held-out direction,logistic regression,fullsize_car,clutter_2.5mps,0.4375,16,-0.1250,-0.3125,0.0000
+local Wiener,held-out direction,logistic regression,fullsize_car,clutter_5mps,0.5625,16,-0.0625,-0.2500,0.1250
+local Wiener,held-out direction,logistic regression,fullsize_car,clutter_7.5mps,0.5625,16,0.0625,-0.1250,0.2500
+local Wiener,held-out direction,logistic regression,fullsize_car,noise_+0dB,0.4375,16,-0.0625,-0.2500,0.1250
+local Wiener,held-out direction,logistic regression,fullsize_car,noise_+10dB,0.6250,16,-0.0625,-0.1875,0.0000
+local Wiener,held-out direction,logistic regression,fullsize_car,noise_+5dB,0.5000,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out direction,logistic regression,fullsize_car,noise_-5dB,0.2500,16,-0.2500,-0.5625,0.0625
+local Wiener,held-out direction,logistic regression,fullsize_car,noise levels together,0.4531,64,-0.1406,-0.2656,-0.0156
+local Wiener,held-out direction,logistic regression,fullsize_car,all,0.4922,128,-0.0859,-0.2031,0.0234
+local Wiener,held-out direction,logistic regression,truck,clutter_10mps,0.3750,16,-0.1250,-0.3125,0.0000
+local Wiener,held-out direction,logistic regression,truck,clutter_2.5mps,0.3125,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out direction,logistic regression,truck,clutter_5mps,0.3125,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out direction,logistic regression,truck,clutter_7.5mps,0.3750,16,-0.1250,-0.3125,0.0000
+local Wiener,held-out direction,logistic regression,truck,noise_+0dB,0.4375,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out direction,logistic regression,truck,noise_+10dB,0.4375,16,-0.0625,-0.3125,0.1250
+local Wiener,held-out direction,logistic regression,truck,noise_+5dB,0.4375,16,-0.0625,-0.3125,0.1250
+local Wiener,held-out direction,logistic regression,truck,noise_-5dB,0.4375,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out direction,logistic regression,truck,noise levels together,0.4375,64,-0.1250,-0.3125,0.0312
+local Wiener,held-out direction,logistic regression,truck,all,0.3906,128,-0.1406,-0.3203,-0.0078
+local Wiener,held-out direction,logistic regression,both,clutter_10mps,0.4688,32,-0.0625,-0.2188,0.0938
+local Wiener,held-out direction,logistic regression,both,clutter_2.5mps,0.3750,32,-0.1562,-0.2812,-0.0617
+local Wiener,held-out direction,logistic regression,both,clutter_5mps,0.4375,32,-0.1250,-0.2812,0.0000
+local Wiener,held-out direction,logistic regression,both,clutter_7.5mps,0.4688,32,-0.0312,-0.1875,0.0938
+local Wiener,held-out direction,logistic regression,both,noise_+0dB,0.4375,32,-0.1250,-0.2812,0.0000
+local Wiener,held-out direction,logistic regression,both,noise_+10dB,0.5312,32,-0.0625,-0.1875,0.0625
+local Wiener,held-out direction,logistic regression,both,noise_+5dB,0.4688,32,-0.1250,-0.2812,0.0312
+local Wiener,held-out direction,logistic regression,both,noise_-5dB,0.3438,32,-0.2188,-0.4062,-0.0312
+local Wiener,held-out direction,logistic regression,both,noise levels together,0.4453,128,-0.1328,-0.2422,-0.0312
+local Wiener,held-out direction,logistic regression,both,all,0.4414,256,-0.1133,-0.2227,-0.0234
+"network, clean targets",held-out direction,logistic regression,fullsize_car,clutter_10mps,0.4375,16,-0.1250,-0.3750,0.1250
+"network, clean targets",held-out direction,logistic regression,fullsize_car,clutter_2.5mps,0.4375,16,-0.1250,-0.3125,0.0000
+"network, clean targets",held-out direction,logistic regression,fullsize_car,clutter_5mps,0.4375,16,-0.1875,-0.3750,0.0000
+"network, clean targets",held-out direction,logistic regression,fullsize_car,clutter_7.5mps,0.4375,16,-0.0625,-0.2500,0.1250
+"network, clean targets",held-out direction,logistic regression,fullsize_car,noise_+0dB,0.6875,16,0.1875,0.0000,0.3750
+"network, clean targets",held-out direction,logistic regression,fullsize_car,noise_+10dB,0.6875,16,0.0000,-0.1875,0.1875
+"network, clean targets",held-out direction,logistic regression,fullsize_car,noise_+5dB,0.6250,16,-0.0625,-0.2500,0.1250
+"network, clean targets",held-out direction,logistic regression,fullsize_car,noise_-5dB,0.5000,16,0.0000,-0.3141,0.3750
+"network, clean targets",held-out direction,logistic regression,fullsize_car,noise levels together,0.6250,64,0.0312,-0.0938,0.1562
+"network, clean targets",held-out direction,logistic regression,fullsize_car,all,0.5312,128,-0.0469,-0.1875,0.0781
+"network, clean targets",held-out direction,logistic regression,truck,clutter_10mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out direction,logistic regression,truck,clutter_2.5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out direction,logistic regression,truck,clutter_5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out direction,logistic regression,truck,clutter_7.5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out direction,logistic regression,truck,noise_+0dB,0.4375,16,-0.1875,-0.3750,0.0000
+"network, clean targets",held-out direction,logistic regression,truck,noise_+10dB,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out direction,logistic regression,truck,noise_+5dB,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out direction,logistic regression,truck,noise_-5dB,0.6250,16,0.0000,-0.1875,0.1875
+"network, clean targets",held-out direction,logistic regression,truck,noise levels together,0.4844,64,-0.0781,-0.1875,0.0156
+"network, clean targets",held-out direction,logistic regression,truck,all,0.4609,128,-0.0703,-0.1875,0.0078
+"network, clean targets",held-out direction,logistic regression,both,clutter_10mps,0.4375,32,-0.0938,-0.2188,0.0312
+"network, clean targets",held-out direction,logistic regression,both,clutter_2.5mps,0.4375,32,-0.0938,-0.1875,0.0000
+"network, clean targets",held-out direction,logistic regression,both,clutter_5mps,0.4375,32,-0.1250,-0.2500,-0.0312
+"network, clean targets",held-out direction,logistic regression,both,clutter_7.5mps,0.4375,32,-0.0625,-0.1875,0.0625
+"network, clean targets",held-out direction,logistic regression,both,noise_+0dB,0.5625,32,0.0000,-0.1562,0.1562
+"network, clean targets",held-out direction,logistic regression,both,noise_+10dB,0.5625,32,-0.0312,-0.1250,0.0625
+"network, clean targets",held-out direction,logistic regression,both,noise_+5dB,0.5312,32,-0.0625,-0.1875,0.0625
+"network, clean targets",held-out direction,logistic regression,both,noise_-5dB,0.5625,32,0.0000,-0.1875,0.1875
+"network, clean targets",held-out direction,logistic regression,both,noise levels together,0.5547,128,-0.0234,-0.1094,0.0547
+"network, clean targets",held-out direction,logistic regression,both,all,0.4961,256,-0.0586,-0.1446,0.0195
+"network, one recording",held-out direction,logistic regression,fullsize_car,clutter_10mps,0.5625,16,0.0000,-0.3125,0.3125
+"network, one recording",held-out direction,logistic regression,fullsize_car,clutter_2.5mps,0.5000,16,-0.0625,-0.2500,0.1250
+"network, one recording",held-out direction,logistic regression,fullsize_car,clutter_5mps,0.6875,16,0.0625,-0.1250,0.2500
+"network, one recording",held-out direction,logistic regression,fullsize_car,clutter_7.5mps,0.5625,16,0.0625,-0.1875,0.3125
+"network, one recording",held-out direction,logistic regression,fullsize_car,noise_+0dB,0.6875,16,0.1875,0.0000,0.3750
+"network, one recording",held-out direction,logistic regression,fullsize_car,noise_+10dB,0.6875,16,0.0000,-0.1875,0.1875
+"network, one recording",held-out direction,logistic regression,fullsize_car,noise_+5dB,0.6250,16,-0.0625,-0.3125,0.1875
+"network, one recording",held-out direction,logistic regression,fullsize_car,noise_-5dB,0.4375,16,-0.0625,-0.3125,0.1875
+"network, one recording",held-out direction,logistic regression,fullsize_car,noise levels together,0.6094,64,0.0156,-0.0938,0.1250
+"network, one recording",held-out direction,logistic regression,fullsize_car,all,0.5938,128,0.0156,-0.1172,0.1641
+"network, one recording",held-out direction,logistic regression,truck,clutter_10mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out direction,logistic regression,truck,clutter_2.5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out direction,logistic regression,truck,clutter_5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out direction,logistic regression,truck,clutter_7.5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out direction,logistic regression,truck,noise_+0dB,0.5000,16,-0.1250,-0.3125,0.0000
+"network, one recording",held-out direction,logistic regression,truck,noise_+10dB,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out direction,logistic regression,truck,noise_+5dB,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out direction,logistic regression,truck,noise_-5dB,0.5625,16,-0.0625,-0.2500,0.1250
+"network, one recording",held-out direction,logistic regression,truck,noise levels together,0.4844,64,-0.0781,-0.2188,0.0156
+"network, one recording",held-out direction,logistic regression,truck,all,0.4609,128,-0.0703,-0.2031,0.0078
+"network, one recording",held-out direction,logistic regression,both,clutter_10mps,0.5000,32,-0.0312,-0.1875,0.1250
+"network, one recording",held-out direction,logistic regression,both,clutter_2.5mps,0.4688,32,-0.0625,-0.1875,0.0625
+"network, one recording",held-out direction,logistic regression,both,clutter_5mps,0.5625,32,0.0000,-0.1250,0.1250
+"network, one recording",held-out direction,logistic regression,both,clutter_7.5mps,0.5000,32,0.0000,-0.1562,0.1562
+"network, one recording",held-out direction,logistic regression,both,noise_+0dB,0.5938,32,0.0312,-0.0938,0.1562
+"network, one recording",held-out direction,logistic regression,both,noise_+10dB,0.5625,32,-0.0312,-0.1250,0.0625
+"network, one recording",held-out direction,logistic regression,both,noise_+5dB,0.5312,32,-0.0625,-0.2188,0.0938
+"network, one recording",held-out direction,logistic regression,both,noise_-5dB,0.5000,32,-0.0625,-0.2188,0.1250
+"network, one recording",held-out direction,logistic regression,both,noise levels together,0.5469,128,-0.0312,-0.1250,0.0469
+"network, one recording",held-out direction,logistic regression,both,all,0.5273,256,-0.0273,-0.1250,0.0586
+as stored,held-out direction,random forest,fullsize_car,clutter_10mps,0.5750,16,,,
+as stored,held-out direction,random forest,fullsize_car,clutter_2.5mps,0.5500,16,,,
+as stored,held-out direction,random forest,fullsize_car,clutter_5mps,0.6625,16,,,
+as stored,held-out direction,random forest,fullsize_car,clutter_7.5mps,0.6375,16,,,
+as stored,held-out direction,random forest,fullsize_car,noise_+0dB,0.6750,16,,,
+as stored,held-out direction,random forest,fullsize_car,noise_+10dB,0.6375,16,,,
+as stored,held-out direction,random forest,fullsize_car,noise_+5dB,0.5750,16,,,
+as stored,held-out direction,random forest,fullsize_car,noise_-5dB,0.3125,16,,,
+as stored,held-out direction,random forest,fullsize_car,noise levels together,0.5500,64,,,
+as stored,held-out direction,random forest,fullsize_car,all,0.5781,128,,,
+as stored,held-out direction,random forest,truck,clutter_10mps,0.6375,16,,,
+as stored,held-out direction,random forest,truck,clutter_2.5mps,0.6375,16,,,
+as stored,held-out direction,random forest,truck,clutter_5mps,0.6375,16,,,
+as stored,held-out direction,random forest,truck,clutter_7.5mps,0.6375,16,,,
+as stored,held-out direction,random forest,truck,noise_+0dB,0.6875,16,,,
+as stored,held-out direction,random forest,truck,noise_+10dB,0.6375,16,,,
+as stored,held-out direction,random forest,truck,noise_+5dB,0.6250,16,,,
+as stored,held-out direction,random forest,truck,noise_-5dB,0.6500,16,,,
+as stored,held-out direction,random forest,truck,noise levels together,0.6500,64,,,
+as stored,held-out direction,random forest,truck,all,0.6438,128,,,
+as stored,held-out direction,random forest,both,clutter_10mps,0.6062,32,,,
+as stored,held-out direction,random forest,both,clutter_2.5mps,0.5938,32,,,
+as stored,held-out direction,random forest,both,clutter_5mps,0.6500,32,,,
+as stored,held-out direction,random forest,both,clutter_7.5mps,0.6375,32,,,
+as stored,held-out direction,random forest,both,noise_+0dB,0.6812,32,,,
+as stored,held-out direction,random forest,both,noise_+10dB,0.6375,32,,,
+as stored,held-out direction,random forest,both,noise_+5dB,0.6000,32,,,
+as stored,held-out direction,random forest,both,noise_-5dB,0.4813,32,,,
+as stored,held-out direction,random forest,both,noise levels together,0.6000,128,,,
+as stored,held-out direction,random forest,both,all,0.6109,256,,,
+local Wiener,held-out direction,random forest,fullsize_car,clutter_10mps,0.6250,16,0.0500,-0.1125,0.2375
+local Wiener,held-out direction,random forest,fullsize_car,clutter_2.5mps,0.6250,16,0.0750,0.0000,0.2000
+local Wiener,held-out direction,random forest,fullsize_car,clutter_5mps,0.7250,16,0.0625,-0.0250,0.2000
+local Wiener,held-out direction,random forest,fullsize_car,clutter_7.5mps,0.6500,16,0.0125,-0.1750,0.2000
+local Wiener,held-out direction,random forest,fullsize_car,noise_+0dB,0.5625,16,-0.1125,-0.3000,0.0250
+local Wiener,held-out direction,random forest,fullsize_car,noise_+10dB,0.7250,16,0.0875,-0.1250,0.3000
+local Wiener,held-out direction,random forest,fullsize_car,noise_+5dB,0.6125,16,0.0375,-0.2250,0.3125
+local Wiener,held-out direction,random forest,fullsize_car,noise_-5dB,0.2125,16,-0.1000,-0.3500,0.1375
+local Wiener,held-out direction,random forest,fullsize_car,noise levels together,0.5281,64,-0.0219,-0.1719,0.1313
+local Wiener,held-out direction,random forest,fullsize_car,all,0.5922,128,0.0141,-0.0984,0.1485
+local Wiener,held-out direction,random forest,truck,clutter_10mps,0.5125,16,-0.1250,-0.3000,0.0250
+local Wiener,held-out direction,random forest,truck,clutter_2.5mps,0.5000,16,-0.1375,-0.3250,0.0125
+local Wiener,held-out direction,random forest,truck,clutter_5mps,0.5250,16,-0.1125,-0.2875,0.0250
+local Wiener,held-out direction,random forest,truck,clutter_7.5mps,0.5250,16,-0.1125,-0.2875,0.0250
+local Wiener,held-out direction,random forest,truck,noise_+0dB,0.6250,16,-0.0625,-0.2375,0.0875
+local Wiener,held-out direction,random forest,truck,noise_+10dB,0.5500,16,-0.0875,-0.2500,0.0500
+local Wiener,held-out direction,random forest,truck,noise_+5dB,0.6125,16,-0.0125,-0.1500,0.1125
+local Wiener,held-out direction,random forest,truck,noise_-5dB,0.6125,16,-0.0375,-0.1375,0.0500
+local Wiener,held-out direction,random forest,truck,noise levels together,0.6000,64,-0.0500,-0.1719,0.0531
+local Wiener,held-out direction,random forest,truck,all,0.5578,128,-0.0859,-0.2250,0.0297
+local Wiener,held-out direction,random forest,both,clutter_10mps,0.5687,32,-0.0375,-0.1563,0.0813
+local Wiener,held-out direction,random forest,both,clutter_2.5mps,0.5625,32,-0.0313,-0.1437,0.0752
+local Wiener,held-out direction,random forest,both,clutter_5mps,0.6250,32,-0.0250,-0.1313,0.0812
+local Wiener,held-out direction,random forest,both,clutter_7.5mps,0.5875,32,-0.0500,-0.1750,0.0750
+local Wiener,held-out direction,random forest,both,noise_+0dB,0.5938,32,-0.0875,-0.2125,0.0187
+local Wiener,held-out direction,random forest,both,noise_+10dB,0.6375,32,-0.0000,-0.1375,0.1375
+local Wiener,held-out direction,random forest,both,noise_+5dB,0.6125,32,0.0125,-0.1437,0.1688
+local Wiener,held-out direction,random forest,both,noise_-5dB,0.4125,32,-0.0688,-0.2000,0.0564
+local Wiener,held-out direction,random forest,both,noise levels together,0.5641,128,-0.0359,-0.1328,0.0579
+local Wiener,held-out direction,random forest,both,all,0.5750,256,-0.0359,-0.1305,0.0555
+"network, clean targets",held-out direction,random forest,fullsize_car,clutter_10mps,0.5500,16,-0.0250,-0.1500,0.0625
+"network, clean targets",held-out direction,random forest,fullsize_car,clutter_2.5mps,0.5125,16,-0.0375,-0.1500,0.0375
+"network, clean targets",held-out direction,random forest,fullsize_car,clutter_5mps,0.5750,16,-0.0875,-0.2250,0.0125
+"network, clean targets",held-out direction,random forest,fullsize_car,clutter_7.5mps,0.6000,16,-0.0375,-0.1500,0.0500
+"network, clean targets",held-out direction,random forest,fullsize_car,noise_+0dB,0.6875,16,0.0125,0.0000,0.0375
+"network, clean targets",held-out direction,random forest,fullsize_car,noise_+10dB,0.6375,16,-0.0000,-0.1628,0.1753
+"network, clean targets",held-out direction,random forest,fullsize_car,noise_+5dB,0.6125,16,0.0375,-0.1625,0.2500
+"network, clean targets",held-out direction,random forest,fullsize_car,noise_-5dB,0.4375,16,0.1250,-0.1125,0.3625
+"network, clean targets",held-out direction,random forest,fullsize_car,noise levels together,0.5938,64,0.0437,-0.0719,0.1782
+"network, clean targets",held-out direction,random forest,fullsize_car,all,0.5766,128,-0.0016,-0.0985,0.0907
+"network, clean targets",held-out direction,random forest,truck,clutter_10mps,0.6250,16,-0.0125,-0.0875,0.0375
+"network, clean targets",held-out direction,random forest,truck,clutter_2.5mps,0.6125,16,-0.0250,-0.0875,0.0250
+"network, clean targets",held-out direction,random forest,truck,clutter_5mps,0.6125,16,-0.0250,-0.0875,0.0250
+"network, clean targets",held-out direction,random forest,truck,clutter_7.5mps,0.6125,16,-0.0250,-0.0875,0.0250
+"network, clean targets",held-out direction,random forest,truck,noise_+0dB,0.6500,16,-0.0375,-0.1625,0.0625
+"network, clean targets",held-out direction,random forest,truck,noise_+10dB,0.6250,16,-0.0125,-0.0875,0.0375
+"network, clean targets",held-out direction,random forest,truck,noise_+5dB,0.6375,16,0.0125,-0.0750,0.1125
+"network, clean targets",held-out direction,random forest,truck,noise_-5dB,0.6875,16,0.0375,-0.1378,0.2250
+"network, clean targets",held-out direction,random forest,truck,noise levels together,0.6500,64,0.0000,-0.0906,0.0844
+"network, clean targets",held-out direction,random forest,truck,all,0.6328,128,-0.0109,-0.0813,0.0516
+"network, clean targets",held-out direction,random forest,both,clutter_10mps,0.5875,32,-0.0188,-0.0813,0.0375
+"network, clean targets",held-out direction,random forest,both,clutter_2.5mps,0.5625,32,-0.0312,-0.0938,0.0188
+"network, clean targets",held-out direction,random forest,both,clutter_5mps,0.5938,32,-0.0563,-0.1313,0.0063
+"network, clean targets",held-out direction,random forest,both,clutter_7.5mps,0.6062,32,-0.0312,-0.0938,0.0250
+"network, clean targets",held-out direction,random forest,both,noise_+0dB,0.6687,32,-0.0125,-0.0813,0.0375
+"network, clean targets",held-out direction,random forest,both,noise_+10dB,0.6312,32,-0.0062,-0.1000,0.0875
+"network, clean targets",held-out direction,random forest,both,noise_+5dB,0.6250,32,0.0250,-0.0875,0.1437
+"network, clean targets",held-out direction,random forest,both,noise_-5dB,0.5625,32,0.0813,-0.0688,0.2439
+"network, clean targets",held-out direction,random forest,both,noise levels together,0.6219,128,0.0219,-0.0531,0.1016
+"network, clean targets",held-out direction,random forest,both,all,0.6047,256,-0.0062,-0.0648,0.0500
+"network, one recording",held-out direction,random forest,fullsize_car,clutter_10mps,0.5750,16,-0.0000,-0.1375,0.1375
+"network, one recording",held-out direction,random forest,fullsize_car,clutter_2.5mps,0.5250,16,-0.0250,-0.1500,0.0750
+"network, one recording",held-out direction,random forest,fullsize_car,clutter_5mps,0.6375,16,-0.0250,-0.1500,0.0750
+"network, one recording",held-out direction,random forest,fullsize_car,clutter_7.5mps,0.5875,16,-0.0500,-0.2125,0.1000
+"network, one recording",held-out direction,random forest,fullsize_car,noise_+0dB,0.5750,16,-0.1000,-0.2125,0.0000
+"network, one recording",held-out direction,random forest,fullsize_car,noise_+10dB,0.6000,16,-0.0375,-0.2125,0.1375
+"network, one recording",held-out direction,random forest,fullsize_car,noise_+5dB,0.6000,16,0.0250,-0.2125,0.2500
+"network, one recording",held-out direction,random forest,fullsize_car,noise_-5dB,0.4250,16,0.1125,-0.1125,0.3500
+"network, one recording",held-out direction,random forest,fullsize_car,noise levels together,0.5500,64,0.0000,-0.1188,0.1312
+"network, one recording",held-out direction,random forest,fullsize_car,all,0.5656,128,-0.0125,-0.1172,0.1000
+"network, one recording",held-out direction,random forest,truck,clutter_10mps,0.6125,16,-0.0250,-0.1375,0.0750
+"network, one recording",held-out direction,random forest,truck,clutter_2.5mps,0.6250,16,-0.0125,-0.1000,0.0750
+"network, one recording",held-out direction,random forest,truck,clutter_5mps,0.6125,16,-0.0250,-0.1375,0.0750
+"network, one recording",held-out direction,random forest,truck,clutter_7.5mps,0.6125,16,-0.0250,-0.1375,0.0750
+"network, one recording",held-out direction,random forest,truck,noise_+0dB,0.6500,16,-0.0375,-0.1625,0.0625
+"network, one recording",held-out direction,random forest,truck,noise_+10dB,0.6125,16,-0.0250,-0.1375,0.0750
+"network, one recording",held-out direction,random forest,truck,noise_+5dB,0.6125,16,-0.0125,-0.1375,0.1000
+"network, one recording",held-out direction,random forest,truck,noise_-5dB,0.6875,16,0.0375,-0.1250,0.2250
+"network, one recording",held-out direction,random forest,truck,noise levels together,0.6406,64,-0.0094,-0.1063,0.0844
+"network, one recording",held-out direction,random forest,truck,all,0.6281,128,-0.0156,-0.1141,0.0719
+"network, one recording",held-out direction,random forest,both,clutter_10mps,0.5938,32,-0.0125,-0.0938,0.0688
+"network, one recording",held-out direction,random forest,both,clutter_2.5mps,0.5750,32,-0.0188,-0.0875,0.0500
+"network, one recording",held-out direction,random forest,both,clutter_5mps,0.6250,32,-0.0250,-0.1000,0.0500
+"network, one recording",held-out direction,random forest,both,clutter_7.5mps,0.6000,32,-0.0375,-0.1314,0.0500
+"network, one recording",held-out direction,random forest,both,noise_+0dB,0.6125,32,-0.0688,-0.1500,0.0062
+"network, one recording",held-out direction,random forest,both,noise_+10dB,0.6062,32,-0.0312,-0.1375,0.0687
+"network, one recording",held-out direction,random forest,both,noise_+5dB,0.6062,32,0.0062,-0.1187,0.1313
+"network, one recording",held-out direction,random forest,both,noise_-5dB,0.5563,32,0.0750,-0.0688,0.2250
+"network, one recording",held-out direction,random forest,both,noise levels together,0.5953,128,-0.0047,-0.0828,0.0734
+"network, one recording",held-out direction,random forest,both,all,0.5969,256,-0.0141,-0.0852,0.0555
+as stored,held-out vehicle,logistic regression,fullsize_car,clutter_10mps,0.5625,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,clutter_2.5mps,0.5625,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,clutter_5mps,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,clutter_7.5mps,0.5625,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,noise_+0dB,0.5000,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,noise_+10dB,0.6875,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,noise_+5dB,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,noise_-5dB,0.3125,16,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,noise levels together,0.5312,64,,,
+as stored,held-out vehicle,logistic regression,fullsize_car,all,0.5547,128,,,
+as stored,held-out vehicle,logistic regression,truck,clutter_10mps,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,truck,clutter_2.5mps,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,truck,clutter_5mps,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,truck,clutter_7.5mps,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,truck,noise_+0dB,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,truck,noise_+10dB,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,truck,noise_+5dB,0.6250,16,,,
+as stored,held-out vehicle,logistic regression,truck,noise_-5dB,0.7500,16,,,
+as stored,held-out vehicle,logistic regression,truck,noise levels together,0.6562,64,,,
+as stored,held-out vehicle,logistic regression,truck,all,0.6406,128,,,
+as stored,held-out vehicle,logistic regression,both,clutter_10mps,0.5938,32,,,
+as stored,held-out vehicle,logistic regression,both,clutter_2.5mps,0.5938,32,,,
+as stored,held-out vehicle,logistic regression,both,clutter_5mps,0.6250,32,,,
+as stored,held-out vehicle,logistic regression,both,clutter_7.5mps,0.5938,32,,,
+as stored,held-out vehicle,logistic regression,both,noise_+0dB,0.5625,32,,,
+as stored,held-out vehicle,logistic regression,both,noise_+10dB,0.6562,32,,,
+as stored,held-out vehicle,logistic regression,both,noise_+5dB,0.6250,32,,,
+as stored,held-out vehicle,logistic regression,both,noise_-5dB,0.5312,32,,,
+as stored,held-out vehicle,logistic regression,both,noise levels together,0.5938,128,,,
+as stored,held-out vehicle,logistic regression,both,all,0.5977,256,,,
+local Wiener,held-out vehicle,logistic regression,fullsize_car,clutter_10mps,0.6250,16,0.0625,0.0000,0.1875
+local Wiener,held-out vehicle,logistic regression,fullsize_car,clutter_2.5mps,0.6250,16,0.0625,0.0000,0.1875
+local Wiener,held-out vehicle,logistic regression,fullsize_car,clutter_5mps,0.6250,16,0.0000,0.0000,0.0000
+local Wiener,held-out vehicle,logistic regression,fullsize_car,clutter_7.5mps,0.5625,16,0.0000,0.0000,0.0000
+local Wiener,held-out vehicle,logistic regression,fullsize_car,noise_+0dB,0.4375,16,-0.0625,-0.1875,0.0000
+local Wiener,held-out vehicle,logistic regression,fullsize_car,noise_+10dB,0.6250,16,-0.0625,-0.3125,0.1875
+local Wiener,held-out vehicle,logistic regression,fullsize_car,noise_+5dB,0.5625,16,-0.0625,-0.3125,0.1875
+local Wiener,held-out vehicle,logistic regression,fullsize_car,noise_-5dB,0.1875,16,-0.1250,-0.3750,0.1250
+local Wiener,held-out vehicle,logistic regression,fullsize_car,noise levels together,0.4531,64,-0.0781,-0.2188,0.0625
+local Wiener,held-out vehicle,logistic regression,fullsize_car,all,0.5312,128,-0.0234,-0.0938,0.0469
+local Wiener,held-out vehicle,logistic regression,truck,clutter_10mps,0.6875,16,0.0625,-0.1875,0.3125
+local Wiener,held-out vehicle,logistic regression,truck,clutter_2.5mps,0.6250,16,0.0000,-0.3125,0.3125
+local Wiener,held-out vehicle,logistic regression,truck,clutter_5mps,0.6250,16,0.0000,-0.3125,0.3125
+local Wiener,held-out vehicle,logistic regression,truck,clutter_7.5mps,0.6250,16,0.0000,-0.3125,0.3125
+local Wiener,held-out vehicle,logistic regression,truck,noise_+0dB,0.7500,16,0.1250,-0.1250,0.3750
+local Wiener,held-out vehicle,logistic regression,truck,noise_+10dB,0.5625,16,-0.0625,-0.3141,0.1875
+local Wiener,held-out vehicle,logistic regression,truck,noise_+5dB,0.6250,16,0.0000,-0.3125,0.3125
+local Wiener,held-out vehicle,logistic regression,truck,noise_-5dB,0.8125,16,0.0625,-0.1875,0.3125
+local Wiener,held-out vehicle,logistic regression,truck,noise levels together,0.6875,64,0.0312,-0.2188,0.2812
+local Wiener,held-out vehicle,logistic regression,truck,all,0.6641,128,0.0234,-0.2422,0.2891
+local Wiener,held-out vehicle,logistic regression,both,clutter_10mps,0.6562,32,0.0625,-0.0625,0.2188
+local Wiener,held-out vehicle,logistic regression,both,clutter_2.5mps,0.6250,32,0.0312,-0.1250,0.1875
+local Wiener,held-out vehicle,logistic regression,both,clutter_5mps,0.6250,32,0.0000,-0.1562,0.1562
+local Wiener,held-out vehicle,logistic regression,both,clutter_7.5mps,0.5938,32,0.0000,-0.1562,0.1562
+local Wiener,held-out vehicle,logistic regression,both,noise_+0dB,0.5938,32,0.0312,-0.0938,0.1562
+local Wiener,held-out vehicle,logistic regression,both,noise_+10dB,0.5938,32,-0.0625,-0.2500,0.1250
+local Wiener,held-out vehicle,logistic regression,both,noise_+5dB,0.5938,32,-0.0312,-0.2188,0.1875
+local Wiener,held-out vehicle,logistic regression,both,noise_-5dB,0.5000,32,-0.0312,-0.2188,0.1562
+local Wiener,held-out vehicle,logistic regression,both,noise levels together,0.5703,128,-0.0234,-0.1562,0.1172
+local Wiener,held-out vehicle,logistic regression,both,all,0.5977,256,0.0000,-0.1328,0.1406
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,clutter_10mps,0.5625,16,0.0000,-0.1875,0.1875
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,clutter_2.5mps,0.5000,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,clutter_5mps,0.5625,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,clutter_7.5mps,0.5625,16,0.0000,-0.1875,0.1875
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,noise_+0dB,0.5625,16,0.0625,0.0000,0.1875
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,noise_+10dB,0.6250,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,noise_+5dB,0.5625,16,-0.0625,-0.2500,0.1250
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,noise_-5dB,0.4375,16,0.1250,0.0000,0.3125
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,noise levels together,0.5469,64,0.0156,-0.0781,0.0938
+"network, clean targets",held-out vehicle,logistic regression,fullsize_car,all,0.5469,128,-0.0078,-0.0781,0.0547
+"network, clean targets",held-out vehicle,logistic regression,truck,clutter_10mps,0.6875,16,0.0625,-0.1250,0.2500
+"network, clean targets",held-out vehicle,logistic regression,truck,clutter_2.5mps,0.6875,16,0.0625,-0.1250,0.2500
+"network, clean targets",held-out vehicle,logistic regression,truck,clutter_5mps,0.6875,16,0.0625,-0.1250,0.2500
+"network, clean targets",held-out vehicle,logistic regression,truck,clutter_7.5mps,0.6875,16,0.0625,-0.1250,0.2500
+"network, clean targets",held-out vehicle,logistic regression,truck,noise_+0dB,0.8125,16,0.1875,0.0000,0.3750
+"network, clean targets",held-out vehicle,logistic regression,truck,noise_+10dB,0.6875,16,0.0625,-0.1250,0.2500
+"network, clean targets",held-out vehicle,logistic regression,truck,noise_+5dB,0.6875,16,0.0625,-0.1250,0.2500
+"network, clean targets",held-out vehicle,logistic regression,truck,noise_-5dB,0.8125,16,0.0625,-0.1250,0.2500
+"network, clean targets",held-out vehicle,logistic regression,truck,noise levels together,0.7500,64,0.0938,-0.0781,0.2969
+"network, clean targets",held-out vehicle,logistic regression,truck,all,0.7188,128,0.0781,-0.1094,0.2734
+"network, clean targets",held-out vehicle,logistic regression,both,clutter_10mps,0.6250,32,0.0312,-0.0938,0.1562
+"network, clean targets",held-out vehicle,logistic regression,both,clutter_2.5mps,0.5938,32,0.0000,-0.1250,0.1250
+"network, clean targets",held-out vehicle,logistic regression,both,clutter_5mps,0.6250,32,0.0000,-0.1250,0.1250
+"network, clean targets",held-out vehicle,logistic regression,both,clutter_7.5mps,0.6250,32,0.0312,-0.0938,0.1562
+"network, clean targets",held-out vehicle,logistic regression,both,noise_+0dB,0.6875,32,0.1250,0.0312,0.2500
+"network, clean targets",held-out vehicle,logistic regression,both,noise_+10dB,0.6562,32,0.0000,-0.1250,0.1250
+"network, clean targets",held-out vehicle,logistic regression,both,noise_+5dB,0.6250,32,0.0000,-0.1562,0.1562
+"network, clean targets",held-out vehicle,logistic regression,both,noise_-5dB,0.6250,32,0.0938,-0.0312,0.2188
+"network, clean targets",held-out vehicle,logistic regression,both,noise levels together,0.6484,128,0.0547,-0.0391,0.1719
+"network, clean targets",held-out vehicle,logistic regression,both,all,0.6328,256,0.0352,-0.0664,0.1445
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,clutter_10mps,0.5625,16,0.0000,0.0000,0.0000
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,clutter_2.5mps,0.5625,16,0.0000,0.0000,0.0000
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,clutter_5mps,0.6250,16,0.0000,0.0000,0.0000
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,clutter_7.5mps,0.6250,16,0.0625,0.0000,0.1875
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,noise_+0dB,0.5000,16,0.0000,0.0000,0.0000
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,noise_+10dB,0.6250,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,noise_+5dB,0.5625,16,-0.0625,-0.2500,0.1250
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,noise_-5dB,0.4375,16,0.1250,-0.1250,0.3750
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,noise levels together,0.5312,64,0.0000,-0.0781,0.0781
+"network, one recording",held-out vehicle,logistic regression,fullsize_car,all,0.5625,128,0.0078,-0.0391,0.0547
+"network, one recording",held-out vehicle,logistic regression,truck,clutter_10mps,0.7500,16,0.1250,0.0000,0.3125
+"network, one recording",held-out vehicle,logistic regression,truck,clutter_2.5mps,0.7500,16,0.1250,0.0000,0.3125
+"network, one recording",held-out vehicle,logistic regression,truck,clutter_5mps,0.7500,16,0.1250,0.0000,0.3125
+"network, one recording",held-out vehicle,logistic regression,truck,clutter_7.5mps,0.7500,16,0.1250,0.0000,0.3125
+"network, one recording",held-out vehicle,logistic regression,truck,noise_+0dB,0.7500,16,0.1250,0.0000,0.3125
+"network, one recording",held-out vehicle,logistic regression,truck,noise_+10dB,0.7500,16,0.1250,0.0000,0.3125
+"network, one recording",held-out vehicle,logistic regression,truck,noise_+5dB,0.7500,16,0.1250,0.0000,0.3125
+"network, one recording",held-out vehicle,logistic regression,truck,noise_-5dB,0.8125,16,0.0625,-0.1250,0.2500
+"network, one recording",held-out vehicle,logistic regression,truck,noise levels together,0.7656,64,0.1094,-0.0312,0.2969
+"network, one recording",held-out vehicle,logistic regression,truck,all,0.7578,128,0.1172,-0.0156,0.3047
+"network, one recording",held-out vehicle,logistic regression,both,clutter_10mps,0.6562,32,0.0625,0.0000,0.1562
+"network, one recording",held-out vehicle,logistic regression,both,clutter_2.5mps,0.6562,32,0.0625,0.0000,0.1562
+"network, one recording",held-out vehicle,logistic regression,both,clutter_5mps,0.6875,32,0.0625,0.0000,0.1562
+"network, one recording",held-out vehicle,logistic regression,both,clutter_7.5mps,0.6875,32,0.0938,0.0000,0.1875
+"network, one recording",held-out vehicle,logistic regression,both,noise_+0dB,0.6250,32,0.0625,0.0000,0.1562
+"network, one recording",held-out vehicle,logistic regression,both,noise_+10dB,0.6875,32,0.0312,-0.0625,0.1562
+"network, one recording",held-out vehicle,logistic regression,both,noise_+5dB,0.6562,32,0.0312,-0.0938,0.1875
+"network, one recording",held-out vehicle,logistic regression,both,noise_-5dB,0.6250,32,0.0938,-0.0625,0.2500
+"network, one recording",held-out vehicle,logistic regression,both,noise levels together,0.6484,128,0.0547,-0.0312,0.1641
+"network, one recording",held-out vehicle,logistic regression,both,all,0.6602,256,0.0625,-0.0117,0.1602
+as stored,held-out vehicle,random forest,fullsize_car,clutter_10mps,0.6375,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,clutter_2.5mps,0.7000,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,clutter_5mps,0.7500,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,clutter_7.5mps,0.6250,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,noise_+0dB,0.5250,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,noise_+10dB,0.7125,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,noise_+5dB,0.7875,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,noise_-5dB,0.3750,16,,,
+as stored,held-out vehicle,random forest,fullsize_car,noise levels together,0.6000,64,,,
+as stored,held-out vehicle,random forest,fullsize_car,all,0.6391,128,,,
+as stored,held-out vehicle,random forest,truck,clutter_10mps,0.6875,16,,,
+as stored,held-out vehicle,random forest,truck,clutter_2.5mps,0.6875,16,,,
+as stored,held-out vehicle,random forest,truck,clutter_5mps,0.6875,16,,,
+as stored,held-out vehicle,random forest,truck,clutter_7.5mps,0.6875,16,,,
+as stored,held-out vehicle,random forest,truck,noise_+0dB,0.8000,16,,,
+as stored,held-out vehicle,random forest,truck,noise_+10dB,0.6875,16,,,
+as stored,held-out vehicle,random forest,truck,noise_+5dB,0.6875,16,,,
+as stored,held-out vehicle,random forest,truck,noise_-5dB,0.8875,16,,,
+as stored,held-out vehicle,random forest,truck,noise levels together,0.7656,64,,,
+as stored,held-out vehicle,random forest,truck,all,0.7266,128,,,
+as stored,held-out vehicle,random forest,both,clutter_10mps,0.6625,32,,,
+as stored,held-out vehicle,random forest,both,clutter_2.5mps,0.6937,32,,,
+as stored,held-out vehicle,random forest,both,clutter_5mps,0.7188,32,,,
+as stored,held-out vehicle,random forest,both,clutter_7.5mps,0.6562,32,,,
+as stored,held-out vehicle,random forest,both,noise_+0dB,0.6625,32,,,
+as stored,held-out vehicle,random forest,both,noise_+10dB,0.7000,32,,,
+as stored,held-out vehicle,random forest,both,noise_+5dB,0.7375,32,,,
+as stored,held-out vehicle,random forest,both,noise_-5dB,0.6312,32,,,
+as stored,held-out vehicle,random forest,both,noise levels together,0.6828,128,,,
+as stored,held-out vehicle,random forest,both,all,0.6828,256,,,
+local Wiener,held-out vehicle,random forest,fullsize_car,clutter_10mps,0.6875,16,0.0500,-0.0375,0.1750
+local Wiener,held-out vehicle,random forest,fullsize_car,clutter_2.5mps,0.7125,16,0.0125,-0.1000,0.1250
+local Wiener,held-out vehicle,random forest,fullsize_car,clutter_5mps,0.7500,16,0.0000,-0.0875,0.1000
+local Wiener,held-out vehicle,random forest,fullsize_car,clutter_7.5mps,0.6375,16,0.0125,-0.0500,0.0875
+local Wiener,held-out vehicle,random forest,fullsize_car,noise_+0dB,0.6250,16,0.1000,0.0000,0.2500
+local Wiener,held-out vehicle,random forest,fullsize_car,noise_+10dB,0.8750,16,0.1625,-0.0625,0.3881
+local Wiener,held-out vehicle,random forest,fullsize_car,noise_+5dB,0.6625,16,-0.1250,-0.4125,0.1500
+local Wiener,held-out vehicle,random forest,fullsize_car,noise_-5dB,0.3125,16,-0.0625,-0.3125,0.1750
+local Wiener,held-out vehicle,random forest,fullsize_car,noise levels together,0.6188,64,0.0188,-0.1125,0.1531
+local Wiener,held-out vehicle,random forest,fullsize_car,all,0.6578,128,0.0188,-0.0672,0.1125
+local Wiener,held-out vehicle,random forest,truck,clutter_10mps,0.6750,16,-0.0125,-0.0375,0.0000
+local Wiener,held-out vehicle,random forest,truck,clutter_2.5mps,0.6625,16,-0.0250,-0.0750,0.0000
+local Wiener,held-out vehicle,random forest,truck,clutter_5mps,0.6750,16,-0.0125,-0.0375,0.0000
+local Wiener,held-out vehicle,random forest,truck,clutter_7.5mps,0.6625,16,-0.0250,-0.0750,0.0000
+local Wiener,held-out vehicle,random forest,truck,noise_+0dB,0.8125,16,0.0125,-0.1125,0.1500
+local Wiener,held-out vehicle,random forest,truck,noise_+10dB,0.6875,16,0.0000,0.0000,0.0000
+local Wiener,held-out vehicle,random forest,truck,noise_+5dB,0.7000,16,0.0125,0.0000,0.0375
+local Wiener,held-out vehicle,random forest,truck,noise_-5dB,0.8625,16,-0.0250,-0.1125,0.0375
+local Wiener,held-out vehicle,random forest,truck,noise levels together,0.7656,64,0.0000,-0.0344,0.0406
+local Wiener,held-out vehicle,random forest,truck,all,0.7172,128,-0.0094,-0.0359,0.0156
+local Wiener,held-out vehicle,random forest,both,clutter_10mps,0.6812,32,0.0188,-0.0312,0.0813
+local Wiener,held-out vehicle,random forest,both,clutter_2.5mps,0.6875,32,-0.0063,-0.0688,0.0562
+local Wiener,held-out vehicle,random forest,both,clutter_5mps,0.7125,32,-0.0062,-0.0500,0.0437
+local Wiener,held-out vehicle,random forest,both,clutter_7.5mps,0.6500,32,-0.0062,-0.0500,0.0313
+local Wiener,held-out vehicle,random forest,both,noise_+0dB,0.7188,32,0.0562,-0.0250,0.1562
+local Wiener,held-out vehicle,random forest,both,noise_+10dB,0.7812,32,0.0813,-0.0312,0.2125
+local Wiener,held-out vehicle,random forest,both,noise_+5dB,0.6813,32,-0.0562,-0.2000,0.0813
+local Wiener,held-out vehicle,random forest,both,noise_-5dB,0.5875,32,-0.0437,-0.1688,0.0813
+local Wiener,held-out vehicle,random forest,both,noise levels together,0.6922,128,0.0094,-0.0578,0.0782
+local Wiener,held-out vehicle,random forest,both,all,0.6875,256,0.0047,-0.0391,0.0547
+"network, clean targets",held-out vehicle,random forest,fullsize_car,clutter_10mps,0.6375,16,0.0000,-0.0500,0.0625
+"network, clean targets",held-out vehicle,random forest,fullsize_car,clutter_2.5mps,0.7375,16,0.0375,-0.0500,0.1378
+"network, clean targets",held-out vehicle,random forest,fullsize_car,clutter_5mps,0.7375,16,-0.0125,-0.1125,0.0750
+"network, clean targets",held-out vehicle,random forest,fullsize_car,clutter_7.5mps,0.6500,16,0.0250,-0.0250,0.0875
+"network, clean targets",held-out vehicle,random forest,fullsize_car,noise_+0dB,0.6375,16,0.1125,-0.0250,0.3000
+"network, clean targets",held-out vehicle,random forest,fullsize_car,noise_+10dB,0.7000,16,-0.0125,-0.1750,0.1625
+"network, clean targets",held-out vehicle,random forest,fullsize_car,noise_+5dB,0.6875,16,-0.1000,-0.2875,0.0750
+"network, clean targets",held-out vehicle,random forest,fullsize_car,noise_-5dB,0.5625,16,0.1875,0.0000,0.3750
+"network, clean targets",held-out vehicle,random forest,fullsize_car,noise levels together,0.6469,64,0.0469,-0.0469,0.1375
+"network, clean targets",held-out vehicle,random forest,fullsize_car,all,0.6687,128,0.0297,-0.0203,0.0813
+"network, clean targets",held-out vehicle,random forest,truck,clutter_10mps,0.6875,16,0.0000,0.0000,0.0000
+"network, clean targets",held-out vehicle,random forest,truck,clutter_2.5mps,0.6875,16,0.0000,0.0000,0.0000
+"network, clean targets",held-out vehicle,random forest,truck,clutter_5mps,0.6875,16,0.0000,0.0000,0.0000
+"network, clean targets",held-out vehicle,random forest,truck,clutter_7.5mps,0.6875,16,0.0000,0.0000,0.0000
+"network, clean targets",held-out vehicle,random forest,truck,noise_+0dB,0.7000,16,-0.1000,-0.2253,0.0000
+"network, clean targets",held-out vehicle,random forest,truck,noise_+10dB,0.6875,16,0.0000,0.0000,0.0000
+"network, clean targets",held-out vehicle,random forest,truck,noise_+5dB,0.7000,16,0.0125,0.0000,0.0375
+"network, clean targets",held-out vehicle,random forest,truck,noise_-5dB,0.8125,16,-0.0750,-0.3125,0.1000
+"network, clean targets",held-out vehicle,random forest,truck,noise levels together,0.7250,64,-0.0406,-0.0938,0.0000
+"network, clean targets",held-out vehicle,random forest,truck,all,0.7063,128,-0.0203,-0.0469,0.0000
+"network, clean targets",held-out vehicle,random forest,both,clutter_10mps,0.6625,32,0.0000,-0.0250,0.0312
+"network, clean targets",held-out vehicle,random forest,both,clutter_2.5mps,0.7125,32,0.0187,-0.0250,0.0688
+"network, clean targets",held-out vehicle,random forest,both,clutter_5mps,0.7125,32,-0.0062,-0.0562,0.0375
+"network, clean targets",held-out vehicle,random forest,both,clutter_7.5mps,0.6687,32,0.0125,-0.0125,0.0438
+"network, clean targets",held-out vehicle,random forest,both,noise_+0dB,0.6687,32,0.0063,-0.1000,0.1125
+"network, clean targets",held-out vehicle,random forest,both,noise_+10dB,0.6937,32,-0.0063,-0.0875,0.0813
+"network, clean targets",held-out vehicle,random forest,both,noise_+5dB,0.6937,32,-0.0437,-0.1437,0.0500
+"network, clean targets",held-out vehicle,random forest,both,noise_-5dB,0.6875,32,0.0563,-0.0938,0.2062
+"network, clean targets",held-out vehicle,random forest,both,noise levels together,0.6859,128,0.0031,-0.0516,0.0578
+"network, clean targets",held-out vehicle,random forest,both,all,0.6875,256,0.0047,-0.0242,0.0336
+"network, one recording",held-out vehicle,random forest,fullsize_car,clutter_10mps,0.6500,16,0.0125,-0.0250,0.0500
+"network, one recording",held-out vehicle,random forest,fullsize_car,clutter_2.5mps,0.7250,16,0.0250,-0.0250,0.0875
+"network, one recording",held-out vehicle,random forest,fullsize_car,clutter_5mps,0.7750,16,0.0250,0.0000,0.0625
+"network, one recording",held-out vehicle,random forest,fullsize_car,clutter_7.5mps,0.6500,16,0.0250,0.0000,0.0625
+"network, one recording",held-out vehicle,random forest,fullsize_car,noise_+0dB,0.6000,16,0.0750,0.0000,0.2125
+"network, one recording",held-out vehicle,random forest,fullsize_car,noise_+10dB,0.7625,16,0.0500,-0.1375,0.2625
+"network, one recording",held-out vehicle,random forest,fullsize_car,noise_+5dB,0.7000,16,-0.0875,-0.2750,0.0875
+"network, one recording",held-out vehicle,random forest,fullsize_car,noise_-5dB,0.5500,16,0.1750,-0.0125,0.3750
+"network, one recording",held-out vehicle,random forest,fullsize_car,noise levels together,0.6531,64,0.0531,-0.0437,0.1469
+"network, one recording",held-out vehicle,random forest,fullsize_car,all,0.6766,128,0.0375,-0.0141,0.0906
+"network, one recording",held-out vehicle,random forest,truck,clutter_10mps,0.6625,16,-0.0250,-0.0750,0.0000
+"network, one recording",held-out vehicle,random forest,truck,clutter_2.5mps,0.6750,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle,random forest,truck,clutter_5mps,0.6750,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle,random forest,truck,clutter_7.5mps,0.6750,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle,random forest,truck,noise_+0dB,0.7625,16,-0.0375,-0.1000,0.0000
+"network, one recording",held-out vehicle,random forest,truck,noise_+10dB,0.6750,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle,random forest,truck,noise_+5dB,0.6750,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle,random forest,truck,noise_-5dB,0.7625,16,-0.1250,-0.3125,0.0000
+"network, one recording",held-out vehicle,random forest,truck,noise levels together,0.7188,64,-0.0469,-0.0969,-0.0062
+"network, one recording",held-out vehicle,random forest,truck,all,0.6953,128,-0.0312,-0.0625,-0.0062
+"network, one recording",held-out vehicle,random forest,both,clutter_10mps,0.6562,32,-0.0063,-0.0375,0.0250
+"network, one recording",held-out vehicle,random forest,both,clutter_2.5mps,0.7000,32,0.0062,-0.0250,0.0375
+"network, one recording",held-out vehicle,random forest,both,clutter_5mps,0.7250,32,0.0063,-0.0125,0.0250
+"network, one recording",held-out vehicle,random forest,both,clutter_7.5mps,0.6625,32,0.0063,-0.0125,0.0250
+"network, one recording",held-out vehicle,random forest,both,noise_+0dB,0.6813,32,0.0188,-0.0375,0.1000
+"network, one recording",held-out vehicle,random forest,both,noise_+10dB,0.7188,32,0.0187,-0.0750,0.1250
+"network, one recording",held-out vehicle,random forest,both,noise_+5dB,0.6875,32,-0.0500,-0.1500,0.0438
+"network, one recording",held-out vehicle,random forest,both,noise_-5dB,0.6562,32,0.0250,-0.1063,0.1562
+"network, one recording",held-out vehicle,random forest,both,noise levels together,0.6859,128,0.0031,-0.0531,0.0609
+"network, one recording",held-out vehicle,random forest,both,all,0.6859,256,0.0031,-0.0289,0.0375
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,clutter_10mps,0.3750,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,clutter_2.5mps,0.3750,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,clutter_5mps,0.3750,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,clutter_7.5mps,0.3750,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,noise_+0dB,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,noise_+10dB,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,noise_+5dB,0.3750,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,noise_-5dB,0.3125,16,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,noise levels together,0.4219,64,,,
+as stored,held-out vehicle and direction,logistic regression,fullsize_car,all,0.3984,128,,,
+as stored,held-out vehicle and direction,logistic regression,truck,clutter_10mps,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,clutter_2.5mps,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,clutter_5mps,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,clutter_7.5mps,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,noise_+0dB,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,noise_+10dB,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,noise_+5dB,0.5000,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,noise_-5dB,0.5625,16,,,
+as stored,held-out vehicle and direction,logistic regression,truck,noise levels together,0.5156,64,,,
+as stored,held-out vehicle and direction,logistic regression,truck,all,0.5078,128,,,
+as stored,held-out vehicle and direction,logistic regression,both,clutter_10mps,0.4375,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,clutter_2.5mps,0.4375,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,clutter_5mps,0.4375,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,clutter_7.5mps,0.4375,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,noise_+0dB,0.5000,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,noise_+10dB,0.5000,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,noise_+5dB,0.4375,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,noise_-5dB,0.4375,32,,,
+as stored,held-out vehicle and direction,logistic regression,both,noise levels together,0.4688,128,,,
+as stored,held-out vehicle and direction,logistic regression,both,all,0.4531,256,,,
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,clutter_10mps,0.3125,16,-0.0625,-0.1875,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,clutter_2.5mps,0.3750,16,0.0000,0.0000,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,clutter_5mps,0.3750,16,0.0000,0.0000,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,clutter_7.5mps,0.3750,16,0.0000,0.0000,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,noise_+0dB,0.4375,16,-0.0625,-0.1875,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,noise_+10dB,0.5625,16,0.0625,-0.1875,0.3750
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,noise_+5dB,0.5000,16,0.1250,-0.1875,0.4375
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,noise_-5dB,0.0625,16,-0.2500,-0.5000,-0.0625
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,noise levels together,0.3906,64,-0.0312,-0.1719,0.1094
+local Wiener,held-out vehicle and direction,logistic regression,fullsize_car,all,0.3750,128,-0.0234,-0.1016,0.0547
+local Wiener,held-out vehicle and direction,logistic regression,truck,clutter_10mps,0.3125,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,clutter_2.5mps,0.3125,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,clutter_5mps,0.3125,16,-0.1875,-0.3750,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,clutter_7.5mps,0.3750,16,-0.1250,-0.3125,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,noise_+0dB,0.4375,16,-0.0625,-0.1875,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,noise_+10dB,0.3750,16,-0.1250,-0.3125,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,noise_+5dB,0.4375,16,-0.0625,-0.1875,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,noise_-5dB,0.5000,16,-0.0625,-0.1875,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,noise levels together,0.4375,64,-0.0781,-0.1875,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,truck,all,0.3828,128,-0.1250,-0.2656,-0.0156
+local Wiener,held-out vehicle and direction,logistic regression,both,clutter_10mps,0.3125,32,-0.1250,-0.2500,-0.0312
+local Wiener,held-out vehicle and direction,logistic regression,both,clutter_2.5mps,0.3438,32,-0.0938,-0.2188,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,both,clutter_5mps,0.3438,32,-0.0938,-0.2188,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,both,clutter_7.5mps,0.3750,32,-0.0625,-0.1562,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,both,noise_+0dB,0.4375,32,-0.0625,-0.1562,0.0000
+local Wiener,held-out vehicle and direction,logistic regression,both,noise_+10dB,0.4688,32,-0.0312,-0.1875,0.1250
+local Wiener,held-out vehicle and direction,logistic regression,both,noise_+5dB,0.4688,32,0.0312,-0.1250,0.1875
+local Wiener,held-out vehicle and direction,logistic regression,both,noise_-5dB,0.2812,32,-0.1562,-0.2812,-0.0312
+local Wiener,held-out vehicle and direction,logistic regression,both,noise levels together,0.4141,128,-0.0547,-0.1406,0.0312
+local Wiener,held-out vehicle and direction,logistic regression,both,all,0.3789,256,-0.0742,-0.1562,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,clutter_10mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,clutter_2.5mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,clutter_5mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,clutter_7.5mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,noise_+0dB,0.4375,16,-0.0625,-0.2500,0.1250
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,noise_+10dB,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,noise_+5dB,0.4375,16,0.0625,0.0000,0.1875
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,noise_-5dB,0.4375,16,0.1250,-0.1875,0.3750
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,noise levels together,0.4375,64,0.0156,-0.0625,0.1094
+"network, clean targets",held-out vehicle and direction,logistic regression,fullsize_car,all,0.3750,128,-0.0234,-0.1094,0.0469
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,clutter_10mps,0.5000,16,0.0000,0.0000,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,clutter_2.5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,clutter_5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,clutter_7.5mps,0.5000,16,0.0000,0.0000,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,noise_+0dB,0.5000,16,0.0000,-0.1875,0.1875
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,noise_+10dB,0.3750,16,-0.1250,-0.3125,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,noise_+5dB,0.4375,16,-0.0625,-0.2500,0.1250
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,noise_-5dB,0.5000,16,-0.0625,-0.2500,0.1875
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,noise levels together,0.4531,64,-0.0625,-0.2344,0.0938
+"network, clean targets",held-out vehicle and direction,logistic regression,truck,all,0.4609,128,-0.0469,-0.1484,0.0469
+"network, clean targets",held-out vehicle and direction,logistic regression,both,clutter_10mps,0.4062,32,-0.0312,-0.0938,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,both,clutter_2.5mps,0.3750,32,-0.0625,-0.1562,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,both,clutter_5mps,0.3750,32,-0.0625,-0.1562,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,both,clutter_7.5mps,0.4062,32,-0.0312,-0.0938,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,both,noise_+0dB,0.4688,32,-0.0312,-0.1562,0.0938
+"network, clean targets",held-out vehicle and direction,logistic regression,both,noise_+10dB,0.4062,32,-0.0938,-0.2188,0.0000
+"network, clean targets",held-out vehicle and direction,logistic regression,both,noise_+5dB,0.4375,32,0.0000,-0.1250,0.1250
+"network, clean targets",held-out vehicle and direction,logistic regression,both,noise_-5dB,0.4688,32,0.0312,-0.1562,0.2188
+"network, clean targets",held-out vehicle and direction,logistic regression,both,noise levels together,0.4453,128,-0.0234,-0.1250,0.0781
+"network, clean targets",held-out vehicle and direction,logistic regression,both,all,0.4180,256,-0.0352,-0.1055,0.0235
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,clutter_10mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,clutter_2.5mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,clutter_5mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,clutter_7.5mps,0.3125,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,noise_+0dB,0.5000,16,0.0000,-0.1875,0.1875
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,noise_+10dB,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,noise_+5dB,0.4375,16,0.0625,-0.1250,0.2500
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,noise_-5dB,0.3750,16,0.0625,-0.1250,0.2500
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,noise levels together,0.4375,64,0.0156,-0.0781,0.1098
+"network, one recording",held-out vehicle and direction,logistic regression,fullsize_car,all,0.3750,128,-0.0234,-0.1094,0.0469
+"network, one recording",held-out vehicle and direction,logistic regression,truck,clutter_10mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,truck,clutter_2.5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,truck,clutter_5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,truck,clutter_7.5mps,0.4375,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,truck,noise_+0dB,0.5000,16,0.0000,-0.1875,0.1875
+"network, one recording",held-out vehicle and direction,logistic regression,truck,noise_+10dB,0.4375,16,-0.0625,-0.2500,0.1250
+"network, one recording",held-out vehicle and direction,logistic regression,truck,noise_+5dB,0.4375,16,-0.0625,-0.2500,0.1250
+"network, one recording",held-out vehicle and direction,logistic regression,truck,noise_-5dB,0.5000,16,-0.0625,-0.1875,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,truck,noise levels together,0.4688,64,-0.0469,-0.1875,0.1094
+"network, one recording",held-out vehicle and direction,logistic regression,truck,all,0.4531,128,-0.0547,-0.1719,0.0469
+"network, one recording",held-out vehicle and direction,logistic regression,both,clutter_10mps,0.3750,32,-0.0625,-0.1562,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,both,clutter_2.5mps,0.3750,32,-0.0625,-0.1562,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,both,clutter_5mps,0.3750,32,-0.0625,-0.1562,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,both,clutter_7.5mps,0.3750,32,-0.0625,-0.1562,0.0000
+"network, one recording",held-out vehicle and direction,logistic regression,both,noise_+0dB,0.5000,32,0.0000,-0.1250,0.1250
+"network, one recording",held-out vehicle and direction,logistic regression,both,noise_+10dB,0.4375,32,-0.0625,-0.1875,0.0625
+"network, one recording",held-out vehicle and direction,logistic regression,both,noise_+5dB,0.4375,32,0.0000,-0.1562,0.1562
+"network, one recording",held-out vehicle and direction,logistic regression,both,noise_-5dB,0.4375,32,0.0000,-0.1250,0.1250
+"network, one recording",held-out vehicle and direction,logistic regression,both,noise levels together,0.4531,128,-0.0156,-0.1094,0.0781
+"network, one recording",held-out vehicle and direction,logistic regression,both,all,0.4141,256,-0.0391,-0.1133,0.0273
+as stored,held-out vehicle and direction,random forest,fullsize_car,clutter_10mps,0.5500,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,clutter_2.5mps,0.5750,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,clutter_5mps,0.6125,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,clutter_7.5mps,0.5500,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,noise_+0dB,0.5375,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,noise_+10dB,0.6250,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,noise_+5dB,0.6250,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,noise_-5dB,0.3875,16,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,noise levels together,0.5437,64,,,
+as stored,held-out vehicle and direction,random forest,fullsize_car,all,0.5578,128,,,
+as stored,held-out vehicle and direction,random forest,truck,clutter_10mps,0.5625,16,,,
+as stored,held-out vehicle and direction,random forest,truck,clutter_2.5mps,0.5625,16,,,
+as stored,held-out vehicle and direction,random forest,truck,clutter_5mps,0.5625,16,,,
+as stored,held-out vehicle and direction,random forest,truck,clutter_7.5mps,0.5625,16,,,
+as stored,held-out vehicle and direction,random forest,truck,noise_+0dB,0.5625,16,,,
+as stored,held-out vehicle and direction,random forest,truck,noise_+10dB,0.5625,16,,,
+as stored,held-out vehicle and direction,random forest,truck,noise_+5dB,0.5625,16,,,
+as stored,held-out vehicle and direction,random forest,truck,noise_-5dB,0.6250,16,,,
+as stored,held-out vehicle and direction,random forest,truck,noise levels together,0.5781,64,,,
+as stored,held-out vehicle and direction,random forest,truck,all,0.5703,128,,,
+as stored,held-out vehicle and direction,random forest,both,clutter_10mps,0.5563,32,,,
+as stored,held-out vehicle and direction,random forest,both,clutter_2.5mps,0.5687,32,,,
+as stored,held-out vehicle and direction,random forest,both,clutter_5mps,0.5875,32,,,
+as stored,held-out vehicle and direction,random forest,both,clutter_7.5mps,0.5563,32,,,
+as stored,held-out vehicle and direction,random forest,both,noise_+0dB,0.5500,32,,,
+as stored,held-out vehicle and direction,random forest,both,noise_+10dB,0.5938,32,,,
+as stored,held-out vehicle and direction,random forest,both,noise_+5dB,0.5938,32,,,
+as stored,held-out vehicle and direction,random forest,both,noise_-5dB,0.5062,32,,,
+as stored,held-out vehicle and direction,random forest,both,noise levels together,0.5609,128,,,
+as stored,held-out vehicle and direction,random forest,both,all,0.5641,256,,,
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,clutter_10mps,0.5000,16,-0.0500,-0.1500,0.0000
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,clutter_2.5mps,0.5125,16,-0.0625,-0.1750,0.0000
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,clutter_5mps,0.5500,16,-0.0625,-0.1750,0.0000
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,clutter_7.5mps,0.5000,16,-0.0500,-0.1500,0.0000
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,noise_+0dB,0.5250,16,-0.0125,-0.2125,0.1875
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,noise_+10dB,0.6000,16,-0.0250,-0.1750,0.1375
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,noise_+5dB,0.5250,16,-0.1000,-0.3250,0.1250
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,noise_-5dB,0.3750,16,-0.0125,-0.2500,0.2250
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,noise levels together,0.5062,64,-0.0375,-0.1656,0.0813
+local Wiener,held-out vehicle and direction,random forest,fullsize_car,all,0.5109,128,-0.0469,-0.1547,0.0375
+local Wiener,held-out vehicle and direction,random forest,truck,clutter_10mps,0.5500,16,-0.0125,-0.0875,0.0625
+local Wiener,held-out vehicle and direction,random forest,truck,clutter_2.5mps,0.5375,16,-0.0250,-0.0875,0.0250
+local Wiener,held-out vehicle and direction,random forest,truck,clutter_5mps,0.5375,16,-0.0250,-0.0875,0.0250
+local Wiener,held-out vehicle and direction,random forest,truck,clutter_7.5mps,0.5375,16,-0.0250,-0.0875,0.0250
+local Wiener,held-out vehicle and direction,random forest,truck,noise_+0dB,0.5750,16,0.0125,-0.1375,0.1500
+local Wiener,held-out vehicle and direction,random forest,truck,noise_+10dB,0.5500,16,-0.0125,-0.0750,0.0375
+local Wiener,held-out vehicle and direction,random forest,truck,noise_+5dB,0.5500,16,-0.0125,-0.0750,0.0375
+local Wiener,held-out vehicle and direction,random forest,truck,noise_-5dB,0.5625,16,-0.0625,-0.1500,0.0125
+local Wiener,held-out vehicle and direction,random forest,truck,noise levels together,0.5594,64,-0.0187,-0.0938,0.0375
+local Wiener,held-out vehicle and direction,random forest,truck,all,0.5500,128,-0.0203,-0.0813,0.0297
+local Wiener,held-out vehicle and direction,random forest,both,clutter_10mps,0.5250,32,-0.0312,-0.1000,0.0250
+local Wiener,held-out vehicle and direction,random forest,both,clutter_2.5mps,0.5250,32,-0.0438,-0.1125,0.0063
+local Wiener,held-out vehicle and direction,random forest,both,clutter_5mps,0.5437,32,-0.0437,-0.1125,0.0002
+local Wiener,held-out vehicle and direction,random forest,both,clutter_7.5mps,0.5188,32,-0.0375,-0.1062,0.0063
+local Wiener,held-out vehicle and direction,random forest,both,noise_+0dB,0.5500,32,0.0000,-0.1250,0.1188
+local Wiener,held-out vehicle and direction,random forest,both,noise_+10dB,0.5750,32,-0.0188,-0.1000,0.0688
+local Wiener,held-out vehicle and direction,random forest,both,noise_+5dB,0.5375,32,-0.0562,-0.1688,0.0564
+local Wiener,held-out vehicle and direction,random forest,both,noise_-5dB,0.4688,32,-0.0375,-0.1625,0.0875
+local Wiener,held-out vehicle and direction,random forest,both,noise levels together,0.5328,128,-0.0281,-0.0984,0.0407
+local Wiener,held-out vehicle and direction,random forest,both,all,0.5305,256,-0.0336,-0.0953,0.0180
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,clutter_10mps,0.5250,16,-0.0250,-0.0750,0.0000
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,clutter_2.5mps,0.5625,16,-0.0125,-0.0750,0.0375
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,clutter_5mps,0.5875,16,-0.0250,-0.0750,0.0000
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,clutter_7.5mps,0.5250,16,-0.0250,-0.0750,0.0000
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,noise_+0dB,0.5125,16,-0.0250,-0.1125,0.0375
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,noise_+10dB,0.5125,16,-0.1125,-0.2375,-0.0125
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,noise_+5dB,0.5250,16,-0.1000,-0.2375,0.0000
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,noise_-5dB,0.5375,16,0.1500,-0.0125,0.3500
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,noise levels together,0.5219,64,-0.0219,-0.1188,0.0625
+"network, clean targets",held-out vehicle and direction,random forest,fullsize_car,all,0.5359,128,-0.0219,-0.0906,0.0328
+"network, clean targets",held-out vehicle and direction,random forest,truck,clutter_10mps,0.6000,16,0.0375,0.0000,0.0875
+"network, clean targets",held-out vehicle and direction,random forest,truck,clutter_2.5mps,0.5875,16,0.0250,0.0000,0.0625
+"network, clean targets",held-out vehicle and direction,random forest,truck,clutter_5mps,0.5875,16,0.0250,0.0000,0.0625
+"network, clean targets",held-out vehicle and direction,random forest,truck,clutter_7.5mps,0.5875,16,0.0250,0.0000,0.0625
+"network, clean targets",held-out vehicle and direction,random forest,truck,noise_+0dB,0.6125,16,0.0500,0.0000,0.1000
+"network, clean targets",held-out vehicle and direction,random forest,truck,noise_+10dB,0.6000,16,0.0375,0.0000,0.0875
+"network, clean targets",held-out vehicle and direction,random forest,truck,noise_+5dB,0.6000,16,0.0375,0.0000,0.0875
+"network, clean targets",held-out vehicle and direction,random forest,truck,noise_-5dB,0.6375,16,0.0125,-0.0750,0.1250
+"network, clean targets",held-out vehicle and direction,random forest,truck,noise levels together,0.6125,64,0.0344,-0.0031,0.0781
+"network, clean targets",held-out vehicle and direction,random forest,truck,all,0.6016,128,0.0312,-0.0016,0.0719
+"network, clean targets",held-out vehicle and direction,random forest,both,clutter_10mps,0.5625,32,0.0063,-0.0312,0.0438
+"network, clean targets",held-out vehicle and direction,random forest,both,clutter_2.5mps,0.5750,32,0.0062,-0.0252,0.0375
+"network, clean targets",held-out vehicle and direction,random forest,both,clutter_5mps,0.5875,32,0.0000,-0.0312,0.0250
+"network, clean targets",held-out vehicle and direction,random forest,both,clutter_7.5mps,0.5563,32,0.0000,-0.0312,0.0250
+"network, clean targets",held-out vehicle and direction,random forest,both,noise_+0dB,0.5625,32,0.0125,-0.0377,0.0563
+"network, clean targets",held-out vehicle and direction,random forest,both,noise_+10dB,0.5562,32,-0.0375,-0.1063,0.0250
+"network, clean targets",held-out vehicle and direction,random forest,both,noise_+5dB,0.5625,32,-0.0312,-0.1125,0.0312
+"network, clean targets",held-out vehicle and direction,random forest,both,noise_-5dB,0.5875,32,0.0813,-0.0125,0.1877
+"network, clean targets",held-out vehicle and direction,random forest,both,noise levels together,0.5672,128,0.0063,-0.0469,0.0578
+"network, clean targets",held-out vehicle and direction,random forest,both,all,0.5687,256,0.0047,-0.0359,0.0422
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,clutter_10mps,0.5250,16,-0.0250,-0.0750,0.0000
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,clutter_2.5mps,0.5750,16,0.0000,-0.0375,0.0375
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,clutter_5mps,0.6000,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,clutter_7.5mps,0.5375,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,noise_+0dB,0.5625,16,0.0250,-0.0500,0.1375
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,noise_+10dB,0.5375,16,-0.0875,-0.2000,0.0000
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,noise_+5dB,0.5250,16,-0.1000,-0.2375,0.0000
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,noise_-5dB,0.4875,16,0.1000,-0.1250,0.3250
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,noise levels together,0.5281,64,-0.0156,-0.1156,0.0750
+"network, one recording",held-out vehicle and direction,random forest,fullsize_car,all,0.5437,128,-0.0141,-0.0781,0.0391
+"network, one recording",held-out vehicle and direction,random forest,truck,clutter_10mps,0.5500,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle and direction,random forest,truck,clutter_2.5mps,0.5500,16,-0.0125,-0.0375,0.0000
+"network, one recording",held-out vehicle and direction,random forest,truck,clutter_5mps,0.5625,16,0.0000,0.0000,0.0000
+"network, one recording",held-out vehicle and direction,random forest,truck,clutter_7.5mps,0.5625,16,0.0000,0.0000,0.0000
+"network, one recording",held-out vehicle and direction,random forest,truck,noise_+0dB,0.6125,16,0.0500,-0.0250,0.1625
+"network, one recording",held-out vehicle and direction,random forest,truck,noise_+10dB,0.5500,16,-0.0125,-0.0625,0.0250
+"network, one recording",held-out vehicle and direction,random forest,truck,noise_+5dB,0.5625,16,0.0000,-0.0625,0.0625
+"network, one recording",held-out vehicle and direction,random forest,truck,noise_-5dB,0.6500,16,0.0250,-0.0250,0.0875
+"network, one recording",held-out vehicle and direction,random forest,truck,noise levels together,0.5938,64,0.0156,-0.0219,0.0688
+"network, one recording",held-out vehicle and direction,random forest,truck,all,0.5750,128,0.0047,-0.0203,0.0344
+"network, one recording",held-out vehicle and direction,random forest,both,clutter_10mps,0.5375,32,-0.0187,-0.0500,0.0000
+"network, one recording",held-out vehicle and direction,random forest,both,clutter_2.5mps,0.5625,32,-0.0062,-0.0312,0.0125
+"network, one recording",held-out vehicle and direction,random forest,both,clutter_5mps,0.5813,32,-0.0062,-0.0187,0.0000
+"network, one recording",held-out vehicle and direction,random forest,both,clutter_7.5mps,0.5500,32,-0.0062,-0.0187,0.0000
+"network, one recording",held-out vehicle and direction,random forest,both,noise_+0dB,0.5875,32,0.0375,-0.0250,0.1125
+"network, one recording",held-out vehicle and direction,random forest,both,noise_+10dB,0.5437,32,-0.0500,-0.1125,0.0000
+"network, one recording",held-out vehicle and direction,random forest,both,noise_+5dB,0.5437,32,-0.0500,-0.1250,0.0125
+"network, one recording",held-out vehicle and direction,random forest,both,noise_-5dB,0.5687,32,0.0625,-0.0502,0.1752
+"network, one recording",held-out vehicle and direction,random forest,both,noise levels together,0.5609,128,0.0000,-0.0547,0.0547
+"network, one recording",held-out vehicle and direction,random forest,both,all,0.5594,256,-0.0047,-0.0391,0.0266

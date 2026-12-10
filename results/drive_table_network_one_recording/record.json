@@ -1,0 +1,271 @@
+{
+ "n_images": 11984,
+ "n_measured_after_noise_removal": 5992,
+ "n_copied_from_the_drive_table": 5992,
+ "settings": {
+  "method": "network, one recording",
+  "training_mode": "pulse_split",
+  "weights_saved_at_iteration": 3500,
+  "trained_on_directions": [
+   "east",
+   "north"
+  ],
+  "tuned_on_direction": "south",
+  "never_shown_direction": "west",
+  "smoothing_window_range_x_doppler": [
+   7,
+   15
+  ],
+  "cut_factor": 1.4718951911077376,
+  "smallest_group_kept_px": 105,
+  "fixed_depth_dbm": -88.32123113601861
+ },
+ "pixels_kept": {
+  "fullsize_car / clutter_10mps": {
+   "median_pixels": 1771.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / clutter_2.5mps": {
+   "median_pixels": 1601.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / clutter_5mps": {
+   "median_pixels": 1699.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / clutter_7.5mps": {
+   "median_pixels": 1746.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / noise_+0dB": {
+   "median_pixels": 804.0,
+   "share_not_found": 0.012
+  },
+  "fullsize_car / noise_+10dB": {
+   "median_pixels": 1233.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / noise_+5dB": {
+   "median_pixels": 1054.0,
+   "share_not_found": 0.0
+  },
+  "fullsize_car / noise_-5dB": {
+   "median_pixels": 506.0,
+   "share_not_found": 0.068
+  },
+  "truck / clutter_10mps": {
+   "median_pixels": 11362.0,
+   "share_not_found": 0.0
+  },
+  "truck / clutter_2.5mps": {
+   "median_pixels": 10345.0,
+   "share_not_found": 0.0
+  },
+  "truck / clutter_5mps": {
+   "median_pixels": 10636.0,
+   "share_not_found": 0.0
+  },
+  "truck / clutter_7.5mps": {
+   "median_pixels": 10857.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_+0dB": {
+   "median_pixels": 7383.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_+10dB": {
+   "median_pixels": 9124.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_+5dB": {
+   "median_pixels": 8435.0,
+   "share_not_found": 0.0
+  },
+  "truck / noise_-5dB": {
+   "median_pixels": 5605.0,
+   "share_not_found": 0.0
+  }
+ },
+ "extent_agreement_with_the_cleanest_file": [
+  {
+   "vehicle": "fullsize_car",
+   "condition": "clutter_10mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.99,
+   "range_extent_share_far_off": 0.1615,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.1307,
+   "doppler_extent_share_far_off": 0.0494
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "clutter_5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.9144,
+   "range_extent_share_far_off": 0.1295,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0236,
+   "doppler_extent_share_far_off": 0.0187
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "clutter_7.5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.9691,
+   "range_extent_share_far_off": 0.1522,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0447,
+   "doppler_extent_share_far_off": 0.0334
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_+0dB",
+   "scenes": 749,
+   "share_found_in_both": 0.988,
+   "range_extent_median_error": 0.0317,
+   "range_extent_90th_percentile_error": 1.358,
+   "range_extent_share_far_off": 0.2108,
+   "doppler_extent_median_error": 0.091,
+   "doppler_extent_90th_percentile_error": 1.1003,
+   "doppler_extent_share_far_off": 0.2257
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_+10dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.9503,
+   "range_extent_share_far_off": 0.1308,
+   "doppler_extent_median_error": 0.025,
+   "doppler_extent_90th_percentile_error": 0.3198,
+   "doppler_extent_share_far_off": 0.0641
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_+5dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0174,
+   "range_extent_90th_percentile_error": 0.982,
+   "range_extent_share_far_off": 0.1629,
+   "doppler_extent_median_error": 0.0443,
+   "doppler_extent_90th_percentile_error": 0.5963,
+   "doppler_extent_share_far_off": 0.1162
+  },
+  {
+   "vehicle": "fullsize_car",
+   "condition": "noise_-5dB",
+   "scenes": 749,
+   "share_found_in_both": 0.9319,
+   "range_extent_median_error": 0.1233,
+   "range_extent_90th_percentile_error": 1.9617,
+   "range_extent_share_far_off": 0.3868,
+   "doppler_extent_median_error": 0.2624,
+   "doppler_extent_90th_percentile_error": 1.5133,
+   "doppler_extent_share_far_off": 0.3739
+  },
+  {
+   "vehicle": "truck",
+   "condition": "clutter_10mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0213,
+   "range_extent_share_far_off": 0.0067,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0094,
+   "doppler_extent_share_far_off": 0.0174
+  },
+  {
+   "vehicle": "truck",
+   "condition": "clutter_5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0104,
+   "range_extent_share_far_off": 0.0,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0,
+   "doppler_extent_share_far_off": 0.0027
+  },
+  {
+   "vehicle": "truck",
+   "condition": "clutter_7.5mps",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0201,
+   "range_extent_share_far_off": 0.004,
+   "doppler_extent_median_error": 0.0,
+   "doppler_extent_90th_percentile_error": 0.0019,
+   "doppler_extent_share_far_off": 0.0093
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_+0dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0105,
+   "range_extent_90th_percentile_error": 0.0535,
+   "range_extent_share_far_off": 0.0147,
+   "doppler_extent_median_error": 0.0179,
+   "doppler_extent_90th_percentile_error": 0.2771,
+   "doppler_extent_share_far_off": 0.0614
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_+10dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0207,
+   "range_extent_share_far_off": 0.0134,
+   "doppler_extent_median_error": 0.0038,
+   "doppler_extent_90th_percentile_error": 0.0834,
+   "doppler_extent_share_far_off": 0.0107
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_+5dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0,
+   "range_extent_90th_percentile_error": 0.0305,
+   "range_extent_share_far_off": 0.0134,
+   "doppler_extent_median_error": 0.0105,
+   "doppler_extent_90th_percentile_error": 0.1564,
+   "doppler_extent_share_far_off": 0.032
+  },
+  {
+   "vehicle": "truck",
+   "condition": "noise_-5dB",
+   "scenes": 749,
+   "share_found_in_both": 1.0,
+   "range_extent_median_error": 0.0202,
+   "range_extent_90th_percentile_error": 0.1144,
+   "range_extent_share_far_off": 0.0147,
+   "doppler_extent_median_error": 0.0328,
+   "doppler_extent_90th_percentile_error": 0.4182,
+   "doppler_extent_share_far_off": 0.0975
+  }
+ ],
+ "stored_background_over_noise": {
+  "median": 0.9931288160718225,
+  "lowest": 0.9010876163178104,
+  "highest": 1.002719776851736
+ },
+ "background_after_noise_removal_dbm_median": {
+  "noise_+0dB": -138.7521144915998,
+  "noise_+10dB": -149.0639994422858,
+  "noise_+5dB": -143.8442176326598,
+  "noise_-5dB": -133.71703361201867
+ },
+ "seconds": 981
+}

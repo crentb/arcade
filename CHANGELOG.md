@@ -11,10 +11,13 @@ All notable changes to this project are documented here. The format follows [Kee
 - `arcade_isar.splits.leave_one_pair_out`: rounds of testing that hold out a vehicle and a direction together.
 - `scripts/14_build_drive_table.py`, `15_recognize_maneuver_from_drives.py` and `16_figure_maneuver_from_drives.py`, a `drives` part in `scripts/run_all.sh`, their result tables in `results/` and the figure `docs/figures/maneuver_from_drives.png`: the maneuver is recognized from how the image changes during a drive, where single images stay at chance.
 - Twelve tests of the new measurement and of the time courses.
+- Noise removal before measuring: `scripts/17_remove_noise_then_measure.py` rebuilds the drive table after the local Wiener gain or a trained gain network, `scripts/18_compare_noise_removal.py` compares the maneuver scores with those on the stored images (paired differences with ranges, and per direction), and `scripts/run_all.sh` has a fourth part, `drives_after_noise_removal`; their tables are in `results/` and the figure is `docs/figures/noise_removal_before_measuring.png`.
+- `arcade_isar.features.background_power`, the level of the averaged power away from the vehicle, and `arcade_isar.drives.found_summary` and `extent_agreement`, the two checks of a table of measurements; four tests of them.
 
 ### Changed
 
 - `scripts/07_recognize.py --skip-network` no longer needs the compact pictures, so it also runs on the drive table and gives the single-image scores on the same measurements.
+- `scripts/14_build_drive_table.py` takes its two checks from `arcade_isar.drives`; its outputs are unchanged.
 
 ## [0.1.0] - 2026-12-09
 

@@ -1,0 +1,28 @@
+{
+ "methods": [
+  "as stored",
+  "local Wiener",
+  "network, clean targets",
+  "network, one recording"
+ ],
+ "descriptor": "shape",
+ "protocols": [
+  "held-out direction",
+  "held-out vehicle",
+  "held-out vehicle and direction"
+ ],
+ "models": [
+  "logistic regression",
+  "random forest"
+ ],
+ "resamples": 2000,
+ "difference": "accuracy after noise removal minus accuracy on the stored images, row by row; range: middle 95 % over resamples of whole drives",
+ "directions_of_the_networks": {
+  "trained_on": [
+   "east",
+   "north"
+  ],
+  "tuned_on": "south",
+  "never_shown": "west"
+ }
+}

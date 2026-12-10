@@ -1,0 +1,257 @@
+method,model,vehicle,condition,held_out_direction,accuracy,n_rows
+as stored,logistic regression,fullsize_car,noise_+0dB,east,0.7500,4
+as stored,logistic regression,fullsize_car,noise_+0dB,north,0.5000,4
+as stored,logistic regression,fullsize_car,noise_+0dB,south,0.2500,4
+as stored,logistic regression,fullsize_car,noise_+0dB,west,0.5000,4
+as stored,logistic regression,fullsize_car,noise_+10dB,east,1.0000,4
+as stored,logistic regression,fullsize_car,noise_+10dB,north,0.5000,4
+as stored,logistic regression,fullsize_car,noise_+10dB,south,0.7500,4
+as stored,logistic regression,fullsize_car,noise_+10dB,west,0.5000,4
+as stored,logistic regression,fullsize_car,noise_+5dB,east,1.0000,4
+as stored,logistic regression,fullsize_car,noise_+5dB,north,0.5000,4
+as stored,logistic regression,fullsize_car,noise_+5dB,south,0.5000,4
+as stored,logistic regression,fullsize_car,noise_+5dB,west,0.7500,4
+as stored,logistic regression,fullsize_car,noise_-5dB,east,0.5000,4
+as stored,logistic regression,fullsize_car,noise_-5dB,north,0.7500,4
+as stored,logistic regression,fullsize_car,noise_-5dB,south,0.2500,4
+as stored,logistic regression,fullsize_car,noise_-5dB,west,0.5000,4
+as stored,logistic regression,truck,noise_+0dB,east,0.5000,4
+as stored,logistic regression,truck,noise_+0dB,north,0.7500,4
+as stored,logistic regression,truck,noise_+0dB,south,0.7500,4
+as stored,logistic regression,truck,noise_+0dB,west,0.5000,4
+as stored,logistic regression,truck,noise_+10dB,east,0.5000,4
+as stored,logistic regression,truck,noise_+10dB,north,0.7500,4
+as stored,logistic regression,truck,noise_+10dB,south,0.5000,4
+as stored,logistic regression,truck,noise_+10dB,west,0.2500,4
+as stored,logistic regression,truck,noise_+5dB,east,0.5000,4
+as stored,logistic regression,truck,noise_+5dB,north,0.7500,4
+as stored,logistic regression,truck,noise_+5dB,south,0.5000,4
+as stored,logistic regression,truck,noise_+5dB,west,0.2500,4
+as stored,logistic regression,truck,noise_-5dB,east,0.7500,4
+as stored,logistic regression,truck,noise_-5dB,north,0.5000,4
+as stored,logistic regression,truck,noise_-5dB,south,0.7500,4
+as stored,logistic regression,truck,noise_-5dB,west,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_+0dB,east,0.7500,4
+local Wiener,logistic regression,fullsize_car,noise_+0dB,north,0.2500,4
+local Wiener,logistic regression,fullsize_car,noise_+0dB,south,0.2500,4
+local Wiener,logistic regression,fullsize_car,noise_+0dB,west,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_+10dB,east,1.0000,4
+local Wiener,logistic regression,fullsize_car,noise_+10dB,north,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_+10dB,south,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_+10dB,west,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_+5dB,east,0.7500,4
+local Wiener,logistic regression,fullsize_car,noise_+5dB,north,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_+5dB,south,0.2500,4
+local Wiener,logistic regression,fullsize_car,noise_+5dB,west,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_-5dB,east,0.5000,4
+local Wiener,logistic regression,fullsize_car,noise_-5dB,north,0.0000,4
+local Wiener,logistic regression,fullsize_car,noise_-5dB,south,0.2500,4
+local Wiener,logistic regression,fullsize_car,noise_-5dB,west,0.2500,4
+local Wiener,logistic regression,truck,noise_+0dB,east,0.5000,4
+local Wiener,logistic regression,truck,noise_+0dB,north,0.2500,4
+local Wiener,logistic regression,truck,noise_+0dB,south,0.5000,4
+local Wiener,logistic regression,truck,noise_+0dB,west,0.5000,4
+local Wiener,logistic regression,truck,noise_+10dB,east,0.5000,4
+local Wiener,logistic regression,truck,noise_+10dB,north,0.2500,4
+local Wiener,logistic regression,truck,noise_+10dB,south,0.5000,4
+local Wiener,logistic regression,truck,noise_+10dB,west,0.5000,4
+local Wiener,logistic regression,truck,noise_+5dB,east,0.5000,4
+local Wiener,logistic regression,truck,noise_+5dB,north,0.2500,4
+local Wiener,logistic regression,truck,noise_+5dB,south,0.5000,4
+local Wiener,logistic regression,truck,noise_+5dB,west,0.5000,4
+local Wiener,logistic regression,truck,noise_-5dB,east,0.5000,4
+local Wiener,logistic regression,truck,noise_-5dB,north,0.2500,4
+local Wiener,logistic regression,truck,noise_-5dB,south,0.5000,4
+local Wiener,logistic regression,truck,noise_-5dB,west,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+0dB,east,0.7500,4
+"network, clean targets",logistic regression,fullsize_car,noise_+0dB,north,0.7500,4
+"network, clean targets",logistic regression,fullsize_car,noise_+0dB,south,0.7500,4
+"network, clean targets",logistic regression,fullsize_car,noise_+0dB,west,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+10dB,east,1.0000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+10dB,north,0.7500,4
+"network, clean targets",logistic regression,fullsize_car,noise_+10dB,south,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+10dB,west,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+5dB,east,1.0000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+5dB,north,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+5dB,south,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_+5dB,west,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_-5dB,east,0.7500,4
+"network, clean targets",logistic regression,fullsize_car,noise_-5dB,north,0.2500,4
+"network, clean targets",logistic regression,fullsize_car,noise_-5dB,south,0.5000,4
+"network, clean targets",logistic regression,fullsize_car,noise_-5dB,west,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+0dB,east,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+0dB,north,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+0dB,south,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+0dB,west,0.2500,4
+"network, clean targets",logistic regression,truck,noise_+10dB,east,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+10dB,north,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+10dB,south,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+10dB,west,0.2500,4
+"network, clean targets",logistic regression,truck,noise_+5dB,east,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+5dB,north,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+5dB,south,0.5000,4
+"network, clean targets",logistic regression,truck,noise_+5dB,west,0.2500,4
+"network, clean targets",logistic regression,truck,noise_-5dB,east,0.5000,4
+"network, clean targets",logistic regression,truck,noise_-5dB,north,0.7500,4
+"network, clean targets",logistic regression,truck,noise_-5dB,south,0.7500,4
+"network, clean targets",logistic regression,truck,noise_-5dB,west,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_+0dB,east,0.7500,4
+"network, one recording",logistic regression,fullsize_car,noise_+0dB,north,0.7500,4
+"network, one recording",logistic regression,fullsize_car,noise_+0dB,south,0.7500,4
+"network, one recording",logistic regression,fullsize_car,noise_+0dB,west,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_+10dB,east,1.0000,4
+"network, one recording",logistic regression,fullsize_car,noise_+10dB,north,0.7500,4
+"network, one recording",logistic regression,fullsize_car,noise_+10dB,south,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_+10dB,west,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_+5dB,east,0.7500,4
+"network, one recording",logistic regression,fullsize_car,noise_+5dB,north,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_+5dB,south,0.7500,4
+"network, one recording",logistic regression,fullsize_car,noise_+5dB,west,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_-5dB,east,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_-5dB,north,0.5000,4
+"network, one recording",logistic regression,fullsize_car,noise_-5dB,south,0.2500,4
+"network, one recording",logistic regression,fullsize_car,noise_-5dB,west,0.5000,4
+"network, one recording",logistic regression,truck,noise_+0dB,east,0.5000,4
+"network, one recording",logistic regression,truck,noise_+0dB,north,0.5000,4
+"network, one recording",logistic regression,truck,noise_+0dB,south,0.5000,4
+"network, one recording",logistic regression,truck,noise_+0dB,west,0.5000,4
+"network, one recording",logistic regression,truck,noise_+10dB,east,0.5000,4
+"network, one recording",logistic regression,truck,noise_+10dB,north,0.5000,4
+"network, one recording",logistic regression,truck,noise_+10dB,south,0.5000,4
+"network, one recording",logistic regression,truck,noise_+10dB,west,0.2500,4
+"network, one recording",logistic regression,truck,noise_+5dB,east,0.5000,4
+"network, one recording",logistic regression,truck,noise_+5dB,north,0.5000,4
+"network, one recording",logistic regression,truck,noise_+5dB,south,0.5000,4
+"network, one recording",logistic regression,truck,noise_+5dB,west,0.2500,4
+"network, one recording",logistic regression,truck,noise_-5dB,east,0.5000,4
+"network, one recording",logistic regression,truck,noise_-5dB,north,0.5000,4
+"network, one recording",logistic regression,truck,noise_-5dB,south,0.7500,4
+"network, one recording",logistic regression,truck,noise_-5dB,west,0.5000,4
+as stored,random forest,fullsize_car,noise_+0dB,east,0.7500,4
+as stored,random forest,fullsize_car,noise_+0dB,north,0.7500,4
+as stored,random forest,fullsize_car,noise_+0dB,south,0.7000,4
+as stored,random forest,fullsize_car,noise_+0dB,west,0.5000,4
+as stored,random forest,fullsize_car,noise_+10dB,east,0.6500,4
+as stored,random forest,fullsize_car,noise_+10dB,north,0.7500,4
+as stored,random forest,fullsize_car,noise_+10dB,south,0.6500,4
+as stored,random forest,fullsize_car,noise_+10dB,west,0.5000,4
+as stored,random forest,fullsize_car,noise_+5dB,east,0.6500,4
+as stored,random forest,fullsize_car,noise_+5dB,north,0.7500,4
+as stored,random forest,fullsize_car,noise_+5dB,south,0.4000,4
+as stored,random forest,fullsize_car,noise_+5dB,west,0.5000,4
+as stored,random forest,fullsize_car,noise_-5dB,east,0.1000,4
+as stored,random forest,fullsize_car,noise_-5dB,north,0.6000,4
+as stored,random forest,fullsize_car,noise_-5dB,south,0.0500,4
+as stored,random forest,fullsize_car,noise_-5dB,west,0.5000,4
+as stored,random forest,truck,noise_+0dB,east,0.4000,4
+as stored,random forest,truck,noise_+0dB,north,0.6500,4
+as stored,random forest,truck,noise_+0dB,south,0.7500,4
+as stored,random forest,truck,noise_+0dB,west,0.9500,4
+as stored,random forest,truck,noise_+10dB,east,0.4000,4
+as stored,random forest,truck,noise_+10dB,north,0.5000,4
+as stored,random forest,truck,noise_+10dB,south,0.7000,4
+as stored,random forest,truck,noise_+10dB,west,0.9500,4
+as stored,random forest,truck,noise_+5dB,east,0.3500,4
+as stored,random forest,truck,noise_+5dB,north,0.5000,4
+as stored,random forest,truck,noise_+5dB,south,0.7000,4
+as stored,random forest,truck,noise_+5dB,west,0.9500,4
+as stored,random forest,truck,noise_-5dB,east,0.4500,4
+as stored,random forest,truck,noise_-5dB,north,0.7500,4
+as stored,random forest,truck,noise_-5dB,south,0.7500,4
+as stored,random forest,truck,noise_-5dB,west,0.6500,4
+local Wiener,random forest,fullsize_car,noise_+0dB,east,0.7500,4
+local Wiener,random forest,fullsize_car,noise_+0dB,north,0.5000,4
+local Wiener,random forest,fullsize_car,noise_+0dB,south,0.5000,4
+local Wiener,random forest,fullsize_car,noise_+0dB,west,0.5000,4
+local Wiener,random forest,fullsize_car,noise_+10dB,east,0.9500,4
+local Wiener,random forest,fullsize_car,noise_+10dB,north,0.7500,4
+local Wiener,random forest,fullsize_car,noise_+10dB,south,0.7000,4
+local Wiener,random forest,fullsize_car,noise_+10dB,west,0.5000,4
+local Wiener,random forest,fullsize_car,noise_+5dB,east,0.7500,4
+local Wiener,random forest,fullsize_car,noise_+5dB,north,0.6500,4
+local Wiener,random forest,fullsize_car,noise_+5dB,south,0.5500,4
+local Wiener,random forest,fullsize_car,noise_+5dB,west,0.5000,4
+local Wiener,random forest,fullsize_car,noise_-5dB,east,0.1000,4
+local Wiener,random forest,fullsize_car,noise_-5dB,north,0.2000,4
+local Wiener,random forest,fullsize_car,noise_-5dB,south,0.2500,4
+local Wiener,random forest,fullsize_car,noise_-5dB,west,0.3000,4
+local Wiener,random forest,truck,noise_+0dB,east,0.5000,4
+local Wiener,random forest,truck,noise_+0dB,north,0.7000,4
+local Wiener,random forest,truck,noise_+0dB,south,0.7500,4
+local Wiener,random forest,truck,noise_+0dB,west,0.5500,4
+local Wiener,random forest,truck,noise_+10dB,east,0.5000,4
+local Wiener,random forest,truck,noise_+10dB,north,0.4000,4
+local Wiener,random forest,truck,noise_+10dB,south,0.5000,4
+local Wiener,random forest,truck,noise_+10dB,west,0.8000,4
+local Wiener,random forest,truck,noise_+5dB,east,0.5000,4
+local Wiener,random forest,truck,noise_+5dB,north,0.4000,4
+local Wiener,random forest,truck,noise_+5dB,south,0.7500,4
+local Wiener,random forest,truck,noise_+5dB,west,0.8000,4
+local Wiener,random forest,truck,noise_-5dB,east,0.4500,4
+local Wiener,random forest,truck,noise_-5dB,north,0.7500,4
+local Wiener,random forest,truck,noise_-5dB,south,0.7500,4
+local Wiener,random forest,truck,noise_-5dB,west,0.5000,4
+"network, clean targets",random forest,fullsize_car,noise_+0dB,east,0.7500,4
+"network, clean targets",random forest,fullsize_car,noise_+0dB,north,0.7500,4
+"network, clean targets",random forest,fullsize_car,noise_+0dB,south,0.7500,4
+"network, clean targets",random forest,fullsize_car,noise_+0dB,west,0.5000,4
+"network, clean targets",random forest,fullsize_car,noise_+10dB,east,0.7500,4
+"network, clean targets",random forest,fullsize_car,noise_+10dB,north,0.7500,4
+"network, clean targets",random forest,fullsize_car,noise_+10dB,south,0.7500,4
+"network, clean targets",random forest,fullsize_car,noise_+10dB,west,0.3000,4
+"network, clean targets",random forest,fullsize_car,noise_+5dB,east,0.8000,4
+"network, clean targets",random forest,fullsize_car,noise_+5dB,north,0.6500,4
+"network, clean targets",random forest,fullsize_car,noise_+5dB,south,0.6000,4
+"network, clean targets",random forest,fullsize_car,noise_+5dB,west,0.4000,4
+"network, clean targets",random forest,fullsize_car,noise_-5dB,east,0.7500,4
+"network, clean targets",random forest,fullsize_car,noise_-5dB,north,0.2500,4
+"network, clean targets",random forest,fullsize_car,noise_-5dB,south,0.2500,4
+"network, clean targets",random forest,fullsize_car,noise_-5dB,west,0.5000,4
+"network, clean targets",random forest,truck,noise_+0dB,east,0.5000,4
+"network, clean targets",random forest,truck,noise_+0dB,north,0.5000,4
+"network, clean targets",random forest,truck,noise_+0dB,south,0.6000,4
+"network, clean targets",random forest,truck,noise_+0dB,west,1.0000,4
+"network, clean targets",random forest,truck,noise_+10dB,east,0.4500,4
+"network, clean targets",random forest,truck,noise_+10dB,north,0.4500,4
+"network, clean targets",random forest,truck,noise_+10dB,south,0.6000,4
+"network, clean targets",random forest,truck,noise_+10dB,west,1.0000,4
+"network, clean targets",random forest,truck,noise_+5dB,east,0.5000,4
+"network, clean targets",random forest,truck,noise_+5dB,north,0.4500,4
+"network, clean targets",random forest,truck,noise_+5dB,south,0.6000,4
+"network, clean targets",random forest,truck,noise_+5dB,west,1.0000,4
+"network, clean targets",random forest,truck,noise_-5dB,east,0.5000,4
+"network, clean targets",random forest,truck,noise_-5dB,north,0.5000,4
+"network, clean targets",random forest,truck,noise_-5dB,south,0.7500,4
+"network, clean targets",random forest,truck,noise_-5dB,west,1.0000,4
+"network, one recording",random forest,fullsize_car,noise_+0dB,east,0.7500,4
+"network, one recording",random forest,fullsize_car,noise_+0dB,north,0.6000,4
+"network, one recording",random forest,fullsize_car,noise_+0dB,south,0.4500,4
+"network, one recording",random forest,fullsize_car,noise_+0dB,west,0.5000,4
+"network, one recording",random forest,fullsize_car,noise_+10dB,east,0.7000,4
+"network, one recording",random forest,fullsize_car,noise_+10dB,north,0.7500,4
+"network, one recording",random forest,fullsize_car,noise_+10dB,south,0.7000,4
+"network, one recording",random forest,fullsize_car,noise_+10dB,west,0.2500,4
+"network, one recording",random forest,fullsize_car,noise_+5dB,east,0.9000,4
+"network, one recording",random forest,fullsize_car,noise_+5dB,north,0.6000,4
+"network, one recording",random forest,fullsize_car,noise_+5dB,south,0.6000,4
+"network, one recording",random forest,fullsize_car,noise_+5dB,west,0.3000,4
+"network, one recording",random forest,fullsize_car,noise_-5dB,east,0.5500,4
+"network, one recording",random forest,fullsize_car,noise_-5dB,north,0.2500,4
+"network, one recording",random forest,fullsize_car,noise_-5dB,south,0.4000,4
+"network, one recording",random forest,fullsize_car,noise_-5dB,west,0.5000,4
+"network, one recording",random forest,truck,noise_+0dB,east,0.5000,4
+"network, one recording",random forest,truck,noise_+0dB,north,0.5000,4
+"network, one recording",random forest,truck,noise_+0dB,south,0.6000,4
+"network, one recording",random forest,truck,noise_+0dB,west,1.0000,4
+"network, one recording",random forest,truck,noise_+10dB,east,0.5000,4
+"network, one recording",random forest,truck,noise_+10dB,north,0.4000,4
+"network, one recording",random forest,truck,noise_+10dB,south,0.5500,4
+"network, one recording",random forest,truck,noise_+10dB,west,1.0000,4
+"network, one recording",random forest,truck,noise_+5dB,east,0.5000,4
+"network, one recording",random forest,truck,noise_+5dB,north,0.4000,4
+"network, one recording",random forest,truck,noise_+5dB,south,0.5500,4
+"network, one recording",random forest,truck,noise_+5dB,west,1.0000,4
+"network, one recording",random forest,truck,noise_-5dB,east,0.5000,4
+"network, one recording",random forest,truck,noise_-5dB,north,0.5000,4
+"network, one recording",random forest,truck,noise_-5dB,south,0.7500,4
+"network, one recording",random forest,truck,noise_-5dB,west,1.0000,4

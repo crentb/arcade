@@ -30,6 +30,8 @@ Outputs
 `course_table`   every drive and condition -> a table of drives and an array of courses
 `descriptor`     courses -> the rows of numbers a classifier is given
 `shuffle_maneuvers`, `resample_drives`   the two tools for honest statistics
+`found_summary`, `extent_agreement`      two checks of a table of measurements: is the
+                 vehicle found, and does it come out the same size under every condition
 
 Words used here
 ---------------
@@ -69,6 +71,8 @@ COURSE_MEASUREMENTS = {
     "energy_db": "bel",  # total power of the vehicle: changes with distance and with the side shown
 }
 DESCRIPTORS = ("shape", "shape and level")
+CLEANEST = "clutter_2.5mps"  # the condition without receiver noise and with the weakest clutter
+FAR_OFF = 0.5  # an extent counts as far off when its error exceeds this: a factor of 1.65
 
 
 # --- 1. One drive -> its time course -------------------------------------------------------------
@@ -211,3 +215,56 @@ def resample_drives(drives, rng: np.random.Generator) -> np.ndarray:
     rows_of = {name: np.flatnonzero(trajectories == name) for name in names}
     drawn = rng.choice(names, size=len(names), replace=True)
     return np.concatenate([rows_of[name] for name in drawn])
+
+
+# --- 4. Checks of a table of measurements --------------------------------------------------------
+def found_summary(table):
+    """Per vehicle and condition: the median number of pixels kept, and the share of images with none.
+
+    `area_px` is the number of pixels a measurement kept as vehicle; 0 means the vehicle
+    was not found in that image.
+    """
+    return (
+        table.assign(not_found=table["area_px"] == 0)
+        .groupby(["vehicle", "condition"])
+        .agg(median_pixels=("area_px", "median"), share_not_found=("not_found", "mean"))
+        .round(3)
+    )
+
+
+def extent_agreement(table, by: tuple[str, ...] = ("vehicle", "condition"), cleanest: str = CLEANEST):
+    """Does a vehicle come out the same size under every condition? One row per group of `by`.
+
+    Every scene exists under all eight conditions, with the same vehicle at the same
+    instant. The extents measured in a degraded file are compared with those measured
+    in the cleanest file of the same scene:
+        error = | natural logarithm of (extent in the degraded file / extent in the cleanest file) |
+    0 means the same size, 0.1 about 10 % off, 0.69 a factor of two. For each group the
+    table gives the median and the 90th percentile of the error and the share of scenes
+    that are far off (error above FAR_OFF), for the range extent and the Doppler extent.
+
+    One pass per group; with the default `by`:
+      pass 1: car, 10 m/s clutter: its 749 scenes against the same 749 scenes at 2.5 m/s
+      pass 2: car, 5 m/s clutter ... and so on. The cleanest condition itself is skipped.
+    Scenes in which the vehicle was not found in either file are left out of the errors;
+    `share_found_in_both` says how many remain.
+    """
+    import pandas as pd  # imported here so that the functions above need only NumPy
+
+    reference = table[table["condition"] == cleanest].set_index("scene")
+    rows = []
+    for key, part in table.groupby(list(by)):
+        labels = dict(zip(by, key))
+        if labels.get("condition", part["condition"].iloc[0]) == cleanest:
+            continue
+        part = part[part["condition"] != cleanest].set_index("scene")
+        same_scenes = reference.loc[part.index]  # the same scenes, in the same order
+        both = (part["area_px"].to_numpy() > 0) & (same_scenes["area_px"].to_numpy() > 0)
+        row = dict(**labels, scenes=len(part), share_found_in_both=both.mean())
+        for name in ("range_extent", "doppler_extent"):
+            error = np.abs(np.log(part[name].to_numpy()[both] / same_scenes[name].to_numpy()[both]))
+            row[f"{name}_median_error"] = np.median(error) if both.any() else np.nan
+            row[f"{name}_90th_percentile_error"] = np.percentile(error, 90) if both.any() else np.nan
+            row[f"{name}_share_far_off"] = np.mean(error > FAR_OFF) if both.any() else np.nan
+        rows.append(row)
+    return pd.DataFrame(rows)

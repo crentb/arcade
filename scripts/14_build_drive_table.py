@@ -81,6 +81,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from arcade_isar import drives as drive_tools
 from arcade_isar import features, metrics
 from arcade_isar.cache import AMPLITUDE_SCALE, POWER_UNIT_DBM, noise_power_units
 from arcade_isar.dataset import ImageArchive, read_image
@@ -90,8 +91,6 @@ from arcade_isar.dataset import ImageArchive, read_image
 FLOOR_UNITS = noise_power_units(10.0)
 # The cut as a multiple of the noise power, for the window and the false-alarm chance of the recipe.
 CUT_FACTOR = features.cut_factor(features.SMOOTHING_WINDOW[0] * features.SMOOTHING_WINDOW[1])
-CLEANEST = "clutter_2.5mps"  # the condition without receiver noise and with the weakest clutter
-FAR_OFF = 0.5  # an extent counts as far off when its error exceeds this: a factor of 1.65
 
 
 def work(job: tuple[int, str, str]) -> tuple[int, dict]:
@@ -168,43 +167,14 @@ def main() -> None:
     measured = pd.concat([labels, pd.DataFrame(rows)], axis=1)
     measured.to_csv(out / "images.csv", index=False, float_format="%.6g")
 
-    # --- 5. A first check, printed and kept: is each vehicle found under each condition? -------
-    # For every vehicle and condition: the median number of pixels kept, and the share of
-    # images in which nothing was kept (the vehicle was not found).
-    found = (
-        measured.assign(not_found=measured["area_px"] == 0)
-        .groupby(["vehicle", "condition"])
-        .agg(median_pixels=("area_px", "median"), share_not_found=("not_found", "mean"))
-        .round(3)
-    )
+    # --- 5. Two checks, printed and kept (`arcade_isar.drives` explains both) -------------------
+    # Is each vehicle found under each condition? For every vehicle and condition: the
+    # median number of pixels kept and the share of images in which nothing was kept.
+    found = drive_tools.found_summary(measured)
     print(found.to_string(), flush=True)
-
-    # --- 6. A second check: does a vehicle come out the same size under every condition? -------
-    # Every scene exists under all eight conditions, with the same vehicle at the same instant.
-    # The extents measured in a degraded file are compared with those measured in the
-    # cleanest file of the same scene:
-    #     error = | natural logarithm of (extent in the degraded file / extent in the cleanest file) |
-    # 0 means the same size, 0.1 about 10 % off, 0.69 a factor of two. One pass per vehicle
-    # and condition; for example
-    #   pass 1: car, 10 m/s clutter: its 749 scenes against the same 749 scenes at 2.5 m/s
-    #   pass 2: car, 5 m/s clutter ... and so on; the cleanest condition itself is skipped.
-    cleanest = measured[measured["condition"] == CLEANEST].set_index("scene")
-    agreement_rows = []
-    for (vehicle, condition), part in measured.groupby(["vehicle", "condition"]):
-        if condition == CLEANEST:
-            continue
-        part = part.set_index("scene")
-        reference = cleanest.loc[part.index]  # the same scenes, in the same order
-        both = (part["area_px"].to_numpy() > 0) & (reference["area_px"].to_numpy() > 0)
-        row = dict(vehicle=vehicle, condition=condition, scenes=len(part), share_found_in_both=both.mean())
-        for name in ("range_extent", "doppler_extent"):
-            error = np.abs(np.log(part[name].to_numpy()[both] / reference[name].to_numpy()[both]))
-            row[f"{name}_median_error"] = np.median(error)
-            row[f"{name}_90th_percentile_error"] = np.percentile(error, 90)
-            # The share of scenes that are far off: an error above 0.5 is a factor of 1.65.
-            row[f"{name}_share_far_off"] = np.mean(error > FAR_OFF)
-        agreement_rows.append(row)
-    agreement = pd.DataFrame(agreement_rows)
+    # Does a vehicle come out the same size under every condition? The extents of every
+    # scene in a degraded file against those of the same scene in the cleanest file.
+    agreement = drive_tools.extent_agreement(measured)
     agreement.to_csv(out / "agreement.csv", index=False, float_format="%.4f")
     print(agreement.round(3).to_string(index=False), flush=True)
     record = {

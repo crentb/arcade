@@ -10,11 +10,14 @@ resampling must treat a drive as one unit; and a maneuver written into made-up d
 must be recognized from a direction the model never saw.
 """
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+import pytest
 from sklearn.linear_model import LogisticRegression
 
-from arcade_isar import drives, features, simulate, splits
+from arcade_isar import drives, enhance, features, metrics, simulate, splits
 
 MANEUVERS = ("left_turn", "right_turn", "straight", "u_turn")
 DIRECTIONS = ("east", "north", "south", "west")
@@ -223,3 +226,86 @@ def test_leave_one_pair_out_shares_neither_vehicle_nor_direction():
         assert len(train) == 3 * 4 * 2 and len(test) == 4 * 2  # 12 training drives, 4 test drives
     tested = np.concatenate([test for _, _, test in rounds])
     assert sorted(tested) == list(range(len(per_drive)))  # every row is tested exactly once
+
+
+# --- 4. Measuring after noise removal, and the checks of a table ------------------------------------
+def test_background_power_still_measures_the_background_after_noise_removal():
+    rng = np.random.default_rng(10)
+    # Complex noise with a mean power of 2.
+    noise = rng.normal(size=(266, 1200)) + 1j * rng.normal(size=(266, 1200))
+    # As stored: the median of the averaged power is the noise power, like the median rule.
+    assert abs(features.background_power(noise) / 2.0 - 1.0) < 0.02
+    assert abs(metrics.noise_power(noise) / 2.0 - 1.0) < 0.02
+    # After a hard threshold nearly every pixel is exactly zero: the single-pixel median
+    # says 0, while the averaged power still has a (much lower) typical level.
+    cleaned = enhance.hard_threshold(noise, 2.0, k=2.0)
+    assert metrics.noise_power(cleaned) == 0.0
+    assert 0.0 < features.background_power(cleaned) < 0.5
+
+
+def checked_table() -> pd.DataFrame:
+    """One vehicle, four scenes, three conditions, with extents chosen so the check is known.
+
+    In "same" every extent equals the cleanest file's. In "off" the range extent of the
+    first two scenes is e = 2.718 times larger (an error of exactly 1) and the vehicle
+    is not found in the last scene.
+    """
+    rows = []
+    for k in range(4):
+        base = dict(
+            vehicle="car", direction="east" if k < 2 else "west", scene=f"car/straight/x/image{k:02d}"
+        )
+        rows.append(
+            dict(base, condition=drives.CLEANEST, area_px=100.0, range_extent=10.0, doppler_extent=20.0)
+        )
+        rows.append(dict(base, condition="same", area_px=90.0, range_extent=10.0, doppler_extent=20.0))
+        rows.append(
+            dict(
+                base,
+                condition="off",
+                area_px=0.0 if k == 3 else 50.0,
+                range_extent=10.0 * np.e if k < 2 else 10.0,
+                doppler_extent=20.0,
+            )
+        )
+    return pd.DataFrame(rows)
+
+
+def test_found_summary_counts_the_images_without_a_vehicle():
+    found = drives.found_summary(checked_table())
+    assert found.loc[("car", "same"), "share_not_found"] == 0.0
+    assert found.loc[("car", "off"), "share_not_found"] == 0.25  # one of four images
+    assert found.loc[("car", "off"), "median_pixels"] == 50.0
+
+
+def test_extent_agreement_compares_every_scene_with_its_cleanest_file():
+    agreement = drives.extent_agreement(checked_table()).set_index("condition")
+    assert list(agreement.index) == ["off", "same"]  # the cleanest condition itself is skipped
+    assert agreement.loc["same", "range_extent_median_error"] == 0.0
+    assert agreement.loc["same", "share_found_in_both"] == 1.0
+    # "off": three scenes are found in both files, with range errors 1, 1 and 0.
+    assert agreement.loc["off", "share_found_in_both"] == 0.75
+    assert np.isclose(agreement.loc["off", "range_extent_median_error"], 1.0)
+    assert np.isclose(agreement.loc["off", "range_extent_share_far_off"], 2 / 3)
+    assert agreement.loc["off", "doppler_extent_median_error"] == 0.0
+    # Per direction: the two scenes that are off are the ones from the east.
+    by_direction = drives.extent_agreement(checked_table(), by=("vehicle", "condition", "direction"))
+    off = by_direction[by_direction["condition"] == "off"].set_index("direction")
+    assert np.isclose(off.loc["east", "range_extent_median_error"], 1.0)
+    assert (
+        off.loc["west", "range_extent_median_error"] == 0.0 and off.loc["west", "share_found_in_both"] == 0.5
+    )
+
+
+def test_the_published_size_check_is_rebuilt_from_the_published_table():
+    folder = Path(__file__).resolve().parents[1] / "results" / "drive_table"
+    if not (folder / "images.csv.gz").exists():
+        pytest.skip("the result tables are not part of this copy (for example inside the container)")
+    rebuilt = drives.extent_agreement(pd.read_csv(folder / "images.csv.gz"))
+    published = pd.read_csv(folder / "agreement.csv")
+    assert list(rebuilt.columns) == list(published.columns)
+    assert rebuilt[["vehicle", "condition"]].equals(published[["vehicle", "condition"]])
+    numbers = [column for column in published.columns if column not in ("vehicle", "condition")]
+    assert np.allclose(
+        rebuilt[numbers].to_numpy(dtype=float), published[numbers].to_numpy(dtype=float), atol=5e-5
+    )

@@ -80,6 +80,8 @@ Table for following a drive built by [scripts/14_build_drive_table.py](../script
 - **Statistics, with the drive as the unit:** (1) *shuffled labels*: each test is repeated 200 times with the maneuver labels dealt at random among the drives, within each vehicle and direction so that every round stays balanced, with the same settings; (2) *range*: the middle 95 % of the accuracy over 2,000 resamples of the 32 drives with replacement; (3) *one answer per drive*: the answer given most often over its eight conditions.
 - **Single images on the same measurements:** step 07 with its three classical models, run on this table.
 - **Shorter observation:** the tests repeated with only the first 2, 4 or 6 slices (1.2, 2.4 or 3.6 s) of every drive.
+- **Noise removal before measuring** ([scripts/17_remove_noise_then_measure.py](../scripts/17_remove_noise_then_measure.py)): each image of the four noise conditions is first passed through a noise-removal method: the local Wiener gain with the window chosen in section 4 (11 x 31), the gain network trained on clean targets, or the gain network trained from single recordings (section 5). Each is given the noise power estimated from the stored image. The vehicle is then measured as above with one change: the level subtracted is the median of the power averaged over 7 x 15 pixels (`features.background_power`), because after noise removal most single pixels are close to zero and their median no longer says how strong the background is. The rows of the four clutter conditions, which hold no receiver noise, are copied unchanged, and the whole-drive test is run on each of the three tables exactly as on the stored images.
+- **Comparison with the stored images** ([scripts/18_compare_noise_removal.py](../scripts/18_compare_noise_removal.py)): accuracy per vehicle and condition for each method, and its difference from the stored images. The difference is taken row by row, since both show the same drives, tested in the same rounds with the same seeds, and its range is the middle 95 % over 2,000 resamples of whole drives. The networks were trained on images of the drives from the east and the north, tuned on the south and never shown the west (section 2), so the size check and the accuracy are also listed per direction.
 
 ## 8. Self-organizing map
 
@@ -98,14 +100,16 @@ export ARCADE_DATA=/path/to/archives
 WORK=work bash scripts/run_all.sh recognition   # data facts, image table, recognition, map, figures
 WORK=work bash scripts/run_all.sh drives        # drive table, maneuvers from whole drives, figure
 WORK=work bash scripts/run_all.sh denoising     # cache, classical methods, three networks, scores, figures
+WORK=work bash scripts/run_all.sh drives_after_noise_removal   # the drives part again, after noise removal
 ```
 
-The three parts are independent and can run side by side (`all` runs them one after the other). A step whose final output already exists is skipped, so an interrupted run resumes where it stopped; `work/logs/<part>.done` or `work/logs/<part>.failed` records how a part ended. The steps:
+The first three parts are independent and can run side by side; the fourth needs the trained networks of `denoising` and the drive table of `drives` (`all` runs the four in a working order). A step whose final output already exists is skipped, so an interrupted run resumes where it stopped; `work/logs/<part>.done` or `work/logs/<part>.failed` records how a part ended. The steps:
 
 | Part | Scripts, in order |
 |:--|:--|
 | recognition | `00_data_facts`, `01_first_look`, `09_figure_pulse_domain`, `06_build_image_table`, `07_recognize` (vehicle, then maneuver), `08_self_organizing_map`, `11_figure_recognition`, `12_figure_self_organizing_map`, `13_figure_overview` |
 | drives | `14_build_drive_table`, `15_recognize_maneuver_from_drives`, `07_recognize` (maneuver, classical models, on the drive table), `16_figure_maneuver_from_drives` |
 | denoising | `02_build_cache`, `03_classical_methods`, `04_train_denoiser` (clean targets, noisy targets, pulse split), `05_score_denoisers`, `10_figure_noise_results` |
+| drives_after_noise_removal | For the local Wiener gain and for two of the networks: `17_remove_noise_then_measure`, then `15_recognize_maneuver_from_drives` on its table; last, `18_compare_noise_removal` |
 
 Each script also runs on its own; its settings are listed by `python scripts/<script>.py --help`. Every script refuses to overwrite existing results.

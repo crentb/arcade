@@ -138,6 +138,26 @@ def cut_factor(looks: int, false_alarm: float = FALSE_ALARM) -> float:
     return float(gammainccinv(looks, false_alarm) / looks)
 
 
+def background_power(image: np.ndarray, window: tuple[int, int] = SMOOTHING_WINDOW) -> float:
+    """The level of the averaged power where there is no vehicle: the median of the local mean.
+
+    The power is averaged over `window`, as in `target_excess`, and the median of that
+    map is taken. A vehicle covers a small part of an image, so the median sits in the
+    empty part, whatever the single pixels there look like.
+
+    For an image as stored this is close to its noise power, the number
+    `metrics.noise_power` gets from single pixels (on the data set of this project the
+    two differ by less than 1 % in the typical image; where a large vehicle fills much
+    of the image the single-pixel number reads up to 10 % higher). After noise has been
+    removed the two part ways: most single pixels are then close to zero and their
+    median says nothing, while the averaged power still has a typical level. Use this
+    function to give `target_excess` the background of an image that is no longer
+    plain noise.
+    """
+    smooth = ndimage.uniform_filter(np.abs(image) ** 2, size=window, mode="nearest")
+    return float(np.median(smooth))
+
+
 def target_excess(
     image: np.ndarray,
     noise: float,
